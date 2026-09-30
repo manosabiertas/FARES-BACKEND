@@ -157,7 +157,8 @@ async def health_check():
         "status": "healthy",
         "openai_enabled": True,
         "drive_enabled": True,
-        "assistant_id": openai_service.assistant_id,
+        "prompt_id": openai_service.prompt_id,
+        "model": openai_service.model,
         "references_loaded": len(openai_service.source_linker.reference_data)
     }
 

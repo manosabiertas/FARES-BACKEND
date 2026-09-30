@@ -5,7 +5,6 @@ Incluye extracción de citas y matching con fuentes locales
 
 import json
 import os
-import time
 import logging
 from typing import List, Optional
 from openai import OpenAI
@@ -131,152 +130,133 @@ class SourceLinker:
 
 class OpenAIService:
     def __init__(self):
-        """Inicializar servicio de OpenAI"""
+        """Inicializar servicio de OpenAI (Responses API)"""
         self.client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
-        self.assistant_id = os.getenv("ASSISTANT_ID")
+        # Prompt creado en el dashboard a partir del antiguo Assistant (modelo, instrucciones y file_search)
+        self.prompt_id = os.getenv("PROMPT_ID")
+        # Alternativa sin prompt: configurar modelo, instrucciones y vector store por entorno
+        self.model = os.getenv("OPENAI_MODEL")
+        self.instructions = os.getenv("OPENAI_INSTRUCTIONS")
+        self.vector_store_id = os.getenv("VECTOR_STORE_ID")
         self.source_linker = SourceLinker()
 
-        if not self.assistant_id:
-            raise ValueError("ASSISTANT_ID no configurado en variables de entorno")
+        if not self.prompt_id and not (self.model and self.vector_store_id):
+            raise ValueError("Configurar PROMPT_ID, o bien OPENAI_MODEL y VECTOR_STORE_ID, en variables de entorno")
 
-        logger.info(f"OpenAI service initialized with assistant: {self.assistant_id}")
+        logger.info(f"OpenAI service initialized with prompt: {self.prompt_id} / model: {self.model}")
+
+    def _build_request(self, message: str, conversation_id: str) -> dict:
+        """Armar los parámetros para responses.create"""
+        params = {"conversation": conversation_id, "input": message}
+
+        if self.prompt_id:
+            params["prompt"] = {"id": self.prompt_id}
+        if self.model:
+            params["model"] = self.model
+        if self.instructions:
+            params["instructions"] = self.instructions
+        # Si el prompt ya define file_search no se repite la herramienta
+        if self.vector_store_id and not self.prompt_id:
+            params["tools"] = [{"type": "file_search", "vector_store_ids": [self.vector_store_id]}]
+
+        return params
 
     def chat(self, message: str, thread_id: Optional[str] = None) -> ChatResponse:
         """
-        Enviar mensaje al asistente y obtener respuesta con citas
+        Enviar mensaje al asistente y obtener respuesta con citas.
+        thread_id contiene el id de la conversación (conv_...) para mantener compatibilidad con el frontend.
         """
         try:
-            # Crear thread o usar existente
+            # Los threads de la Assistants API (thread_...) ya no existen: se inicia una conversación nueva
+            if thread_id and not thread_id.startswith("conv_"):
+                logger.info(f"Ignoring legacy thread id: {thread_id}")
+                thread_id = None
+
+            # Crear conversación o usar existente
             if thread_id is None:
-                thread = self.client.beta.threads.create()
-                thread_id = thread.id
-                logger.info(f"Created new thread: {thread_id}")
+                conversation = self.client.conversations.create()
+                thread_id = conversation.id
+                logger.info(f"Created new conversation: {thread_id}")
             else:
-                logger.info(f"Using existing thread: {thread_id}")
+                logger.info(f"Using existing conversation: {thread_id}")
 
-            # Enviar mensaje
-            self.client.beta.threads.messages.create(
-                thread_id=thread_id,
-                role="user",
-                content=message
-            )
+            response = self.client.responses.create(**self._build_request(message, thread_id))
+            logger.info(f"Response {response.id} status: {response.status}")
 
-            # Ejecutar asistente
-            run = self.client.beta.threads.runs.create(
-                thread_id=thread_id,
-                assistant_id=self.assistant_id
-            )
+            if response.status == "failed":
+                raise Exception(f"Response failed: {response.error}")
 
-            logger.info(f"Started run: {run.id}")
-
-            # Esperar completación
-            max_iterations = 60
-            iterations = 0
-
-            while iterations < max_iterations:
-                run_status = self.client.beta.threads.runs.retrieve(
-                    thread_id=thread_id,
-                    run_id=run.id,
-                )
-
-                if run_status.status in ["completed", "failed", "cancelled"]:
-                    break
-
-                time.sleep(1)
-                iterations += 1
-
-            if iterations >= max_iterations:
-                raise Exception("Request timeout - assistant took too long to respond")
-
-            if run_status.status == "failed":
-                raise Exception(f"Run failed: {run_status.last_error}")
-
-            if run_status.status != "completed":
-                raise Exception(f"Run ended with unexpected status: {run_status.status}")
-
-            # Obtener respuesta
-            messages = self.client.beta.threads.messages.list(thread_id)
-            assistant_message = next(
-                (m for m in messages.data if m.role == "assistant" and getattr(m, 'run_id', None) == run.id),
-                None
-            )
-
-            if not assistant_message:
-                raise Exception("No assistant response found")
+            if response.status != "completed":
+                raise Exception(f"Response ended with unexpected status: {response.status}")
 
             # Procesar citas
             citations = []
-            response_text = ""
-            file_cache = {}  # Cache para evitar múltiples llamadas al mismo archivo
-            citation_mapping = {}  # Mapeo de números originales a nuevos
+            text_parts = []
             seen_files = {}  # Track de archivos ya citados para evitar duplicados
 
-            if assistant_message and assistant_message.content:
-                text_content = assistant_message.content[0]
-                if hasattr(text_content, 'text'):
-                    response_text = text_content.text.value
+            for item in response.output:
+                if item.type != "message":
+                    continue
 
-                    # Extraer annotations (citas)
-                    if hasattr(text_content.text, 'annotations') and text_content.text.annotations:
-                        for i, annotation in enumerate(text_content.text.annotations):
-                            if hasattr(annotation, 'file_citation'):
-                                file_citation = annotation.file_citation
+                for content in item.content:
+                    if content.type != "output_text":
+                        continue
 
-                                # Obtener nombre del archivo (con cache)
-                                if file_citation.file_id in file_cache:
-                                    file_name = file_cache[file_citation.file_id]
-                                else:
-                                    try:
-                                        file_info = self.client.files.retrieve(file_citation.file_id)
-                                        file_name = file_info.filename
-                                        file_cache[file_citation.file_id] = file_name
-                                    except Exception:
-                                        file_name = f"Archivo {file_citation.file_id[-8:]}"
-                                        file_cache[file_citation.file_id] = file_name
+                    text = content.text
+                    # Marcadores a insertar por posición en el texto: {index: [marcadores]}
+                    inserts = {}
 
-                                # Número original de la cita
-                                original_marker = annotation.text
+                    for annotation in content.annotations or []:
+                        if annotation.type != "file_citation":
+                            continue
 
-                                # Obtener link de descarga y título
-                                download_link = self.source_linker.get_download_link(file_name)
-                                display_title = self.source_linker.get_title(file_name)
+                        file_name = annotation.filename
 
-                                # Usar el título si existe, sino usar el file_name
-                                citation_name = display_title if display_title else file_name
+                        # Obtener link de descarga y título
+                        download_link = self.source_linker.get_download_link(file_name)
+                        display_title = self.source_linker.get_title(file_name)
 
-                                # Solo agregar cita si tiene download_link válido
-                                if download_link:
-                                    # Verificar si ya vimos este archivo
-                                    if file_citation.file_id in seen_files:
-                                        # Reusar el número de la primera aparición
-                                        existing_marker = seen_files[file_citation.file_id]
-                                        citation_mapping[original_marker] = existing_marker
-                                        logger.info(f"↻ Duplicate citation reused: {citation_name} -> {existing_marker}")
-                                    else:
-                                        # Nuevo número basado en el índice del array filtrado
-                                        new_number = len(citations) + 1
-                                        new_marker = f"[{new_number}]"
+                        # Usar el título si existe, sino usar el file_name
+                        citation_name = display_title if display_title else file_name
 
-                                        # Guardar mapeo para renumerar después
-                                        citation_mapping[original_marker] = new_marker
-                                        seen_files[file_citation.file_id] = new_marker
+                        # Solo agregar cita si tiene download_link válido
+                        if not download_link:
+                            logger.warning(f"✗ Skipped citation (no link): {file_name}")
+                            continue
 
-                                        citations.append(Citation(
-                                            file_id=file_citation.file_id,
-                                            file_name=citation_name,  # Usar título en lugar de file_name
-                                            quote="",
-                                            text=new_marker,
-                                            download_link=download_link
-                                        ))
-                                        logger.info(f"✓ Citation {new_number}: {citation_name}")
-                                else:
-                                    # Marcar para eliminar del texto
-                                    citation_mapping[original_marker] = ""
-                                    logger.warning(f"✗ Skipped citation (no link): {file_name} | Marker: {original_marker}")
+                        if annotation.file_id in seen_files:
+                            # Reusar el número de la primera aparición
+                            marker = seen_files[annotation.file_id]
+                            logger.info(f"↻ Duplicate citation reused: {citation_name} -> {marker}")
+                        else:
+                            # Nuevo número basado en el índice del array filtrado
+                            new_number = len(citations) + 1
+                            marker = f"[{new_number}]"
+                            seen_files[annotation.file_id] = marker
 
-                    # Renumerar todas las citas en el texto
-                    for original_marker, new_marker in citation_mapping.items():
-                        response_text = response_text.replace(original_marker, new_marker)
+                            citations.append(Citation(
+                                file_id=annotation.file_id,
+                                file_name=citation_name,  # Usar título en lugar de file_name
+                                quote="",
+                                text=marker,
+                                download_link=download_link
+                            ))
+                            logger.info(f"✓ Citation {new_number}: {citation_name}")
+
+                        markers = inserts.setdefault(annotation.index, [])
+                        if marker not in markers:
+                            markers.append(marker)
+
+                    # Insertar marcadores de atrás hacia adelante para no desplazar los índices
+                    for index in sorted(inserts, reverse=True):
+                        text = text[:index] + "".join(inserts[index]) + text[index:]
+
+                    text_parts.append(text)
+
+            response_text = "".join(text_parts)
+
+            if not response_text:
+                raise Exception("No assistant response found")
 
             logger.info(f"Generated response with {len(citations)} citations")
 

@@ -10,7 +10,7 @@ This is a FastAPI backend that integrates an OpenAI Assistant with Google Drive 
 
 **Core Components:**
 - `main.py` - FastAPI application with CORS middleware and API endpoints
-- `openai_service.py` - OpenAI Assistant integration with citation processing
+- `openai_service.py` - OpenAI Responses API integration (Assistants API was shut down on 2026-08-26) with citation processing
 - `drive_service.py` - Google Drive API service for file search
 - `json.json` - Reference data mapping filenames to download links (980 references)
 
@@ -49,7 +49,8 @@ python crud-openai/borrar_archivos.py
 
 **Required environment variables (.env):**
 - `OPENAI_API_KEY` - OpenAI API key
-- `ASSISTANT_ID` - OpenAI Assistant ID
+- `PROMPT_ID` - OpenAI dashboard prompt (created from the old Assistant), or alternatively:
+- `OPENAI_MODEL` + `VECTOR_STORE_ID` (+ optional `OPENAI_INSTRUCTIONS`) - direct Responses API config
 - `GOOGLE_DRIVE_*_ID` - Google Drive folder IDs for different content categories
 
 **Google Drive folder mapping:**
@@ -69,6 +70,6 @@ python crud-openai/borrar_archivos.py
 
 - Citation system uses file annotations from OpenAI and maps them to download links
 - Google Drive search supports both specific folder and global search
-- Thread management allows conversation continuity
+- Conversation continuity uses OpenAI Conversations; the `thread_id` field in `/ask` carries the `conv_...` id (legacy `thread_...` ids start a new conversation)
 - Reference data in json.json provides O(1) lookup for download links
 - CORS enabled for all origins
