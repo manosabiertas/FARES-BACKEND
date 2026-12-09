@@ -1,0 +1,83 @@
+{
+  "fecha": "2027-09-25",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Zacarías 2:5-9, 14-15",
+      "lecturaNombreNormalizado": "Zac2,5-9,14-15",
+      "versos": [
+        {
+          "numero": "5",
+          "verso": "Alcé los ojos y tuve una visión: era un hombre con una cuerda de medir en su mano."
+        },
+        {
+          "numero": "6",
+          "verso": "Le pregunté: —¿Adónde vas? Me contestó: —A medir Jerusalén para ver cuál es su anchura y su longitud."
+        },
+        {
+          "numero": "7",
+          "verso": "En esto se adelantó el ángel que hablaba conmigo, mientras otro ángel salió a su encuentro"
+        },
+        {
+          "numero": "8",
+          "verso": "y le dijo: —Corre a decirle a ese joven: «Jerusalén será habitada sin murallas, por los muchos hombres y animales que alojará."
+        },
+        {
+          "numero": "9",
+          "verso": "Yo le serviré —oráculo del Señor— de muralla de fuego a su alrededor, y de gloria en su interior."
+        },
+        {
+          "numero": "14",
+          "verso": "Grita de gozo y alégrate, hija de Sión, porque vengo a habitar dentro de ti —oráculo del Señor—."
+        },
+        {
+          "numero": "15",
+          "verso": "Aquel día seguirán al Señor muchas naciones y serán pueblo mío. Yo habitaré en medio de ti, y sabrás que el Señor de los ejércitos a ti me envió."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Jeremías 31:10-13",
+      "lecturaNombreNormalizado": "Jer31,10-13",
+      "versos": [
+        {
+          "numero": "10",
+          "verso": "¡Naciones! Escuchad la palabra del Señor. Anunciadla en las islas remotas, diciendo: “El que dispersó a Israel lo reunirá, y lo guardará como pastor a su rebaño,"
+        },
+        {
+          "numero": "11",
+          "verso": "pues el Señor redimió a Jacob, lo rescató de una mano más fuerte”."
+        },
+        {
+          "numero": "12",
+          "verso": "Vendrán y gritarán de júbilo en lo alto de Sión, correrán hacia los bienes del Señor: el trigo, el vino y el aceite, los corderos y terneros. Sus almas serán como huertos regados, y nunca más desfallecerán."
+        },
+        {
+          "numero": "13",
+          "verso": "Entonces reirá la doncella en el baile, jóvenes y viejos unidos, trocaré su duelo en gozo, los consolaré y alegraré su pena."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Lucas 9:43-45",
+      "lecturaNombreNormalizado": "Lc9,43-45",
+      "versos": [
+        {
+          "numero": "43",
+          "verso": "Todos quedaron asombrados de la grandeza de Dios. Y estando todos admirados por cuantas cosas hacía, les dijo a sus discípulos:"
+        },
+        {
+          "numero": "44",
+          "verso": "—Grabad en vuestros oídos estas palabras: el Hijo del Hombre va a ser entregado en manos de los hombres."
+        },
+        {
+          "numero": "45",
+          "verso": "Pero ellos no entendían este lenguaje, y les resultaba tan oscuro, que no lo comprendían; y temían preguntarle sobre este asunto."
+        }
+      ]
+    }
+  ]
+}

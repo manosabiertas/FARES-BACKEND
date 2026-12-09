@@ -1,0 +1,122 @@
+{
+  "fecha": "2027-10-24",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Jeremías 31:7-9",
+      "lecturaNombreNormalizado": "Jer31,7-9",
+      "versos": [
+        {
+          "numero": "7",
+          "verso": "Porque esto dice el Señor: «Lanzad gritos de alegría por Jacob, cantad himnos de gozo a la capital de las naciones. Anunciad, alabad y pregonad: “¡El Señor salva a su pueblo, al resto de Israel!”."
+        },
+        {
+          "numero": "8",
+          "verso": "Mirad que los traigo de la tierra del norte, de los confines de la tierra los reúno. Con ellos vienen ciegos y cojos, embarazadas y paridas juntas, una enorme comunidad vuelve acá."
+        },
+        {
+          "numero": "9",
+          "verso": "Vendrán con llantos, los guiaré entre súplicas, los conduciré a corrientes de agua, por camino llano, sin tropiezo, porque Yo soy padre para Israel, y Efraím es mi primogénito."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 126:1-6",
+      "lecturaNombreNormalizado": "Sal126,1-6",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Canto de las subidas. Cuando el Señor hizo volver a los cautivos de Sión, nos parecía soñar."
+        },
+        {
+          "numero": "2",
+          "verso": "Se nos llenaba de risas la boca, la lengua, de cantares de alegría. Entonces se decía entre las naciones: «El Señor ha hecho con ellos cosas grandes»."
+        },
+        {
+          "numero": "3",
+          "verso": "El Señor ha hecho con nosotros cosas grandes: estamos llenos de alegría."
+        },
+        {
+          "numero": "4",
+          "verso": "Haz volver, Señor, a nuestros cautivos como los torrentes del Négueb."
+        },
+        {
+          "numero": "5",
+          "verso": "Los que siembran con lágrimas cosechan entre cantares de alegría."
+        },
+        {
+          "numero": "6",
+          "verso": "Al marchar iban llorando, llevando las semillas. Al volver vienen cantando, trayendo sus gavillas."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "Hebreos 5:1-6",
+      "lecturaNombreNormalizado": "Heb5,1-6",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Porque todo sumo sacerdote, escogido entre los hombres, está constituido en favor de los hombres en lo que se refiere a Dios, para ofrecer dones y sacrificios por los pecados;"
+        },
+        {
+          "numero": "2",
+          "verso": "y puede compadecerse de los ignorantes y extraviados, ya que él mismo está rodeado de debilidad,"
+        },
+        {
+          "numero": "3",
+          "verso": "y a causa de ella debe ofrecer expiación por los pecados, tanto por los del pueblo como por los suyos."
+        },
+        {
+          "numero": "4",
+          "verso": "Y nadie se atribuye este honor, sino el que es llamado por Dios, como Aarón."
+        },
+        {
+          "numero": "5",
+          "verso": "De igual modo, Cristo no se apropió la gloria de ser Sumo Sacerdote, sino que se la otorgó el que le dijo: Tú eres mi hijo, yo te he engendrado hoy."
+        },
+        {
+          "numero": "6",
+          "verso": "Asimismo, en otro lugar, dice también: Tú eres sacerdote para siempre, según el orden de Melquisedec."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Marcos 10:46-52",
+      "lecturaNombreNormalizado": "Mc10,46-52",
+      "versos": [
+        {
+          "numero": "46",
+          "verso": "Llegan a Jericó. Y cuando salía él de Jericó con sus discípulos y una gran multitud, el hijo de Timeo, Bartimeo, un mendigo ciego, estaba sentado al lado del camino."
+        },
+        {
+          "numero": "47",
+          "verso": "Y al oír que era Jesús Nazareno, comenzó a decir a gritos: —¡Jesús, Hijo de David, ten piedad de mí!"
+        },
+        {
+          "numero": "48",
+          "verso": "Y muchos le reprendían para que se callara. Pero él gritaba mucho más: —¡Hijo de David, ten piedad de mí!"
+        },
+        {
+          "numero": "49",
+          "verso": "Se paró Jesús y dijo: —Llamadle. Llamaron al ciego diciéndole: —¡Ánimo!, levántate, te llama."
+        },
+        {
+          "numero": "50",
+          "verso": "Él, arrojando su manto, dio un salto y se acercó a Jesús."
+        },
+        {
+          "numero": "51",
+          "verso": "Jesús le preguntó: —¿Qué quieres que te haga? —Rabboni, que vea —le respondió el ciego."
+        },
+        {
+          "numero": "52",
+          "verso": "Entonces Jesús le dijo: —Anda, tu fe te ha salvado. Y al instante recobró la vista. Y le seguía por el camino."
+        }
+      ]
+    }
+  ]
+}

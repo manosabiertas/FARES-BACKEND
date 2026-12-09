@@ -1,0 +1,151 @@
+{
+  "fecha": "2027-07-29",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Éxodo 40:16-21, 34-38",
+      "lecturaNombreNormalizado": "Ex40,16-21,34-38",
+      "versos": [
+        {
+          "numero": "16",
+          "verso": "Moisés realizó todo; lo hizo conforme el Señor se lo había ordenado."
+        },
+        {
+          "numero": "17",
+          "verso": "En el primer mes del año segundo, el día primero quedó erigido el Tabernáculo."
+        },
+        {
+          "numero": "18",
+          "verso": "Moisés erigió el Tabernáculo, asentó las basas, puso los tablones con sus travesaños y levantó las columnas;"
+        },
+        {
+          "numero": "19",
+          "verso": "extendió la Tienda por encima del Tabernáculo y puso por encima de la Tienda la cubierta, como había ordenado el Señor a Moisés."
+        },
+        {
+          "numero": "20",
+          "verso": "Luego tomó el Testimonio y lo introdujo en el arca; colocó en ella los varales y puso el Propiciatorio en la parte superior del arca;"
+        },
+        {
+          "numero": "21",
+          "verso": "introdujo el arca en el Tabernáculo, colgó el velo de separación y de este modo quedó oculta el arca del Testimonio, como había ordenado el Señor a Moisés."
+        },
+        {
+          "numero": "34",
+          "verso": "Entonces la nube cubrió la Tienda de la Reunión y la gloria del Señor llenó el Tabernáculo."
+        },
+        {
+          "numero": "35",
+          "verso": "Moisés no podía entrar en la Tienda de la Reunión, porque la nube moraba sobre ella y la gloria del Señor llenaba el Tabernáculo."
+        },
+        {
+          "numero": "36",
+          "verso": "En todas las etapas, cuando la nube se levantaba del Tabernáculo, los hijos de Israel se ponían en marcha."
+        },
+        {
+          "numero": "37",
+          "verso": "Si no se levantaba, no partían hasta que se levantara."
+        },
+        {
+          "numero": "38",
+          "verso": "Pues durante el día la nube del Señor se posaba sobre el Tabernáculo, y durante la noche el fuego se posaba a la vista de la casa de Israel. Así en todas las etapas."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 84:3-6, 8, 11",
+      "lecturaNombreNormalizado": "Sal84,3-6,8,11",
+      "versos": [
+        {
+          "numero": "3",
+          "verso": "Mi alma añora, desfallece por los atrios del Señor; mi corazón y mi carne se alegran por el Dios vivo."
+        },
+        {
+          "numero": "4",
+          "verso": "Hasta el pajarillo encuentra una casa, y la golondrina su nido, donde poner sus polluelos: ¡tus altares, Señor de los ejércitos, mi Rey y Dios mío!"
+        },
+        {
+          "numero": "5",
+          "verso": "Dichosos los que habitan en tu Casa te alabarán por siempre."
+        },
+        {
+          "numero": "6",
+          "verso": "Dichoso el hombre que tiene su auxilio en Ti, y en su corazón decide peregrinar."
+        },
+        {
+          "numero": "8",
+          "verso": "Caminan con fuerzas renovadas, hasta ver al Dios de los dioses en Sión."
+        },
+        {
+          "numero": "11",
+          "verso": "Pues más vale un día en tus atrios que mil fuera. Prefiero estar en el umbral de la Casa de mi Dios que habitar en las tiendas de los impíos."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Juan 11:19-27",
+      "lecturaNombreNormalizado": "Jn11,19-27",
+      "versos": [
+        {
+          "numero": "19",
+          "verso": "Muchos judíos habían ido a visitar a Marta y María para consolarlas por lo de su hermano."
+        },
+        {
+          "numero": "20",
+          "verso": "En cuanto Marta oyó que Jesús venía, salió a recibirle; María, en cambio, se quedó sentada en casa."
+        },
+        {
+          "numero": "21",
+          "verso": "Le dijo Marta a Jesús: —Señor, si hubieras estado aquí, no habría muerto mi hermano,"
+        },
+        {
+          "numero": "22",
+          "verso": "pero incluso ahora sé que todo cuanto pidas a Dios, Dios te lo concederá."
+        },
+        {
+          "numero": "23",
+          "verso": "—Tu hermano resucitará —le dijo Jesús."
+        },
+        {
+          "numero": "24",
+          "verso": "Marta le respondió: —Ya sé que resucitará en la resurrección, en el último día."
+        },
+        {
+          "numero": "25",
+          "verso": "—Yo soy la Resurrección y la Vida —le dijo Jesús—; el que cree en mí, aunque hubiera muerto, vivirá,"
+        },
+        {
+          "numero": "26",
+          "verso": "y todo el que vive y cree en mí no morirá para siempre. ¿Crees esto?"
+        },
+        {
+          "numero": "27",
+          "verso": "—Sí, Señor —le contestó—. Yo creo que tú eres el Cristo, el Hijo de Dios, que has venido a este mundo."
+        },
+        {
+          "numero": "38",
+          "verso": "Cuando iban de camino entró en cierta aldea, y una mujer que se llamaba Marta le recibió en su casa."
+        },
+        {
+          "numero": "39",
+          "verso": "Tenía ésta una hermana llamada María que, sentada a los pies del Señor, escuchaba su palabra."
+        },
+        {
+          "numero": "40",
+          "verso": "Pero Marta andaba afanada con numerosos quehaceres y poniéndose delante dijo: —Señor, ¿no te importa que mi hermana me deje sola en las tareas de servir? Dile entonces que me ayude."
+        },
+        {
+          "numero": "41",
+          "verso": "Pero el Señor le respondió: —Marta, Marta, tú te preocupas y te inquietas por muchas cosas."
+        },
+        {
+          "numero": "42",
+          "verso": "Pero una sola cosa es necesaria: María ha escogido la mejor parte, que no le será arrebatada."
+        }
+      ]
+    }
+  ]
+}

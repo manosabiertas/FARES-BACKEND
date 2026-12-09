@@ -1,0 +1,166 @@
+{
+  "fecha": "2026-12-13",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Isaías 61:1-2, 10-11",
+      "lecturaNombreNormalizado": "Is61,1-2,10-11",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "El Espíritu del Señor Dios está sobre mí, porque el Señor me ha ungido. Me ha enviado para llevar la buena nueva a los pobres, a vendar los corazones rotos, anunciar la redención a los cautivos, y a los prisioneros la libertad;"
+        },
+        {
+          "numero": "2",
+          "verso": "para anunciar el año de gracia del Señor, el día de venganza de nuestro Dios; a consolar a los que hacen duelo,"
+        },
+        {
+          "numero": "10",
+          "verso": "Reboso de gozo en el Señor, y mi alma se alegra en mi Dios, porque me ha vestido con ropaje de salvación, me ha envuelto con manto de justicia, como novio que se ciñe la diadema, como novia que se adorna con sus joyas."
+        },
+        {
+          "numero": "11",
+          "verso": "Lo mismo que la tierra echa sus brotes, y el huerto hace germinar sus semillas, así el Señor Dios hace germinar la justicia y la alabanza ante todas las naciones."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Lucas 1:46-50, 53-54",
+      "lecturaNombreNormalizado": "Lc1,46-50,53-54",
+      "versos": [
+        {
+          "numero": "46",
+          "verso": "María exclamó: —Engrandece mi alma al Señor,"
+        },
+        {
+          "numero": "47",
+          "verso": "y se alegra mi espíritu en Dios mi Salvador:"
+        },
+        {
+          "numero": "48",
+          "verso": "porque ha puesto los ojos en la humildad de su esclava; por eso desde ahora me llamarán bienaventurada todas las generaciones."
+        },
+        {
+          "numero": "49",
+          "verso": "Porque ha hecho en mí cosas grandes el Todopoderoso, cuyo nombre es Santo;"
+        },
+        {
+          "numero": "50",
+          "verso": "su misericordia se derrama de generación en generación sobre los que le temen."
+        },
+        {
+          "numero": "53",
+          "verso": "Colmó de bienes a los hambrientos y a los ricos los despidió vacíos."
+        },
+        {
+          "numero": "54",
+          "verso": "Auxilió a Israel su siervo, recordando su misericordia,"
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "1 Tesalonicenses 5:16-24",
+      "lecturaNombreNormalizado": "1Tesalonicenses5,16-24",
+      "versos": [
+        {
+          "numero": "16",
+          "verso": "Estad siempre alegres."
+        },
+        {
+          "numero": "17",
+          "verso": "Orad sin cesar."
+        },
+        {
+          "numero": "18",
+          "verso": "Dad gracias por todo, porque eso es lo que Dios quiere de vosotros en Cristo Jesús."
+        },
+        {
+          "numero": "19",
+          "verso": "No extingáis el Espíritu,"
+        },
+        {
+          "numero": "20",
+          "verso": "ni despreciéis las profecías;"
+        },
+        {
+          "numero": "21",
+          "verso": "sino examinad todas las cosas, retened lo bueno"
+        },
+        {
+          "numero": "22",
+          "verso": "y apartaos de toda clase de mal."
+        },
+        {
+          "numero": "23",
+          "verso": "Que Él, Dios de la paz, os santifique plenamente, y que vuestro ser entero —espíritu, alma y cuerpo— se mantenga sin mancha hasta la venida de nuestro Señor Jesucristo."
+        },
+        {
+          "numero": "24",
+          "verso": "El que os llama es fiel, y por eso lo cumplirá."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Juan 1:6-8, 19-28",
+      "lecturaNombreNormalizado": "Jn1,6-8,19-28",
+      "versos": [
+        {
+          "numero": "6",
+          "verso": "Hubo un hombre enviado por Dios, que se llamaba Juan."
+        },
+        {
+          "numero": "7",
+          "verso": "Éste vino como testigo, para dar testimonio de la luz, para que por él todos creyeran."
+        },
+        {
+          "numero": "8",
+          "verso": "No era él la luz, sino el que debía dar testimonio de la luz."
+        },
+        {
+          "numero": "19",
+          "verso": "Éste es el testimonio de Juan, cuando desde Jerusalén los judíos le enviaron sacerdotes y levitas para que le preguntaran: «¿Tú quién eres?»."
+        },
+        {
+          "numero": "20",
+          "verso": "Entonces él confesó la verdad y no la negó, y declaró: —Yo no soy el Cristo."
+        },
+        {
+          "numero": "21",
+          "verso": "Y le preguntaron: —¿Entonces, qué? ¿Eres tú Elías? Y dijo: —No lo soy. —¿Eres tú el Profeta? —No —respondió."
+        },
+        {
+          "numero": "22",
+          "verso": "Por último le dijeron: —¿Quién eres, para que demos una respuesta a los que nos han enviado? ¿Qué dices de ti mismo?"
+        },
+        {
+          "numero": "23",
+          "verso": "Contestó: —Yo soy la voz del que clama en el desierto: «Haced recto el camino del Señor», como dijo el profeta Isaías."
+        },
+        {
+          "numero": "24",
+          "verso": "Los enviados eran de los fariseos."
+        },
+        {
+          "numero": "25",
+          "verso": "Le preguntaron: —¿Pues por qué bautizas si tú no eres el Cristo, ni Elías, ni el Profeta?"
+        },
+        {
+          "numero": "26",
+          "verso": "Juan les respondió: —Yo bautizo con agua, pero en medio de vosotros está uno a quien no conocéis."
+        },
+        {
+          "numero": "27",
+          "verso": "Él es el que viene después de mí, a quien yo no soy digno de desatarle la correa de la sandalia."
+        },
+        {
+          "numero": "28",
+          "verso": "Esto sucedió en Betania, al otro lado del Jordán, donde Juan estaba bautizando."
+        }
+      ]
+    }
+  ]
+}

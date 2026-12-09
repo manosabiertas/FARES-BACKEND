@@ -1,0 +1,246 @@
+{
+  "fecha": "2027-05-09",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Hechos 1:1-11",
+      "lecturaNombreNormalizado": "Hch1,1-11",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Escribí el primer libro, Teófilo, sobre todo lo que Jesús comenzó a hacer y enseñar"
+        },
+        {
+          "numero": "2",
+          "verso": "hasta el día en que, después de haber dado instrucciones por el Espíritu Santo a los apóstoles que él había elegido, fue elevado al cielo."
+        },
+        {
+          "numero": "3",
+          "verso": "También después de su Pasión, él se presentó vivo ante ellos con muchas pruebas: se les apareció durante cuarenta días y les habló de lo referente al Reino de Dios."
+        },
+        {
+          "numero": "4",
+          "verso": "Mientras estaba a la mesa con ellos les mandó no ausentarse de Jerusalén, sino esperar la promesa del Padre: —La que oísteis de mis labios:"
+        },
+        {
+          "numero": "5",
+          "verso": "que Juan bautizó con agua; vosotros, en cambio, seréis bautizados en el Espíritu Santo dentro de pocos días."
+        },
+        {
+          "numero": "6",
+          "verso": "Los que estaban reunidos allí le hicieron esta pregunta: —Señor, ¿es ahora cuando vas a restaurar el Reino de Israel?"
+        },
+        {
+          "numero": "7",
+          "verso": "Él les contestó: —No es cosa vuestra conocer los tiempos o momentos que el Padre ha fijado con su poder,"
+        },
+        {
+          "numero": "8",
+          "verso": "sino que recibiréis la fuerza del Espíritu Santo, que descenderá sobre vosotros, y seréis mis testigos en Jerusalén, en toda Judea y Samaría, y hasta los confines de la tierra."
+        },
+        {
+          "numero": "9",
+          "verso": "Y después de decir esto, mientras ellos lo observaban, se elevó, y una nube lo ocultó a sus ojos."
+        },
+        {
+          "numero": "10",
+          "verso": "Estaban mirando atentamente al cielo mientras él se iba, cuando se presentaron ante ellos dos hombres con vestiduras blancas"
+        },
+        {
+          "numero": "11",
+          "verso": "que dijeron: —Hombres de Galilea, ¿qué hacéis mirando al cielo? Este mismo Jesús, que de entre vosotros ha sido elevado al cielo, vendrá de igual manera a como le habéis visto subir al cielo."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 47:2-3, 6-9",
+      "lecturaNombreNormalizado": "Sal47,2-3,6-9",
+      "versos": [
+        {
+          "numero": "2",
+          "verso": "Pueblos todos, batid palmas, aclamad a Dios con voces de júbilo."
+        },
+        {
+          "numero": "3",
+          "verso": "Porque el Señor es el Altísimo, temible, el gran Rey en toda la tierra."
+        },
+        {
+          "numero": "6",
+          "verso": "Dios sube entre aclamaciones, el Señor, al sonar de trompetas."
+        },
+        {
+          "numero": "7",
+          "verso": "Cantad himnos a Dios, cantad, cantad himnos a nuestro rey, cantad."
+        },
+        {
+          "numero": "8",
+          "verso": "Que Dios es el rey de toda la tierra, cantadle el himno más bello."
+        },
+        {
+          "numero": "9",
+          "verso": "Dios reina sobre las naciones; Dios está sentado en su santo trono."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "Efesios 1:17-23",
+      "lecturaNombreNormalizado": "Ef1,17-23",
+      "versos": [
+        {
+          "numero": "17",
+          "verso": "para que el Dios de nuestro Señor Jesucristo, el Padre de la gloria, os conceda el Espíritu de sabiduría y de revelación para conocerle;"
+        },
+        {
+          "numero": "18",
+          "verso": "iluminando los ojos de vuestro corazón, para que sepáis cuál es la esperanza a la que os llama, cuáles las riquezas de gloria dejadas en su herencia a los santos,"
+        },
+        {
+          "numero": "19",
+          "verso": "y cuál es la suprema grandeza de su poder en favor de nosotros, los creyentes, según la eficacia de su fuerza poderosa."
+        },
+        {
+          "numero": "20",
+          "verso": "Él la ha puesto por obra en Cristo resucitándole de entre los muertos y sentándole a su derecha en los cielos,"
+        },
+        {
+          "numero": "21",
+          "verso": "por encima de todo principado, potestad, virtud y dominación y de todo cuanto existe, no sólo en este mundo sino también en el venidero."
+        },
+        {
+          "numero": "22",
+          "verso": "Todo lo sometió bajo sus pies y a él lo constituyó cabeza de todas las cosas en favor de la Iglesia,"
+        },
+        {
+          "numero": "23",
+          "verso": "que es su cuerpo, la plenitud de quien llena todo en todas las cosas."
+        },
+        {
+          "numero": "1",
+          "verso": "Así pues, os ruego yo, el prisionero por el Señor, que viváis una vida digna de la vocación a la que habéis sido llamados,"
+        },
+        {
+          "numero": "2",
+          "verso": "con toda humildad y mansedumbre, con longanimidad, sobrellevándoos unos a otros con caridad,"
+        },
+        {
+          "numero": "3",
+          "verso": "continuamente dispuestos a conservar la unidad del Espíritu con el vínculo de la paz."
+        },
+        {
+          "numero": "4",
+          "verso": "Un solo Cuerpo y un solo Espíritu, como habéis sido llamados a una sola esperanza: la de vuestra vocación."
+        },
+        {
+          "numero": "5",
+          "verso": "Un solo Señor, una sola fe, un solo bautismo,"
+        },
+        {
+          "numero": "6",
+          "verso": "un solo Dios y Padre de todos: el que está sobre todos, por todos y en todos."
+        },
+        {
+          "numero": "7",
+          "verso": "A cada uno de nosotros, sin embargo, ha sido dada la gracia en la medida en que Cristo quiere otorgar sus dones."
+        },
+        {
+          "numero": "8",
+          "verso": "Por esto dice: Subiendo a lo alto llevó cautiva la cautividad y concedió dones a los hombres."
+        },
+        {
+          "numero": "9",
+          "verso": "¿Qué significa «subió» sino que primero descendió a las regiones inferiores de la tierra?"
+        },
+        {
+          "numero": "10",
+          "verso": "El que bajó es el mismo que subió por encima de todos los cielos, para llevarlo todo a la plenitud."
+        },
+        {
+          "numero": "11",
+          "verso": "Él constituyó a algunos como apóstoles, a otros profetas, a otros evangelizadores, a otros pastores y doctores,"
+        },
+        {
+          "numero": "12",
+          "verso": "a fin de que trabajen en perfeccionar a los santos cumpliendo con su ministerio, para la edificación del cuerpo de Cristo,"
+        },
+        {
+          "numero": "13",
+          "verso": "hasta que lleguemos todos a la unidad de la fe y del conocimiento del Hijo de Dios, al hombre perfecto, a la medida de la plenitud de Cristo,"
+        },
+        {
+          "numero": "1",
+          "verso": "Así pues, os ruego yo, el prisionero por el Señor, que viváis una vida digna de la vocación a la que habéis sido llamados,"
+        },
+        {
+          "numero": "2",
+          "verso": "con toda humildad y mansedumbre, con longanimidad, sobrellevándoos unos a otros con caridad,"
+        },
+        {
+          "numero": "3",
+          "verso": "continuamente dispuestos a conservar la unidad del Espíritu con el vínculo de la paz."
+        },
+        {
+          "numero": "4",
+          "verso": "Un solo Cuerpo y un solo Espíritu, como habéis sido llamados a una sola esperanza: la de vuestra vocación."
+        },
+        {
+          "numero": "5",
+          "verso": "Un solo Señor, una sola fe, un solo bautismo,"
+        },
+        {
+          "numero": "6",
+          "verso": "un solo Dios y Padre de todos: el que está sobre todos, por todos y en todos."
+        },
+        {
+          "numero": "7",
+          "verso": "A cada uno de nosotros, sin embargo, ha sido dada la gracia en la medida en que Cristo quiere otorgar sus dones."
+        },
+        {
+          "numero": "11",
+          "verso": "Él constituyó a algunos como apóstoles, a otros profetas, a otros evangelizadores, a otros pastores y doctores,"
+        },
+        {
+          "numero": "12",
+          "verso": "a fin de que trabajen en perfeccionar a los santos cumpliendo con su ministerio, para la edificación del cuerpo de Cristo,"
+        },
+        {
+          "numero": "13",
+          "verso": "hasta que lleguemos todos a la unidad de la fe y del conocimiento del Hijo de Dios, al hombre perfecto, a la medida de la plenitud de Cristo,"
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Marcos 16:15-20",
+      "lecturaNombreNormalizado": "Mc16,15-20",
+      "versos": [
+        {
+          "numero": "15",
+          "verso": "Y les dijo: —Id al mundo entero y predicad el Evangelio a todo lo creado."
+        },
+        {
+          "numero": "16",
+          "verso": "El que crea y sea bautizado será salvado; pero el que no crea será condenado."
+        },
+        {
+          "numero": "17",
+          "verso": "A los que crean acompañarán estos signos: en mi nombre expulsarán demonios, hablarán lenguas nuevas,"
+        },
+        {
+          "numero": "18",
+          "verso": "agarrarán serpientes con las manos y, si bebieran algún veneno, no les dañará; impondrán las manos sobre los enfermos y quedarán curados."
+        },
+        {
+          "numero": "19",
+          "verso": "El Señor, Jesús, después de hablarles, se elevó al cielo y está sentado a la derecha de Dios."
+        },
+        {
+          "numero": "20",
+          "verso": "Y ellos, partiendo de allí, predicaron por todas partes, y el Señor cooperaba y confirmaba la palabra con los milagros que la acompañaban."
+        }
+      ]
+    }
+  ]
+}

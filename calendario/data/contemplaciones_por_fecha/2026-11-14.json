@@ -1,0 +1,99 @@
+{
+  "fecha": "2026-11-14",
+  "color": "rojo",
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "3 Juan 5-8",
+      "lecturaNombreNormalizado": "3Juan5-8",
+      "versos": [
+        {
+          "numero": "5",
+          "verso": "Queridísimo, en tu conducta con los hermanos, incluso con los forasteros, te portas como corresponde a un fiel."
+        },
+        {
+          "numero": "6",
+          "verso": "Ellos dieron testimonio de tu caridad en presencia de la Iglesia. Y harás bien en proveerles para su viaje de una manera digna de Dios;"
+        },
+        {
+          "numero": "7",
+          "verso": "pues por el Nombre se pusieron en camino sin aceptar nada de los gentiles."
+        },
+        {
+          "numero": "8",
+          "verso": "Por eso, nosotros debemos acogerlos, para ser cooperadores de la verdad."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo Responsorial",
+      "lecturaNombre": "Salmo 112:1-6",
+      "lecturaNombreNormalizado": "Sal112,1-6",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Aleluya. (Alef) Dichoso el hombre que teme al Señor,\n(Bet) y se complace de lleno en sus mandamientos."
+        },
+        {
+          "numero": "2",
+          "verso": "(Guímel) Poderoso en la tierra será su linaje. (Dálet) Bendita será la descendencia de los rectos."
+        },
+        {
+          "numero": "3",
+          "verso": "(He) En su casa habrá fortuna y riqueza; (Vav) su justicia permanecerá para siempre."
+        },
+        {
+          "numero": "4",
+          "verso": "(Záin) Para los rectos brilla como luz en las tinieblas, (Het) el clemente, compasivo y justo."
+        },
+        {
+          "numero": "5",
+          "verso": "(Tet) Feliz el hombre compasivo y que presta, (Yod) y que administra sus asuntos con justicia;"
+        },
+        {
+          "numero": "6",
+          "verso": "(Kaf) no vacilará jamás. (Lámed) El justo será siempre recordado;"
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Lucas 18:1-8",
+      "lecturaNombreNormalizado": "Lc18,1-8",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Les proponía una parábola sobre la necesidad de orar siempre y no desfallecer,"
+        },
+        {
+          "numero": "2",
+          "verso": "diciendo: —Había en una ciudad un juez que no temía a Dios ni respetaba a los hombres."
+        },
+        {
+          "numero": "3",
+          "verso": "También había en aquella ciudad una viuda, que acudía a él diciendo: «Hazme justicia ante mi adversario»."
+        },
+        {
+          "numero": "4",
+          "verso": "Y durante mucho tiempo no quiso. Sin embargo, al final se dijo a sí mismo: «Aunque no temo a Dios ni respeto a los hombres,"
+        },
+        {
+          "numero": "5",
+          "verso": "como esta viuda está molestándome, le haré justicia, para que no siga viniendo a importunarme»."
+        },
+        {
+          "numero": "6",
+          "verso": "Concluyó el Señor: —Prestad atención a lo que dice el juez injusto."
+        },
+        {
+          "numero": "7",
+          "verso": "¿Acaso Dios no hará justicia a sus elegidos que claman a Él día y noche, y les hará esperar?"
+        },
+        {
+          "numero": "8",
+          "verso": "Os aseguro que les hará justicia sin tardanza. Pero cuando venga el Hijo del Hombre, ¿encontrará fe sobre la tierra?"
+        }
+      ]
+    }
+  ]
+}

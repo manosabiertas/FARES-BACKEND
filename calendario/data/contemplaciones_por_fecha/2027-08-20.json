@@ -1,0 +1,115 @@
+{
+  "fecha": "2027-08-20",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Rut 1:1, 3-6, 14-16, 22",
+      "lecturaNombreNormalizado": "Rut1,1,3-6,14-16,22",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "En los días de los jueces hubo una gran hambre en el país, y un hombre de Belén de Judá se marchó a vivir a los campos de Moab junto con su mujer y sus dos hijos."
+        },
+        {
+          "numero": "3",
+          "verso": "Cuando murió Elimélec, el marido de Noemí, ella se quedó con sus dos hijos;"
+        },
+        {
+          "numero": "4",
+          "verso": "éstos tomaron mujeres moabitas, una se llamaba Orpá y la otra Rut, y permanecieron allí unos diez años"
+        },
+        {
+          "numero": "5",
+          "verso": "al cabo de los cuales murieron los dos, Majlón y Quilyón. La mujer se quedó sin su marido y sin sus dos hijos."
+        },
+        {
+          "numero": "6",
+          "verso": "Entonces, como Noemí había oído en los campos de Moab que el Señor había visitado a su pueblo para darles pan, se dispuso a volver desde los campos de Moab con sus dos nueras."
+        },
+        {
+          "numero": "14",
+          "verso": "Entonces ellas de nuevo prorrumpieron en llanto. Orpá besó a su suegra y después se marchó; sin embargo Rut se quedó con ella."
+        },
+        {
+          "numero": "15",
+          "verso": "Noemí le insistió: —Mira que tu cuñada regresa a su pueblo y a sus dioses, ¡vete con ella!"
+        },
+        {
+          "numero": "16",
+          "verso": "Pero Rut le respondió: —No me obligues a marcharme y a alejarme de ti, pues adonde vayas iré y donde pases las noches las pasaré yo; tu pueblo será mi pueblo y tu Dios será mi Dios;"
+        },
+        {
+          "numero": "22",
+          "verso": "De este modo regresó Noemí desde los campos de Moab acompañada de su nuera Rut, la moabita; llegaron a Belén al comienzo de la siega de la cebada."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 146:5-10",
+      "lecturaNombreNormalizado": "Sal146,5-10",
+      "versos": [
+        {
+          "numero": "5",
+          "verso": "Dichoso el que tiene su auxilio en el Dios de Jacob, su esperanza en el Señor, su Dios,"
+        },
+        {
+          "numero": "6",
+          "verso": "que hizo los cielos y la tierra, el mar y cuanto hay en él; que guarda fidelidad eternamente;"
+        },
+        {
+          "numero": "7",
+          "verso": "que hace justicia a los oprimidos, da pan a los hambrientos. El Señor libera a los cautivos;"
+        },
+        {
+          "numero": "8",
+          "verso": "el Señor abre los ojos a los ciegos; el Señor endereza a los que se encorvan; el Señor ama a los justos."
+        },
+        {
+          "numero": "9",
+          "verso": "El Señor guarda a los extranjeros, sustenta al huérfano y a la viuda, pero tuerce el camino de los impíos."
+        },
+        {
+          "numero": "10",
+          "verso": "El Señor reina eternamente, tu Dios, Sión, de generación en generación."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Mateo 22:34-40",
+      "lecturaNombreNormalizado": "Mt22,34-40",
+      "versos": [
+        {
+          "numero": "34",
+          "verso": "Los fariseos, al oír que había hecho callar a los saduceos, se pusieron de acuerdo,"
+        },
+        {
+          "numero": "35",
+          "verso": "y uno de ellos, doctor de la ley, le preguntó para tentarle:"
+        },
+        {
+          "numero": "36",
+          "verso": "—Maestro, ¿cuál es el mandamiento principal de la Ley?"
+        },
+        {
+          "numero": "37",
+          "verso": "Él le respondió: —Amarás al Señor tu Dios con todo tu corazón y con toda tu alma y con toda tu mente."
+        },
+        {
+          "numero": "38",
+          "verso": "Éste es el mayor y el primer mandamiento."
+        },
+        {
+          "numero": "39",
+          "verso": "El segundo es como éste: Amarás a tu prójimo como a ti mismo."
+        },
+        {
+          "numero": "40",
+          "verso": "De estos dos mandamientos dependen toda la Ley y los Profetas."
+        }
+      ]
+    }
+  ]
+}

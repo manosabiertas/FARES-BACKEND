@@ -1,0 +1,127 @@
+{
+  "fecha": "2026-12-21",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "El Cantar de los Cantares 2:8-14",
+      "lecturaNombreNormalizado": "ElCantardelosCantares2,8-14",
+      "versos": [
+        {
+          "numero": "8",
+          "verso": "¡La voz de mi amado! Ya está aquí, ya viene saltando por los montes, brincando por los cerros."
+        },
+        {
+          "numero": "9",
+          "verso": "Mi amado parece una gacela, un cervatillo. Vedle. Está detrás de nuestra tapia. Mira por las ventanas, atisba por las celosías."
+        },
+        {
+          "numero": "10",
+          "verso": "Toma la palabra mi amado y me dice: ¡Levántate, ven, amada mía, hermosa mía, vente!"
+        },
+        {
+          "numero": "11",
+          "verso": "Que ya pasó el invierno, las lluvias ya cesaron, se fueron."
+        },
+        {
+          "numero": "12",
+          "verso": "Aparecieron los brotes en el campo, ha llegado el tiempo de la poda, y el arrullo de la tórtola se escucha en nuestros campos."
+        },
+        {
+          "numero": "13",
+          "verso": "La higuera comienza a madurar sus frutos, las viñas en flor ya exhalan su fragancia. ¡Levántate, ven, amada mía, hermosa mía, vente!"
+        },
+        {
+          "numero": "14",
+          "verso": "Paloma mía, en los huecos de las peñas, en los escondites de los riscos, muéstrame tu cara, hazme escuchar tu voz: porque tu voz es dulce, y tu cara muy bella."
+        },
+        {
+          "numero": "14",
+          "verso": "Canta de gozo, hija de Sión, alborózate, Israel, alégrate y disfruta de todo corazón, hija de Jerusalén."
+        },
+        {
+          "numero": "15",
+          "verso": "El Señor revocó tu sentencia, echó afuera a tus enemigos; el Señor, Rey de Israel, está en medio de ti; no temerás más la desgracia."
+        },
+        {
+          "numero": "16",
+          "verso": "Aquel día se dirá a Jerusalén: «¡No temas, Sión, no desfallezcan tus manos!"
+        },
+        {
+          "numero": "17",
+          "verso": "El Señor, tu Dios, está en medio de ti como poderoso Salvador. Él disfrutará de ti con alegría, te renovará su amor, se regocijará en ti con canto alegre,"
+        },
+        {
+          "numero": "18",
+          "verso": "como en los días de fiesta». «Reuniré de ti a los que están en agobio para quitarles la deshonra."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 33:2-3, 11-12, 20-21",
+      "lecturaNombreNormalizado": "Sal33,2-3,11-12,20-21",
+      "versos": [
+        {
+          "numero": "2",
+          "verso": "Alabad al Señor con la cítara, entonadle salmos con el arpa de diez cuerdas."
+        },
+        {
+          "numero": "3",
+          "verso": "Cantadle un cántico nuevo, acompasadlo con sonidos de trompeta."
+        },
+        {
+          "numero": "11",
+          "verso": "Pero el designio del Señor se mantiene eternamente, los proyectos de su corazón, de generación en generación."
+        },
+        {
+          "numero": "12",
+          "verso": "Dichosa la nación cuyo Dios es el Señor, el pueblo que Él se eligió como heredad."
+        },
+        {
+          "numero": "20",
+          "verso": "Nuestra alma espera en el Señor, Él es nuestro socorro y nuestro escudo;"
+        },
+        {
+          "numero": "21",
+          "verso": "en Él se alegra nuestro corazón, en su santo Nombre confiamos."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Lucas 1:39-45",
+      "lecturaNombreNormalizado": "Lc1,39-45",
+      "versos": [
+        {
+          "numero": "39",
+          "verso": "Por aquellos días, María se levantó y marchó deprisa a la montaña, a una ciudad de Judá;"
+        },
+        {
+          "numero": "40",
+          "verso": "y entró en casa de Zacarías y saludó a Isabel."
+        },
+        {
+          "numero": "41",
+          "verso": "Y cuando oyó Isabel el saludo de María, el niño saltó en su seno, e Isabel quedó llena del Espíritu Santo;"
+        },
+        {
+          "numero": "42",
+          "verso": "y exclamando en voz alta, dijo: —Bendita tú entre las mujeres y bendito es el fruto de tu vientre."
+        },
+        {
+          "numero": "43",
+          "verso": "¿De dónde a mí tanto bien, que venga la madre de mi Señor a visitarme?"
+        },
+        {
+          "numero": "44",
+          "verso": "Pues en cuanto llegó tu saludo a mis oídos, el niño saltó de gozo en mi seno;"
+        },
+        {
+          "numero": "45",
+          "verso": "y bienaventurada la que ha creído, porque se cumplirán las cosas que se le han dicho de parte del Señor."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "fecha": "2027-02-14",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Génesis 9:8-15",
+      "lecturaNombreNormalizado": "Gn9,8-15",
+      "versos": [
+        {
+          "numero": "8",
+          "verso": "Dijo Dios a Noé y, con él, a sus hijos:"
+        },
+        {
+          "numero": "9",
+          "verso": "—He aquí que yo establezco mi alianza con vosotros y con vuestra descendencia;"
+        },
+        {
+          "numero": "10",
+          "verso": "con todo ser vivo que esté con vosotros —aves, ganados y todos los animales de la tierra que os acompañan—, con todo lo que ha salido del arca y con todos los vivientes de la tierra."
+        },
+        {
+          "numero": "11",
+          "verso": "Establezco, pues, mi alianza con vosotros: nunca más será exterminada toda carne por las aguas del diluvio, ni habrá más diluvio para destruir la tierra."
+        },
+        {
+          "numero": "12",
+          "verso": "Y añadió Dios: —Ésta es la señal de la alianza que establezco entre yo y vosotros, y todo ser vivo que esté con vosotros, para generaciones perpetuas:"
+        },
+        {
+          "numero": "13",
+          "verso": "Pongo mi arco en las nubes, que servirá de señal de la alianza entre yo y la tierra."
+        },
+        {
+          "numero": "14",
+          "verso": "Cuando yo haga nublarse la tierra, aparecerá el arco en las nubes,"
+        },
+        {
+          "numero": "15",
+          "verso": "y me acordaré de la alianza entre yo y vosotros, y todo ser vivo, toda carne; y las aguas no serán ya más un diluvio que destruya toda carne."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 25:4-9",
+      "lecturaNombreNormalizado": "Sal25,4-9",
+      "versos": [
+        {
+          "numero": "4",
+          "verso": "(Dálet) Muéstrame, Señor, tus caminos, enséñame tus sendas."
+        },
+        {
+          "numero": "5",
+          "verso": "(He) Hazme caminar en tu fidelidad, instrúyeme, pues Tú eres mi Dios salvador, (Vav) y en Ti espero todo el día."
+        },
+        {
+          "numero": "6",
+          "verso": "(Záin) Acuérdate, Señor, de tu misericordia y de tu amor, que son eternos."
+        },
+        {
+          "numero": "7",
+          "verso": "(Het) No recuerdes los pecados y delitos de mi juventud. Acuérdate de mí según tu misericordia, por tu bondad, ¡Señor!"
+        },
+        {
+          "numero": "8",
+          "verso": "(Tet) El Señor es bueno y recto; por eso muestra el camino a los pecadores,"
+        },
+        {
+          "numero": "9",
+          "verso": "(Yod) guía a los mansos en la justicia, enseña su camino a los humildes."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "1 Pedro 3:18-22",
+      "lecturaNombreNormalizado": "1Pedro3,18-22",
+      "versos": [
+        {
+          "numero": "18",
+          "verso": "Porque también Cristo padeció una vez para siempre por los pecados, el justo por los injustos, para llevaros a Dios. Fue muerto en la carne, pero vivificado en el espíritu."
+        },
+        {
+          "numero": "19",
+          "verso": "En él se fue a predicar también a los espíritus cautivos,"
+        },
+        {
+          "numero": "20",
+          "verso": "en otro tiempo incrédulos, cuando en tiempos de Noé les esperaba Dios pacientemente, mientras se construía el arca. En ella, unos pocos —ocho personas— fueron salvados a través del agua."
+        },
+        {
+          "numero": "21",
+          "verso": "Esto era figura del bautismo, que ahora os salva, no por quitar la suciedad del cuerpo, sino por pedir firmemente a Dios una conciencia buena, por la resurrección de Jesucristo,"
+        },
+        {
+          "numero": "22",
+          "verso": "que, después de haber subido al cielo, está sentado a la diestra de Dios, con los ángeles, las potestades y las virtudes sometidos a él."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Marcos 1:12-15",
+      "lecturaNombreNormalizado": "Mc1,12-15",
+      "versos": [
+        {
+          "numero": "12",
+          "verso": "Enseguida el Espíritu lo impulsó hacia el desierto."
+        },
+        {
+          "numero": "13",
+          "verso": "Y estuvo en el desierto cuarenta días mientras era tentado por Satanás. Estaba con los animales, y los ángeles le servían."
+        },
+        {
+          "numero": "14",
+          "verso": "Después de haber sido apresado Juan, vino Jesús a Galilea predicando el Evangelio de Dios,"
+        },
+        {
+          "numero": "15",
+          "verso": "y diciendo: —El tiempo se ha cumplido y el Reino de Dios está al llegar; convertíos y creed en el Evangelio."
+        }
+      ]
+    }
+  ]
+}

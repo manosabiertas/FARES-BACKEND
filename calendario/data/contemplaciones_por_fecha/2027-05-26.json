@@ -1,0 +1,143 @@
+{
+  "fecha": "2027-05-26",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Eclesiástico 36:1, 4-5, 10-17",
+      "lecturaNombreNormalizado": "Eclo36,1,4-5,10-17",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Ten piedad de nosotros, Señor Dios del universo; míranos, muéstranos la luz de tus misericordias."
+        },
+        {
+          "numero": "5",
+          "verso": "Que te reconozcan, como nosotros reconocimos que no existe otro Dios fuera de ti, Señor."
+        },
+        {
+          "numero": "6",
+          "verso": "Renueva tus signos y repite tus maravillas."
+        },
+        {
+          "numero": "7",
+          "verso": "Glorifica tu mano y tu brazo diestro."
+        },
+        {
+          "numero": "13",
+          "verso": "Reúne todas las tribus de Jacob y dales la heredad como al principio."
+        },
+        {
+          "numero": "14",
+          "verso": "Ten piedad, Señor, del pueblo llamado con tu Nombre, de Israel, a quien declaraste primogénito."
+        },
+        {
+          "numero": "15",
+          "verso": "Ten piedad de tu ciudad santa, de Jerusalén, lugar de tu descanso."
+        },
+        {
+          "numero": "16",
+          "verso": "Llena a Sión de tu majestad, y de tu gloria a tu Templo."
+        },
+        {
+          "numero": "17",
+          "verso": "Testifica cuáles desde el principio son tus criaturas, y cumple las profecías hechas en tu Nombre."
+        },
+        {
+          "numero": "18",
+          "verso": "Da su recompensa a quienes esperan en Ti, y que tus profetas sean dignos de crédito. Escucha, Señor, la oración de tus siervos,"
+        },
+        {
+          "numero": "19",
+          "verso": "según el beneplácito sobre tu pueblo. Dirígenos por el camino de la justicia; que sepan cuantos habitan la tierra que Tú eres el Señor, el Dios eterno."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 79:8-9, 11, 13",
+      "lecturaNombreNormalizado": "Sal79,8-9,11,13",
+      "versos": [
+        {
+          "numero": "8",
+          "verso": "No nos recuerdes nuestras culpas antiguas, que pronto nos preceda tu compasión, pues estamos en miseria extrema."
+        },
+        {
+          "numero": "9",
+          "verso": "Socórrenos, oh Dios, Salvador nuestro, por la gloria de tu Nombre; sálvanos, borra nuestros pecados, por amor de tu Nombre."
+        },
+        {
+          "numero": "11",
+          "verso": "Llegue a tu presencia el gemido del cautivo. Conforme a la grandeza de tu brazo, libra a los destinados a la muerte."
+        },
+        {
+          "numero": "13",
+          "verso": "Nosotros, tu pueblo, ovejas de tu rebaño, te daremos gracias por siempre, y proclamaremos tu alabanza de generación en generación."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Marcos 10:32-45",
+      "lecturaNombreNormalizado": "Mc10,32-45",
+      "versos": [
+        {
+          "numero": "32",
+          "verso": "Iban de camino subiendo a Jerusalén. Jesús los precedía y ellos estaban sorprendidos: los que le seguían tenían miedo. Tomó de nuevo consigo a los doce y comenzó a decirles lo que le iba a suceder:"
+        },
+        {
+          "numero": "33",
+          "verso": "—Mirad, subimos a Jerusalén, y el Hijo del Hombre será entregado a los príncipes de los sacerdotes y a los escribas; le condenarán a muerte y le entregarán a los gentiles;"
+        },
+        {
+          "numero": "34",
+          "verso": "se burlarán de él, le escupirán, lo azotarán y lo matarán, pero después de tres días resucitará."
+        },
+        {
+          "numero": "35",
+          "verso": "Entonces se acercan a él Santiago y Juan, los hijos de Zebedeo, diciéndole: —Maestro, queremos que nos concedas lo que te vamos a pedir."
+        },
+        {
+          "numero": "36",
+          "verso": "Él les dijo: —¿Qué queréis que os haga?"
+        },
+        {
+          "numero": "37",
+          "verso": "Y ellos le contestaron: —Concédenos sentarnos uno a tu derecha y otro a tu izquierda en tu gloria."
+        },
+        {
+          "numero": "38",
+          "verso": "Y Jesús les dijo: —No sabéis lo que pedís. ¿Podéis beber el cáliz que yo bebo, o ser bautizados con el bautismo con que yo soy bautizado?"
+        },
+        {
+          "numero": "39",
+          "verso": "—Podemos —le dijeron ellos. Jesús les dijo: —Beberéis el cáliz que yo bebo y seréis bautizados con el bautismo con que yo soy bautizado;"
+        },
+        {
+          "numero": "40",
+          "verso": "pero sentarse a mi derecha o a mi izquierda no me corresponde concederlo, sino que es para quienes está dispuesto."
+        },
+        {
+          "numero": "41",
+          "verso": "Al oír esto los diez comenzaron a indignarse contra Santiago y Juan."
+        },
+        {
+          "numero": "42",
+          "verso": "Entonces Jesús les llamó y les dijo: —Sabéis que los que figuran como jefes de las naciones las oprimen, y los poderosos las avasallan."
+        },
+        {
+          "numero": "43",
+          "verso": "No tiene que ser así entre vosotros; al contrario: quien quiera llegar a ser grande entre vosotros, que sea vuestro servidor;"
+        },
+        {
+          "numero": "44",
+          "verso": "y quien entre vosotros quiera ser el primero, que sea esclavo de todos:"
+        },
+        {
+          "numero": "45",
+          "verso": "porque el Hijo del Hombre no ha venido a ser servido, sino a servir y a dar su vida en redención de muchos."
+        }
+      ]
+    }
+  ]
+}

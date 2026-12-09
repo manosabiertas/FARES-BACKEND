@@ -1,0 +1,130 @@
+{
+  "fecha": "2027-04-18",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Hechos 4:8-12",
+      "lecturaNombreNormalizado": "Hch4,8-12",
+      "versos": [
+        {
+          "numero": "8",
+          "verso": "Entonces Pedro, lleno del Espíritu Santo, les respondió: —Jefes del pueblo y ancianos,"
+        },
+        {
+          "numero": "9",
+          "verso": "si nos interrogáis hoy sobre el bien realizado a un hombre enfermo, y por quién ha sido sanado,"
+        },
+        {
+          "numero": "10",
+          "verso": "quede claro a todos vosotros y a todo el pueblo de Israel que ha sido por el nombre de Jesucristo Nazareno, a quien vosotros crucificasteis y a quien Dios resucitó de entre los muertos; por él se presenta éste sano ante vosotros."
+        },
+        {
+          "numero": "11",
+          "verso": "Él es la piedra que, rechazada por vosotros los constructores, ha llegado a ser la piedra angular."
+        },
+        {
+          "numero": "12",
+          "verso": "»Y en ningún otro está la salvación; pues no hay ningún otro nombre bajo el cielo dado a los hombres, por el que tengamos que ser salvados."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 118:1, 8-9, 21-23, 26, 28-29",
+      "lecturaNombreNormalizado": "Sal118,1,8-9,21-23,26,28-29",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "¡Aleluya! Dad gracias al Señor porque es bueno, porque es eterna su misericordia."
+        },
+        {
+          "numero": "8",
+          "verso": "Mejor es refugiarse en el Señor que confiar en el hombre."
+        },
+        {
+          "numero": "9",
+          "verso": "Mejor es refugiarse en el Señor que confiar en los príncipes."
+        },
+        {
+          "numero": "21",
+          "verso": "Te doy gracias, porque me has escuchado, y has sido mi salvación."
+        },
+        {
+          "numero": "22",
+          "verso": "La piedra que desecharon los constructores ésta ha llegado a ser la piedra angular."
+        },
+        {
+          "numero": "23",
+          "verso": "Es el Señor quien ha hecho esto y es admirable a nuestros ojos."
+        },
+        {
+          "numero": "26",
+          "verso": "Bendito el que viene en Nombre del Señor. Os bendecimos desde la Casa del Señor."
+        },
+        {
+          "numero": "28",
+          "verso": "Tú eres mi Dios, te doy gracias, Dios mío, yo te ensalzo."
+        },
+        {
+          "numero": "29",
+          "verso": "Dad gracias al Señor, porque es bueno, porque es eterna su misericordia."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "1 Juan 3:1-2",
+      "lecturaNombreNormalizado": "1Juan3,1-2",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Mirad qué amor tan grande nos ha mostrado el Padre: que nos llamemos hijos de Dios, ¡y lo somos! Por eso el mundo no nos conoce, porque no le conoció a Él."
+        },
+        {
+          "numero": "2",
+          "verso": "Queridísimos: ahora somos hijos de Dios, y aún no se ha manifestado lo que seremos. Sabemos que, cuando él se manifieste, seremos semejantes a él, porque le veremos tal como es."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Juan 10:11-18",
+      "lecturaNombreNormalizado": "Jn10,11-18",
+      "versos": [
+        {
+          "numero": "11",
+          "verso": "»Yo soy el buen pastor. El buen pastor da su vida por sus ovejas."
+        },
+        {
+          "numero": "12",
+          "verso": "El asalariado, el que no es pastor y al que no le pertenecen las ovejas, ve venir el lobo, abandona las ovejas y huye —y el lobo las arrebata y las dispersa—,"
+        },
+        {
+          "numero": "13",
+          "verso": "porque es asalariado y no le importan las ovejas."
+        },
+        {
+          "numero": "14",
+          "verso": "Yo soy el buen pastor, conozco las mías y las mías me conocen."
+        },
+        {
+          "numero": "15",
+          "verso": "Como el Padre me conoce a mí, así yo conozco al Padre, y doy mi vida por las ovejas."
+        },
+        {
+          "numero": "16",
+          "verso": "Tengo otras ovejas que no son de este redil, a ésas también es necesario que las traiga, y oirán mi voz y formarán un solo rebaño, con un solo pastor."
+        },
+        {
+          "numero": "17",
+          "verso": "Por eso me ama el Padre, porque doy mi vida para tomarla de nuevo."
+        },
+        {
+          "numero": "18",
+          "verso": "Nadie me la quita, sino que yo la doy libremente. Tengo potestad para darla y tengo potestad para recuperarla. Éste es el mandato que he recibido de mi Padre."
+        }
+      ]
+    }
+  ]
+}

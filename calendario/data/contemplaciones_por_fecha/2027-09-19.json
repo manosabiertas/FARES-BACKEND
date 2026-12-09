@@ -1,0 +1,134 @@
+{
+  "fecha": "2027-09-19",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Sabiduría 2:12, 17-20",
+      "lecturaNombreNormalizado": "Sab2,12,17-20",
+      "versos": [
+        {
+          "numero": "12",
+          "verso": "Preparemos trampas para el justo, pues nos es molesto: se opone a nuestros actos, nos echa en cara pecados contra la Ley, nos denuncia de faltas contra la educación que recibimos."
+        },
+        {
+          "numero": "17",
+          "verso": "Veamos si son veraces sus palabras, pongamos a prueba cómo es su salida."
+        },
+        {
+          "numero": "18",
+          "verso": "Si el justo es de verdad hijo de Dios, Él le amparará y le librará de manos de los adversarios."
+        },
+        {
+          "numero": "19",
+          "verso": "Sometámosle a prueba con ultraje y tortura para cerciorarnos de su rectitud y comprobar su paciencia."
+        },
+        {
+          "numero": "20",
+          "verso": "Condenémosle a muerte ignominiosa, pues, según sus palabras, Dios le asistirá»."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 54:3-8",
+      "lecturaNombreNormalizado": "Sal54,3-8",
+      "versos": [
+        {
+          "numero": "3",
+          "verso": "Dios mío, sálvame por tu Nombre, hazme justicia con tu poder."
+        },
+        {
+          "numero": "4",
+          "verso": "Dios mío, escucha mi oración, presta oídos a las palabras de mi boca."
+        },
+        {
+          "numero": "5",
+          "verso": "Porque se alzan contra mí los soberbios, buscan mi alma los crueles, sin tener a Dios en cuenta."
+        },
+        {
+          "numero": "6",
+          "verso": "Pero Dios es el que me ayuda, el Señor es el que sostiene mi vida."
+        },
+        {
+          "numero": "7",
+          "verso": "Haz que se vuelva el mal contra mis adversarios. Por tu fidelidad, destrúyelos."
+        },
+        {
+          "numero": "8",
+          "verso": "Te ofreceré un sacrificio voluntario, daré gracias a tu Nombre, Señor; porque es bueno."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "Santiago 3:16--4:3",
+      "lecturaNombreNormalizado": "Stg3,16--4,3",
+      "versos": [
+        {
+          "numero": "16",
+          "verso": "Porque donde hay celos y rencillas, allí hay desorden y toda clase de malas obras."
+        },
+        {
+          "numero": "17",
+          "verso": "En cambio, la sabiduría que viene de lo alto es, en primer lugar, pura, y además pacífica, indulgente, dócil, llena de misericordia y de buenos frutos, imparcial, sin hipocresía."
+        },
+        {
+          "numero": "18",
+          "verso": "Los que promueven la paz siembran con la paz el fruto de la justicia."
+        },
+        {
+          "numero": "1",
+          "verso": "¿De dónde proceden las guerras y las peleas entre vosotros? ¿Acaso no provienen de vuestras pasiones, que luchan en vuestros miembros?"
+        },
+        {
+          "numero": "2",
+          "verso": "Codiciáis, y no tenéis; matáis y tenéis envidia, y no podéis conseguir nada; lucháis y os hacéis la guerra. No tenéis porque no pedís."
+        },
+        {
+          "numero": "3",
+          "verso": "Pedís y no obtenéis, porque pedís mal, para derrochar en vuestros placeres."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Marcos 9:30-37",
+      "lecturaNombreNormalizado": "Mc9,30-37",
+      "versos": [
+        {
+          "numero": "30",
+          "verso": "Salieron de allí y atravesaron Galilea. Y no quería que nadie lo supiese,"
+        },
+        {
+          "numero": "31",
+          "verso": "porque iba instruyendo a sus discípulos. Y les decía: —El Hijo del Hombre va a ser entregado en manos de los hombres, y lo matarán, y después de muerto resucitará a los tres días."
+        },
+        {
+          "numero": "32",
+          "verso": "Pero ellos no entendían sus palabras y temían preguntarle."
+        },
+        {
+          "numero": "33",
+          "verso": "Y llegaron a Cafarnaún. Estando ya en casa, les preguntó: —¿De qué hablabais por el camino?"
+        },
+        {
+          "numero": "34",
+          "verso": "Pero ellos callaban, porque en el camino habían discutido entre sí sobre quién sería el mayor."
+        },
+        {
+          "numero": "35",
+          "verso": "Entonces se sentó y, llamando a los doce, les dijo: —Si alguno quiere ser el primero, que se haga el último de todos y servidor de todos."
+        },
+        {
+          "numero": "36",
+          "verso": "Y acercó a un niño, lo puso en medio de ellos, lo abrazó y les dijo:"
+        },
+        {
+          "numero": "37",
+          "verso": "—El que reciba en mi nombre a uno de estos niños, a mí me recibe; y quien me recibe, no me recibe a mí, sino al que me ha enviado."
+        }
+      ]
+    }
+  ]
+}

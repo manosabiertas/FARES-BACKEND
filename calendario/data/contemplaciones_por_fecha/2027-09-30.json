@@ -1,0 +1,139 @@
+{
+  "fecha": "2027-09-30",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Nehemías 8:1-12",
+      "lecturaNombreNormalizado": "Neh8,1-12",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Todo el pueblo se reunió como un solo hombre en la explanada que hay delante de la puerta de las Aguas y le dijeron a Esdras, el escriba, que trajera el libro de la Ley de Moisés, la que el Señor había impuesto a Israel."
+        },
+        {
+          "numero": "2",
+          "verso": "El día uno del mes séptimo el sacerdote Esdras trajo la Ley ante toda la asamblea, hombres y mujeres, ante todos los que tenían uso de razón."
+        },
+        {
+          "numero": "3",
+          "verso": "Desde que hubo luz hasta el medio día la leyó al frente de la explanada que hay delante de la puerta de las Aguas, ante los hombres, las mujeres y todos los que tenían uso de razón. Todo el pueblo prestaba oído al libro de la Ley."
+        },
+        {
+          "numero": "4",
+          "verso": "Esdras, el escriba, estaba de pie sobre un estrado de madera que habían preparado para la ocasión, y junto a él estaban Matatías, Sema, Anaías, Urías, Jilquías y Maasías a su derecha, y a su izquierda Pedaías, Misael, Malquías, Jasum, Jasbadaná, Zacarías y Mesulam."
+        },
+        {
+          "numero": "5",
+          "verso": "Esdras, el escriba, abrió el libro a la vista de todo el pueblo, pues sobresalía por encima de todos, y cuando lo abrió todo el pueblo se puso en pie."
+        },
+        {
+          "numero": "6",
+          "verso": "Esdras bendijo al Señor, el gran Dios, y todo el pueblo respondió: «¡Amén, amén!», alzando sus manos. Después se inclinaron y se postraron ante el Señor rostro en tierra."
+        },
+        {
+          "numero": "7",
+          "verso": "Josué, Bení, Serebías, Yamín, Acub, Sabtay, Hodías, Maasías, Quelitá, Azarías, Yozabad, Janán, Pelaías y los levitas instruían al pueblo en la Ley. El pueblo se mantenía en su sitio."
+        },
+        {
+          "numero": "8",
+          "verso": "Leían el libro de la Ley de Dios con claridad, explicando el sentido, para instruir con la lectura."
+        },
+        {
+          "numero": "9",
+          "verso": "Nehemías, que era el gobernador, el sacerdote Esdras, que leía, y los levitas, que instruían al pueblo, dijeron a todos: —¡Hoy es un día santo para el Señor, vuestro Dios! No os lamentéis ni lloréis. Pues todo el pueblo estaba llorando al escuchar las palabras de la Ley."
+        },
+        {
+          "numero": "10",
+          "verso": "Y les indicaron: —Id, comed manjares sustanciosos, escanciad bebidas dulces, y compartidlos con los que no tienen nada preparado, porque hoy es un día santo para nuestro Señor. No estéis tristes, porque el gozo del Señor es vuestra fortaleza."
+        },
+        {
+          "numero": "11",
+          "verso": "Los levitas calmaban a todo el pueblo diciendo: —Callad, que hoy es un día santo. No estéis tristes."
+        },
+        {
+          "numero": "12",
+          "verso": "Todo el pueblo se dispuso a comer, a beber, a compartir y a festejar con gran alegría el haber entendido las palabras que les habían manifestado."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 19:8-11",
+      "lecturaNombreNormalizado": "Sal19,8-11",
+      "versos": [
+        {
+          "numero": "8",
+          "verso": "La Ley del Señor es perfecta; reconforta el alma. El mandato del Señor es firme, instruye al sencillo."
+        },
+        {
+          "numero": "9",
+          "verso": "Los preceptos del Señor son rectos, alegran el corazón. Los mandamientos del Señor son puros, dan luz a los ojos."
+        },
+        {
+          "numero": "10",
+          "verso": "El temor del Señor es limpio, dura por siempre. Los juicios del Señor son veraces, son enteramente justos,"
+        },
+        {
+          "numero": "11",
+          "verso": "más preciosos que el oro, que el oro más fino, más dulces que la miel que destila el panal."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Lucas 10:1-12",
+      "lecturaNombreNormalizado": "Lc10,1-12",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Después de esto designó el Señor a otros setenta y dos, y los envió de dos en dos delante de él a toda ciudad y lugar adonde él había de ir."
+        },
+        {
+          "numero": "2",
+          "verso": "Y les decía: —La mies es mucha, pero los obreros pocos. Rogad, por tanto, al señor de la mies que envíe obreros a su mies."
+        },
+        {
+          "numero": "3",
+          "verso": "Id: mirad que yo os envío como corderos en medio de lobos."
+        },
+        {
+          "numero": "4",
+          "verso": "No llevéis bolsa ni alforja ni sandalias, y no saludéis a nadie por el camino."
+        },
+        {
+          "numero": "5",
+          "verso": "En la casa en que entréis decid primero: «Paz a esta casa»."
+        },
+        {
+          "numero": "6",
+          "verso": "Y si allí hubiera algún hijo de la paz, descansará sobre él vuestra paz; de lo contrario, retornará a vosotros."
+        },
+        {
+          "numero": "7",
+          "verso": "Permaneced en la misma casa comiendo y bebiendo de lo que tengan, porque el que trabaja merece su salario. No vayáis de casa en casa."
+        },
+        {
+          "numero": "8",
+          "verso": "Y en la ciudad donde entréis y os reciban, comed lo que os pongan;"
+        },
+        {
+          "numero": "9",
+          "verso": "curad a los enfermos que haya en ella y decidles: «El Reino de Dios está cerca de vosotros»."
+        },
+        {
+          "numero": "10",
+          "verso": "Pero en la ciudad donde entréis y no os acojan, salid a sus plazas y decid:"
+        },
+        {
+          "numero": "11",
+          "verso": "«Hasta el polvo de vuestra ciudad que se nos ha pegado a los pies lo sacudimos contra vosotros; pero sabed esto: el Reino de Dios está cerca»."
+        },
+        {
+          "numero": "12",
+          "verso": "Os digo que en aquel día Sodoma será tratada con menos rigor que aquella ciudad."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "fecha": "2027-09-13",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "1 Timoteo 2:1-8",
+      "lecturaNombreNormalizado": "1Timoteo2,1-8",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Por eso, te encarezco ante todo que se hagan súplicas, oraciones, peticiones y acciones de gracias por todos los hombres,"
+        },
+        {
+          "numero": "2",
+          "verso": "por los emperadores y todos los que ocupan altos cargos, para que pasemos una vida tranquila y serena con toda piedad y dignidad."
+        },
+        {
+          "numero": "3",
+          "verso": "Todo ello es bueno y agradable ante Dios, nuestro Salvador,"
+        },
+        {
+          "numero": "4",
+          "verso": "que quiere que todos los hombres se salven y lleguen al conocimiento de la verdad."
+        },
+        {
+          "numero": "5",
+          "verso": "Porque uno solo es Dios y uno solo también el mediador entre Dios y los hombres: Jesucristo hombre,"
+        },
+        {
+          "numero": "6",
+          "verso": "que se entregó a sí mismo en redención por todos. Éste es el testimonio dado a su debido tiempo."
+        },
+        {
+          "numero": "7",
+          "verso": "Yo he sido constituido mensajero y apóstol de ese testimonio —digo la verdad, no miento—, doctor de los gentiles en la fe y en la verdad."
+        },
+        {
+          "numero": "8",
+          "verso": "Por tanto, quiero que los hombres hagan oración en todo lugar, alzando sus manos inocentes, sin ira ni disensiones;"
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 28:2, 7-9",
+      "lecturaNombreNormalizado": "Sal28,2,7-9",
+      "versos": [
+        {
+          "numero": "2",
+          "verso": "Escucha mi voz suplicante cuando clamo a Ti, cuando levanto mis manos hacia tu santo Templo."
+        },
+        {
+          "numero": "7",
+          "verso": "El Señor es mi fuerza y mi escudo, en Él confió mi corazón y fui socorrido. Exulta mi corazón, con mi canto lo alabo."
+        },
+        {
+          "numero": "8",
+          "verso": "El Señor es fuerza para su pueblo, refugio de salvación para su Ungido."
+        },
+        {
+          "numero": "9",
+          "verso": "Salva a tu pueblo, bendice a tu heredad. Sé su pastor y su guía para siempre."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Lucas 7:1-10",
+      "lecturaNombreNormalizado": "Lc7,1-10",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Cuando terminó de decir todas estas palabras al pueblo que le escuchaba, entró en Cafarnaún."
+        },
+        {
+          "numero": "2",
+          "verso": "Había allí un centurión que tenía un siervo enfermo, a punto de morir, a quien estimaba mucho."
+        },
+        {
+          "numero": "3",
+          "verso": "Habiendo oído hablar de Jesús, le envió unos ancianos de los judíos para rogarle que viniera a curar a su siervo."
+        },
+        {
+          "numero": "4",
+          "verso": "Ellos, al llegar donde Jesús, le rogaban encarecidamente diciendo: —Merece que hagas esto,"
+        },
+        {
+          "numero": "5",
+          "verso": "porque aprecia a nuestro pueblo y él mismo nos ha construido la sinagoga."
+        },
+        {
+          "numero": "6",
+          "verso": "Jesús, pues, se puso en camino con ellos. Y no estaba ya lejos de la casa cuando el centurión le envió unos amigos para decirle: —Señor, no te tomes esa molestia, porque no soy digno de que entres en mi casa,"
+        },
+        {
+          "numero": "7",
+          "verso": "por eso ni siquiera yo mismo me he considerado digno de ir a tu encuentro. Pero dilo de palabra y mi criado quedará sano."
+        },
+        {
+          "numero": "8",
+          "verso": "Pues también yo soy un hombre sometido a disciplina y tengo soldados a mis órdenes. Le digo a uno: «Vete», y va; y a otro: «Ven», y viene; y a mi siervo: «Haz esto», y lo hace."
+        },
+        {
+          "numero": "9",
+          "verso": "Al oír esto, Jesús se admiró de él, y volviéndose a la multitud que le seguía, dijo: —Os digo que ni siquiera en Israel he encontrado una fe tan grande."
+        },
+        {
+          "numero": "10",
+          "verso": "Y cuando volvieron a casa, los enviados encontraron sano al siervo."
+        }
+      ]
+    }
+  ]
+}

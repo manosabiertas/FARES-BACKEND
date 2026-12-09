@@ -1,0 +1,134 @@
+{
+  "fecha": "2027-09-26",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Números 11:25-29",
+      "lecturaNombreNormalizado": "Nm11,25-29",
+      "versos": [
+        {
+          "numero": "25",
+          "verso": "Descendió el Señor en la nube y habló con él. Tomó del espíritu que había sobre Moisés y lo infundió sobre cada uno de los setenta ancianos. Y cuando el espíritu reposó sobre ellos se pusieron a profetizar. Pero no volvieron a hacerlo."
+        },
+        {
+          "numero": "26",
+          "verso": "Dos hombres se habían quedado en el campamento, uno se llamaba Eldad y el otro Medad. El espíritu reposó sobre ellos, pues eran de los señalados aunque no habían ido a la tienda, y se pusieron a profetizar en el campamento."
+        },
+        {
+          "numero": "27",
+          "verso": "Un muchacho corrió a referírselo a Moisés, y le dijo: —Eldad y Medad están profetizando en el campamento."
+        },
+        {
+          "numero": "28",
+          "verso": "Josué, hijo de Nun, ayudante de Moisés desde su juventud, replicó: —Señor mío, Moisés, prohíbeselo."
+        },
+        {
+          "numero": "29",
+          "verso": "Moisés le dijo: —¿Estás celoso por mí? ¡Ojalá todos los del pueblo del Señor fueran profetas porque el Señor les hubiera infundido su espíritu!"
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 19:8, 10, 12-14",
+      "lecturaNombreNormalizado": "Sal19,8,10,12-14",
+      "versos": [
+        {
+          "numero": "8",
+          "verso": "La Ley del Señor es perfecta; reconforta el alma. El mandato del Señor es firme, instruye al sencillo."
+        },
+        {
+          "numero": "10",
+          "verso": "El temor del Señor es limpio, dura por siempre. Los juicios del Señor son veraces, son enteramente justos,"
+        },
+        {
+          "numero": "12",
+          "verso": "Aunque tu siervo se instruya en ellos, y encuentre provecho en observarlos,"
+        },
+        {
+          "numero": "13",
+          "verso": "las inadvertencias, ¿quién las puede discernir? De las faltas ocultas, absuélveme."
+        },
+        {
+          "numero": "14",
+          "verso": "Preserva a tu siervo de las arrogancias, que no me dominen. Así podré ser íntegro y libre de grave delito."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "Santiago 5:1-6",
+      "lecturaNombreNormalizado": "Stg5,1-6",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Atended ahora los ricos: llorad a gritos por las desgracias que os van a sobrevenir."
+        },
+        {
+          "numero": "2",
+          "verso": "Vuestra riqueza está podrida, y vuestros vestidos consumidos por la polilla;"
+        },
+        {
+          "numero": "3",
+          "verso": "vuestro oro y vuestra plata están enmohecidos, y su moho servirá de testimonio contra vosotros y devorará vuestras carnes como si fuera fuego. Habéis atesorado para los últimos días."
+        },
+        {
+          "numero": "4",
+          "verso": "Mirad: el salario que habéis defraudado a los obreros que segaron vuestros campos, está clamando; y los gritos de los segadores han llegado a los oídos del Señor de los ejércitos."
+        },
+        {
+          "numero": "5",
+          "verso": "Habéis vivido lujosamente en la tierra, entregados a los placeres, y habéis cebado vuestros corazones para el día de la matanza."
+        },
+        {
+          "numero": "6",
+          "verso": "Habéis condenado y habéis dado muerte al justo, sin que él os ofreciera resistencia."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Marcos 9:38-43, 45, 47-48",
+      "lecturaNombreNormalizado": "Mc9,38-43,45,47-48",
+      "versos": [
+        {
+          "numero": "38",
+          "verso": "Juan le dijo: —Maestro, hemos visto a uno que expulsaba demonios en tu nombre y se lo hemos prohibido, porque no viene con nosotros."
+        },
+        {
+          "numero": "39",
+          "verso": "Jesús contestó: —No se lo prohibáis, pues no hay nadie que haga un milagro en mi nombre y pueda a continuación hablar mal de mí:"
+        },
+        {
+          "numero": "40",
+          "verso": "el que no está contra nosotros, con nosotros está."
+        },
+        {
+          "numero": "41",
+          "verso": "Y cualquiera que os dé de beber un vaso de agua en mi nombre, porque sois de Cristo, en verdad os digo que no perderá su recompensa."
+        },
+        {
+          "numero": "42",
+          "verso": "»Y al que escandalice a uno de estos pequeños que creen en mí, más le valdría que le ajustaran al cuello una piedra de molino, de las que mueve un asno, y fuera arrojado al mar."
+        },
+        {
+          "numero": "43",
+          "verso": "Y si tu mano te escandaliza, córtatela. Más te vale entrar manco en la Vida que con las dos manos acabar en el infierno, en el fuego inextinguible."
+        },
+        {
+          "numero": "45",
+          "verso": "Y si tu pie te escandaliza, córtatelo. Más te vale entrar cojo en la Vida que con los dos pies ser arrojado al infierno."
+        },
+        {
+          "numero": "47",
+          "verso": "Y si tu ojo te escandaliza, sácatelo. Más te vale entrar tuerto en el Reino de Dios que con los dos ojos ser arrojado al infierno,"
+        },
+        {
+          "numero": "48",
+          "verso": "donde su gusano no muere y el fuego no se apaga."
+        }
+      ]
+    }
+  ]
+}

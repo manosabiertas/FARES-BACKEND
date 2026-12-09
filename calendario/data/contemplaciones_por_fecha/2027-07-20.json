@@ -1,0 +1,115 @@
+{
+  "fecha": "2027-07-20",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Éxodo 14:21--15:1",
+      "lecturaNombreNormalizado": "Ex14,21--15,1",
+      "versos": [
+        {
+          "numero": "21",
+          "verso": "Moisés extendió su mano sobre el mar, y el Señor, mediante un viento solano que sopló toda la noche, empujó el mar hasta que se secó, y se dividieron las aguas."
+        },
+        {
+          "numero": "22",
+          "verso": "Los hijos de Israel entraron por medio del mar como por lo seco y las aguas formaban como una muralla a derecha e izquierda."
+        },
+        {
+          "numero": "23",
+          "verso": "Los egipcios los persiguieron con todos los caballos del Faraón, los carros y los guerreros, entrando tras ellos hasta el medio del mar."
+        },
+        {
+          "numero": "24",
+          "verso": "Al romper el alba el Señor observó desde la columna de nube y fuego los campamentos de los egipcios y los desbarató."
+        },
+        {
+          "numero": "25",
+          "verso": "Hizo que se trabaran las ruedas de sus carros, de modo que avanzaran con dificultad. Entonces los egipcios se dijeron: —Huyamos de delante de Israel porque el Señor combate a su favor en contra de los egipcios."
+        },
+        {
+          "numero": "26",
+          "verso": "El Señor dijo a Moisés: —Extiende tu mano sobre el mar y las aguas se volverán sobre los egipcios, sobre sus carros y sus guerreros."
+        },
+        {
+          "numero": "27",
+          "verso": "Extendió Moisés su mano sobre el mar y éste volvió a su estado habitual al rayar el día. Los egipcios al huir, se encontraron con las aguas y así el Señor precipitó a los egipcios al medio del mar."
+        },
+        {
+          "numero": "28",
+          "verso": "Las aguas volvieron, y cubrieron los carros y los guerreros de todo el ejército del Faraón, que había entrado tras ellos en el mar. No escapó ni uno solo."
+        },
+        {
+          "numero": "29",
+          "verso": "Los hijos de Israel pasaron por medio del mar como por lo seco y las aguas formaban como una muralla a derecha e izquierda."
+        },
+        {
+          "numero": "30",
+          "verso": "Así el Señor salvó aquel día a Israel de la mano de los egipcios, e Israel pudo ver a los egipcios muertos a la orilla del mar."
+        },
+        {
+          "numero": "31",
+          "verso": "Israel vio la mano poderosa con la que el Señor trató a Egipto, y el pueblo temió al Señor y creyó en el Señor y en Moisés, su siervo."
+        },
+        {
+          "numero": "1",
+          "verso": "Entonces Moisés y los hijos de Israel entonaron este cántico al Señor. Y decían: —Quiero cantar al Señor, vencedor excelso: caballos y caballeros al mar ha precipitado."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Éxodo 15:8-10, 12, 17",
+      "lecturaNombreNormalizado": "Ex15,8-10,12,17",
+      "versos": [
+        {
+          "numero": "8",
+          "verso": "Al soplo de tu ira se amontonaron las aguas; las olas como un dique se elevaron; y en el fondo del mar se cuajaron los abismos."
+        },
+        {
+          "numero": "9",
+          "verso": "Decíase el enemigo: «Los perseguiré, les daré alcance; repartiré el botín, quedará saciada mi codicia; voy a desenvainar la espada, los exterminará mi mano»."
+        },
+        {
+          "numero": "10",
+          "verso": "Pero soplaste con tu aliento y el mar los cubrió; como plomo se hundieron en las profundas aguas."
+        },
+        {
+          "numero": "12",
+          "verso": "Extendiste tu diestra y la tierra los tragó."
+        },
+        {
+          "numero": "17",
+          "verso": "Los llevarás y los plantarás en el monte de tu heredad, el lugar que tú, Señor, te has preparado como trono, en el Santuario que han fundado tus manos, Señor."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Mateo 12:46-50",
+      "lecturaNombreNormalizado": "Mt12,46-50",
+      "versos": [
+        {
+          "numero": "46",
+          "verso": "Aún estaba él hablando a las multitudes, cuando su madre y sus hermanos se hallaban fuera intentando hablar con él."
+        },
+        {
+          "numero": "47",
+          "verso": "Alguien le dijo entonces: —Mira, tu madre y tus hermanos están ahí fuera intentando hablar contigo."
+        },
+        {
+          "numero": "48",
+          "verso": "Pero él respondió al que se lo decía: —¿Quién es mi madre y quiénes son mis hermanos?"
+        },
+        {
+          "numero": "49",
+          "verso": "Y extendiendo su mano hacia sus discípulos, dijo: —Éstos son mi madre y mis hermanos."
+        },
+        {
+          "numero": "50",
+          "verso": "Porque todo el que hace la voluntad de mi Padre que está en los cielos, ése es mi hermano y mi hermana y mi madre."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "fecha": "2024-01-05",
+  "color": "blanco",
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "1 Juan 3:11-21",
+      "lecturaNombreNormalizado": "1Juan3,11-21",
+      "versos": [
+        {
+          "numero": "11",
+          "verso": "Porque el mensaje que habéis escuchado desde el principio es éste: que nos amemos unos a otros."
+        },
+        {
+          "numero": "12",
+          "verso": "No como Caín, que, siendo del Maligno, mató a su hermano. ¿Y por qué le mató? Porque sus obras eran malas, mientras que las de su hermano eran buenas."
+        },
+        {
+          "numero": "13",
+          "verso": "No os extrañéis, hermanos, si el mundo os aborrece."
+        },
+        {
+          "numero": "14",
+          "verso": "Nosotros sabemos que hemos pasado de la muerte a la vida, porque amamos a nuestros hermanos. El que no ama permanece en la muerte."
+        },
+        {
+          "numero": "15",
+          "verso": "Todo el que aborrece a su hermano es un homicida; y sabéis que ningún homicida tiene en sí la vida eterna."
+        },
+        {
+          "numero": "16",
+          "verso": "En esto hemos conocido el amor: en que él dio su vida por nosotros. Por eso también nosotros debemos dar la vida por nuestros hermanos."
+        },
+        {
+          "numero": "17",
+          "verso": "Si alguno posee bienes de este mundo y, viendo que su hermano padece necesidad, le cierra su corazón, ¿cómo puede permanecer en él el amor a Dios?"
+        },
+        {
+          "numero": "18",
+          "verso": "Hijos, no amemos de palabra ni con la boca, sino con obras y de verdad."
+        },
+        {
+          "numero": "19",
+          "verso": "En esto conoceremos que somos de la verdad, y en su presencia tranquilizaremos nuestro corazón,"
+        },
+        {
+          "numero": "20",
+          "verso": "aunque el corazón nos reproche algo, porque Dios es más grande que nuestro corazón y conoce todo."
+        },
+        {
+          "numero": "21",
+          "verso": "Queridísimos: si el corazón no nos acusa, tenemos plena confianza ante Dios"
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo Responsorial",
+      "lecturaNombre": "Salmo 100:1-5",
+      "lecturaNombreNormalizado": "Sal100,1-5",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Salmo. De alabanza. Aclamad al Señor, la tierra entera;"
+        },
+        {
+          "numero": "2",
+          "verso": "servid al Señor con alegría, entrad a su presencia con júbilo."
+        },
+        {
+          "numero": "3",
+          "verso": "Sabed que el Señor es Dios: Él nos hizo y somos suyos,\nsomos su pueblo y ovejas que Él apacienta."
+        },
+        {
+          "numero": "4",
+          "verso": "Entrad por sus puertas con acción de gracias, en sus atrios con cantos de alabanza,\ndadle gracias, bendecid su Nombre."
+        },
+        {
+          "numero": "5",
+          "verso": "Porque el Señor es bueno: su misericordia es eterna,\ny su fidelidad, por todas las generaciones."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Juan 1:43-51",
+      "lecturaNombreNormalizado": "Jn1,43-51",
+      "versos": [
+        {
+          "numero": "43",
+          "verso": "Al día siguiente determinó encaminarse hacia Galilea y encontró a Felipe. Y le dijo Jesús: —Sígueme."
+        },
+        {
+          "numero": "44",
+          "verso": "Felipe era de Betsaida, la ciudad de Andrés y de Pedro."
+        },
+        {
+          "numero": "45",
+          "verso": "Felipe encontró a Natanael y le dijo: —Hemos encontrado a aquel de quien escribieron Moisés en la Ley y los Profetas: Jesús de Nazaret, el hijo de José."
+        },
+        {
+          "numero": "46",
+          "verso": "Entonces le dijo Natanael: —¿De Nazaret puede salir algo bueno?\n—Ven y verás —le respondió Felipe."
+        },
+        {
+          "numero": "47",
+          "verso": "Vio Jesús a Natanael acercarse y dijo de él: —Aquí tenéis a un verdadero israelita en quien no hay doblez."
+        },
+        {
+          "numero": "48",
+          "verso": "Le contestó Natanael: —¿De qué me conoces?\nRespondió Jesús y le dijo:\n—Antes de que Felipe te llamara, cuando estabas debajo de la higuera, te vi."
+        },
+        {
+          "numero": "49",
+          "verso": "Respondió Natanael: —Rabbí, tú eres el Hijo de Dios, tú eres el Rey de Israel."
+        },
+        {
+          "numero": "50",
+          "verso": "Contestó Jesús: —¿Porque te he dicho que te vi debajo de la higuera crees? Cosas mayores verás."
+        },
+        {
+          "numero": "51",
+          "verso": "Y añadió: —En verdad, en verdad os digo que veréis el cielo abierto y a los ángeles de Dios subir y bajar sobre el Hijo del Hombre."
+        }
+      ]
+    }
+  ]
+}

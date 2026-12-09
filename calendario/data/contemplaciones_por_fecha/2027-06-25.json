@@ -1,0 +1,107 @@
+{
+  "fecha": "2027-06-25",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Génesis 17:1, 9-10, 15-22",
+      "lecturaNombreNormalizado": "Gn17,1,9-10,15-22",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Tenía Abrán noventa y nueve años cuando el Señor se le manifestó y le dijo: —Yo soy El–Saday, camina en mi presencia y sé perfecto."
+        },
+        {
+          "numero": "9",
+          "verso": "Dios dijo a Abrahán: —Guardarás mi alianza, tú y tu descendencia futura, de generación en generación."
+        },
+        {
+          "numero": "10",
+          "verso": "Ésta es mi alianza con vosotros y con tu descendencia futura que habéis de guardar: Circuncidaréis a todos vuestros varones;"
+        },
+        {
+          "numero": "15",
+          "verso": "También dijo Dios a Abrahán: —Saray, tu mujer, no se llamará más Saray, sino que su nombre será Sara."
+        },
+        {
+          "numero": "16",
+          "verso": "La bendeciré y también de ella te daré un hijo; la bendeciré, haré de ella pueblos, y de ella saldrán reyes de naciones."
+        },
+        {
+          "numero": "17",
+          "verso": "Abrahán cayó rostro en tierra y se sonrió diciendo para sí: «¿Acaso un hombre centenario puede tener un hijo, y Sara, con noventa años, puede dar a luz?»."
+        },
+        {
+          "numero": "18",
+          "verso": "Y Abrahán respondió a Dios: —Me bastaría con que Ismael viviera en tu presencia."
+        },
+        {
+          "numero": "19",
+          "verso": "Dios replicó: —Sin embargo, es Sara, tu mujer, la que va a darte un hijo; le pondrás por nombre Isaac y estableceré mi alianza perpetua con él, y con su descendencia futura."
+        },
+        {
+          "numero": "20",
+          "verso": "En cuanto a Ismael, te he escuchado. Mira, le bendeciré, le haré crecer y le multiplicaré en gran manera; engendrará doce príncipes y haré de él un gran pueblo."
+        },
+        {
+          "numero": "21",
+          "verso": "Pero mi alianza la estableceré con Isaac, el hijo que te dará Sara el año próximo por este tiempo."
+        },
+        {
+          "numero": "22",
+          "verso": "Cuando Dios terminó de hablar con Abrahán, se elevó de su lado."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 128:1-5",
+      "lecturaNombreNormalizado": "Sal128,1-5",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Canto de las subidas. Dichoso el que teme al Señor y anda por sus caminos."
+        },
+        {
+          "numero": "2",
+          "verso": "Del trabajo de tus manos comerás; serás dichoso, y te irá bien."
+        },
+        {
+          "numero": "3",
+          "verso": "Tu mujer será como viña fecunda paredes adentro de tu casa. Tus hijos, como brotes de olivos, en torno a tu mesa."
+        },
+        {
+          "numero": "4",
+          "verso": "Pues así es bendecido el hombre que teme al Señor."
+        },
+        {
+          "numero": "5",
+          "verso": "Que el Señor te bendiga desde Sión. Que veas el bienestar de Jerusalén todos los días de tu vida."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Mateo 8:1-4",
+      "lecturaNombreNormalizado": "Mt8,1-4",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Al bajar del monte le seguía una gran multitud."
+        },
+        {
+          "numero": "2",
+          "verso": "En esto, se le acercó un leproso, se postró ante él y dijo: —Señor, si quieres, puedes limpiarme."
+        },
+        {
+          "numero": "3",
+          "verso": "Y extendiendo Jesús la mano, le tocó diciendo: —Quiero, queda limpio. Y al instante quedó limpio de la lepra."
+        },
+        {
+          "numero": "4",
+          "verso": "Entonces le dijo Jesús: —Mira, no lo digas a nadie; pero anda, preséntate al sacerdote y lleva la ofrenda que ordenó Moisés, para que les sirva de testimonio."
+        }
+      ]
+    }
+  ]
+}

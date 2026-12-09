@@ -1,0 +1,154 @@
+{
+  "fecha": "2027-04-11",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Hechos 3:13-15, 17-19",
+      "lecturaNombreNormalizado": "Hch3,13-15,17-19",
+      "versos": [
+        {
+          "numero": "13",
+          "verso": "El Dios de Abrahán, el Dios de Isaac y el Dios de Jacob, el Dios de nuestros padres, ha glorificado a su Hijo Jesús, a quien vosotros entregasteis y negasteis en presencia de Pilato, cuando éste había decidido soltarle."
+        },
+        {
+          "numero": "14",
+          "verso": "Vosotros negasteis al Santo y al Justo, y pedisteis que os indultaran a un homicida;"
+        },
+        {
+          "numero": "15",
+          "verso": "matasteis al autor de la vida, a quien Dios resucitó de entre los muertos, de lo cual nosotros somos testigos."
+        },
+        {
+          "numero": "17",
+          "verso": "»Ahora bien, hermanos, sé que obrasteis por ignorancia, lo mismo que vuestros jefes."
+        },
+        {
+          "numero": "18",
+          "verso": "Pero Dios cumplió así lo que había anunciado de antemano por boca de todos los profetas: que su Cristo padecería."
+        },
+        {
+          "numero": "19",
+          "verso": "Arrepentíos, por tanto, y convertíos, para que sean borrados vuestros pecados,"
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 4:2, 4, 7-9",
+      "lecturaNombreNormalizado": "Sal4,2,4,7-9",
+      "versos": [
+        {
+          "numero": "2",
+          "verso": "Escúchame cuando te invoco, Dios de mi justicia. Tú que en la angustia me das alivio, ten piedad de mí y oye mi oración."
+        },
+        {
+          "numero": "4",
+          "verso": "Sabed que el Señor elige al que le es fiel. El Señor me escucha cuando le invoco."
+        },
+        {
+          "numero": "7",
+          "verso": "Muchos dicen: «¿Quién nos hará ver la dicha?». Alza sobre nosotros, Señor, la luz de tu rostro."
+        },
+        {
+          "numero": "8",
+          "verso": "Tú das a mi corazón un gozo mayor que a ellos cuando abundan en trigo y vino."
+        },
+        {
+          "numero": "9",
+          "verso": "En paz me acuesto y enseguida me duermo, porque Tú sólo, Señor, me haces vivir seguro."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "1 Juan 2:1-5",
+      "lecturaNombreNormalizado": "1Juan2,1-5",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Hijos míos, os escribo estas cosas para que no pequéis. Pero si alguno peca, tenemos un abogado ante el Padre: Jesucristo, el Justo."
+        },
+        {
+          "numero": "2",
+          "verso": "Él es la víctima propiciatoria por nuestros pecados; y no sólo por los nuestros, sino por los de todo el mundo."
+        },
+        {
+          "numero": "3",
+          "verso": "En esto sabemos que le hemos conocido: en que guardamos sus mandamientos."
+        },
+        {
+          "numero": "4",
+          "verso": "Quien dice: «Yo le conozco», pero no guarda sus mandamientos, es un mentiroso, y en ése no está la verdad."
+        },
+        {
+          "numero": "5",
+          "verso": "En cambio, quien guarda su palabra, en ése el amor de Dios ha alcanzado verdaderamente su perfección. En esto sabemos que estamos en Él."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Lucas 24:35-48",
+      "lecturaNombreNormalizado": "Lc24,35-48",
+      "versos": [
+        {
+          "numero": "35",
+          "verso": "Y ellos se pusieron a contar lo que había pasado en el camino, y cómo le habían reconocido en la fracción del pan."
+        },
+        {
+          "numero": "36",
+          "verso": "Mientras ellos estaban hablando de estas cosas, Jesús se puso en medio y les dijo: —La paz esté con vosotros."
+        },
+        {
+          "numero": "37",
+          "verso": "Se llenaron de espanto y de miedo, pensando que veían un espíritu."
+        },
+        {
+          "numero": "38",
+          "verso": "Y les dijo: —¿Por qué os asustáis, y por qué admitís esos pensamientos en vuestros corazones?"
+        },
+        {
+          "numero": "39",
+          "verso": "Mirad mis manos y mis pies: soy yo mismo. Palpadme y comprended que un espíritu no tiene carne ni huesos como veis que yo tengo."
+        },
+        {
+          "numero": "40",
+          "verso": "Y dicho esto, les mostró las manos y los pies."
+        },
+        {
+          "numero": "41",
+          "verso": "Como no acababan de creer por la alegría y estaban llenos de admiración, les dijo: —¿Tenéis aquí algo que comer?"
+        },
+        {
+          "numero": "42",
+          "verso": "Entonces ellos le ofrecieron un trozo de pez asado."
+        },
+        {
+          "numero": "43",
+          "verso": "Y lo tomó y se lo comió delante de ellos."
+        },
+        {
+          "numero": "44",
+          "verso": "Y les dijo: —Esto es lo que os decía cuando aún estaba con vosotros: es necesario que se cumpla todo lo que está escrito en la Ley de Moisés, en los Profetas y en los Salmos acerca de mí."
+        },
+        {
+          "numero": "45",
+          "verso": "Entonces les abrió el entendimiento para que comprendiesen las Escrituras."
+        },
+        {
+          "numero": "46",
+          "verso": "Y les dijo: —Así está escrito: que el Cristo tiene que padecer y resucitar de entre los muertos al tercer día,"
+        },
+        {
+          "numero": "47",
+          "verso": "y que se predique en su nombre la conversión para perdón de los pecados a todas las gentes, comenzando desde Jerusalén."
+        },
+        {
+          "numero": "48",
+          "verso": "Vosotros sois testigos de estas cosas."
+        }
+      ]
+    }
+  ]
+}

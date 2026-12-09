@@ -1,0 +1,130 @@
+{
+  "fecha": "2027-01-31",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Deuteronomio 18:15-20",
+      "lecturaNombreNormalizado": "Dt18,15-20",
+      "versos": [
+        {
+          "numero": "15",
+          "verso": "»Pues el Señor, tu Dios, suscitará de ti, entre tus hermanos, un profeta como yo; a él habéis de escuchar."
+        },
+        {
+          "numero": "16",
+          "verso": "Así lo pediste al Señor, tu Dios, en el Horeb, el día de la asamblea, cuando dijiste: «No quiero seguir oyendo la voz del Señor, mi Dios, ni ver más este gran fuego, no vaya a morir»."
+        },
+        {
+          "numero": "17",
+          "verso": "Y el Señor me dijo: «Está bien lo que han dicho."
+        },
+        {
+          "numero": "18",
+          "verso": "Les suscitaré un profeta como tú de entre sus hermanos; y pondré mis palabras en su boca; él les hablará cuanto yo le ordene."
+        },
+        {
+          "numero": "19",
+          "verso": "Si alguno no escucha las palabras que hablará en mi nombre, yo le pediré cuentas."
+        },
+        {
+          "numero": "20",
+          "verso": "»Pero el profeta que ose pronunciar en mi nombre una palabra que no le haya mandado decir, y el que hable en nombre de otros dioses, ese profeta morirá»."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 95:1-2, 6-9",
+      "lecturaNombreNormalizado": "Sal95,1-2,6-9",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "¡Venid!, cantemos jubilosos al Señor, aclamemos a la Roca de nuestra salvación."
+        },
+        {
+          "numero": "2",
+          "verso": "Vayamos a su presencia con acción de gracias, aclamémosle con salmos."
+        },
+        {
+          "numero": "6",
+          "verso": "Venid, adoremos y postrémonos, pongámonos de hinojos ante el Señor, nuestro Hacedor."
+        },
+        {
+          "numero": "7",
+          "verso": "Pues Él es nuestro Dios, y nosotros el pueblo que Él apacienta, las ovejas que Él cuida. ¡Ojalá escuchéis hoy su voz!"
+        },
+        {
+          "numero": "8",
+          "verso": "No endurezcáis vuestro corazón como en Meribá, como el día de Masá, en el desierto,"
+        },
+        {
+          "numero": "9",
+          "verso": "donde me tentaron vuestros padres, me pusieron a prueba, aunque habían visto mis obras."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "1 Corintios 7:32-35",
+      "lecturaNombreNormalizado": "1Corintios7,32-35",
+      "versos": [
+        {
+          "numero": "32",
+          "verso": "Os quiero libres de preocupaciones. El que no está casado se preocupa de las cosas del Señor, de cómo agradar al Señor;"
+        },
+        {
+          "numero": "33",
+          "verso": "el casado se preocupa de las cosas del mundo, de cómo agradar a su mujer,"
+        },
+        {
+          "numero": "34",
+          "verso": "y está dividido. La mujer no casada y la virgen se preocupan de las cosas del Señor, para ser santas en el cuerpo y en el espíritu; la casada, sin embargo, se preocupa de las cosas del mundo, de cómo agradar a su marido."
+        },
+        {
+          "numero": "35",
+          "verso": "Os digo esto sólo para vuestro provecho, no para tenderos un lazo, sino en atención a lo que es más noble y al trato con el Señor, sin otras distracciones."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Marcos 1:21-28",
+      "lecturaNombreNormalizado": "Mc1,21-28",
+      "versos": [
+        {
+          "numero": "21",
+          "verso": "Entraron en Cafarnaún y, en cuanto llegó el sábado, fue a la sinagoga y se puso a enseñar."
+        },
+        {
+          "numero": "22",
+          "verso": "Y se quedaron admirados de su enseñanza, porque les enseñaba como quien tiene potestad y no como los escribas."
+        },
+        {
+          "numero": "23",
+          "verso": "Se encontraba entonces en la sinagoga un hombre poseído por un espíritu impuro,"
+        },
+        {
+          "numero": "24",
+          "verso": "que comenzó a gritar: —¿Qué tenemos que ver contigo, Jesús Nazareno? ¿Has venido a perdernos? ¡Sé quién eres: el Santo de Dios!"
+        },
+        {
+          "numero": "25",
+          "verso": "Y Jesús le conminó: —¡Cállate, y sal de él!"
+        },
+        {
+          "numero": "26",
+          "verso": "Entonces, el espíritu impuro, zarandeándolo y dando una gran voz, salió de él."
+        },
+        {
+          "numero": "27",
+          "verso": "Y se quedaron todos estupefactos, de modo que se preguntaban entre ellos: —¿Qué es esto? Una enseñanza nueva con potestad. Manda incluso a los espíritus impuros y le obedecen."
+        },
+        {
+          "numero": "28",
+          "verso": "Y su fama corrió pronto por todas partes, en toda la región de Galilea."
+        }
+      ]
+    }
+  ]
+}

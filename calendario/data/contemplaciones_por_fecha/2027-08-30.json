@@ -1,0 +1,139 @@
+{
+  "fecha": "2027-08-30",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "1 Tesalonicenses 4:13-18",
+      "lecturaNombreNormalizado": "1Tesalonicenses4,13-18",
+      "versos": [
+        {
+          "numero": "13",
+          "verso": "No queremos, hermanos, que ignoréis lo que se refiere a los que han muerto, para que no os entristezcáis como esos otros que no tienen esperanza."
+        },
+        {
+          "numero": "14",
+          "verso": "Porque si creemos que Jesús murió y resucitó, de igual manera también Dios, por medio de Jesús, reunirá con Él a los que murieron."
+        },
+        {
+          "numero": "15",
+          "verso": "Así pues, como palabra del Señor, os transmitimos lo siguiente: nosotros, los que vivamos, los que quedemos hasta la venida del Señor, no nos anticiparemos a los que hayan muerto;"
+        },
+        {
+          "numero": "16",
+          "verso": "porque, cuando la voz del arcángel y la trompeta de Dios den la señal, el Señor mismo descenderá del cielo, y resucitarán en primer lugar los que murieron en Cristo;"
+        },
+        {
+          "numero": "17",
+          "verso": "después, nosotros, los que vivamos, los que quedemos, seremos arrebatados a las nubes junto con ellos al encuentro del Señor en los aires, de modo que, en adelante estemos siempre con el Señor."
+        },
+        {
+          "numero": "18",
+          "verso": "Por tanto, animaos mutuamente con estas palabras."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 96:1, 3-5, 11-13",
+      "lecturaNombreNormalizado": "Sal96,1,3-5,11-13",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Cantad al Señor un cántico nuevo, cantad al Señor, la tierra entera."
+        },
+        {
+          "numero": "3",
+          "verso": "Proclamad su gloria a las naciones, sus maravillas a todos los pueblos."
+        },
+        {
+          "numero": "4",
+          "verso": "Porque el Señor es grande y digno de alabanza. Temible más que todos los dioses."
+        },
+        {
+          "numero": "5",
+          "verso": "Porque los dioses de los pueblos son ídolos vanos, en cambio, el Señor hizo los cielos."
+        },
+        {
+          "numero": "11",
+          "verso": "Alégrense los cielos y exulte la tierra, brame el mar y cuanto lo llena;"
+        },
+        {
+          "numero": "12",
+          "verso": "que se gocen los campos y cuanto hay en ellos. Entonces exultarán todos los árboles del bosque"
+        },
+        {
+          "numero": "13",
+          "verso": "ante el Señor, que ya viene, que viene a juzgar la tierra: juzgará al mundo con justicia y a los pueblos con rectitud."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Lucas 4:16-30",
+      "lecturaNombreNormalizado": "Lc4,16-30",
+      "versos": [
+        {
+          "numero": "16",
+          "verso": "Llegó a Nazaret, donde se había criado, y según su costumbre entró en la sinagoga el sábado y se levantó para leer."
+        },
+        {
+          "numero": "17",
+          "verso": "Entonces le entregaron el libro del profeta Isaías y, abriendo el libro, encontró el lugar donde estaba escrito:"
+        },
+        {
+          "numero": "18",
+          "verso": "El Espíritu del Señor está sobre mí, por lo cual me ha ungido para evangelizar a los pobres, me ha enviado para anunciar la redención a los cautivos y devolver la vista a los ciegos, para poner en libertad a los oprimidos"
+        },
+        {
+          "numero": "19",
+          "verso": "y para promulgar el año de gracia del Señor."
+        },
+        {
+          "numero": "20",
+          "verso": "Y enrollando el libro se lo devolvió al ministro y se sentó. Todos en la sinagoga tenían los ojos fijos en él."
+        },
+        {
+          "numero": "21",
+          "verso": "Y comenzó a decirles: —Hoy se ha cumplido esta Escritura que acabáis de oír."
+        },
+        {
+          "numero": "22",
+          "verso": "Todos daban testimonio en favor de él y se maravillaban de las palabras de gracia que procedían de su boca, y decían: —¿No es éste el hijo de José?"
+        },
+        {
+          "numero": "23",
+          "verso": "Entonces les dijo: —Sin duda me aplicaréis aquel proverbio: «“Médico, cúrate a ti mismo”. Cuanto hemos oído que has hecho en Cafarnaún, hazlo también aquí en tu tierra»."
+        },
+        {
+          "numero": "24",
+          "verso": "Y añadió: —En verdad os digo que ningún profeta es bien recibido en su tierra."
+        },
+        {
+          "numero": "25",
+          "verso": "Os digo de verdad que muchas viudas había en Israel en tiempos de Elías, cuando durante tres años y seis meses se cerró el cielo y hubo gran hambre por toda la tierra;"
+        },
+        {
+          "numero": "26",
+          "verso": "y a ninguna de ellas fue enviado Elías, sino a una mujer viuda en Sarepta de Sidón."
+        },
+        {
+          "numero": "27",
+          "verso": "Muchos leprosos había también en Israel en tiempo del profeta Eliseo, y ninguno de ellos fue curado, más que Naamán el Sirio."
+        },
+        {
+          "numero": "28",
+          "verso": "Al oír estas cosas, todos en la sinagoga se llenaron de ira"
+        },
+        {
+          "numero": "29",
+          "verso": "y se levantaron, le echaron fuera de la ciudad y lo llevaron hasta la cima del monte sobre el que estaba edificada su ciudad para despeñarle."
+        },
+        {
+          "numero": "30",
+          "verso": "Pero él, pasando por medio de ellos, se marchó."
+        }
+      ]
+    }
+  ]
+}

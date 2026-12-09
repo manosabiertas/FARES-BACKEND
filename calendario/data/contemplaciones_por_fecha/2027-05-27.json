@@ -1,0 +1,135 @@
+{
+  "fecha": "2027-05-27",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Eclesiástico 42:15-25",
+      "lecturaNombreNormalizado": "Eclo42,15-25",
+      "versos": [
+        {
+          "numero": "15",
+          "verso": "Voy a recordar las obras del Señor. Expondré las cosas que he visto. Por la palabra del Señor existen sus obras, y, según su voluntad, se realizó lo que Él tenía decidido."
+        },
+        {
+          "numero": "16",
+          "verso": "El sol ilumina todo con su esplendor; de la gloria del Señor está llena su obra."
+        },
+        {
+          "numero": "17",
+          "verso": "Ni los santos del Señor son capaces de narrar todas sus maravillas. El Señor estableció su ejército para que estuviese delante de su gloria."
+        },
+        {
+          "numero": "18",
+          "verso": "Él escruta el abismo y el corazón de los hombres, y penetra todos sus secretos."
+        },
+        {
+          "numero": "19",
+          "verso": "El Altísimo conoce toda ciencia y examina los signos de los tiempos, anunciando el pasado y el porvenir, y desvelando los rastros de las cosas ocultas."
+        },
+        {
+          "numero": "20",
+          "verso": "No se le escapa ningún pensamiento, ni una sola palabra le es desconocida."
+        },
+        {
+          "numero": "21",
+          "verso": "Ha ordenado las maravillas de su sabiduría, pues es Único antes de los siglos y por los siglos. Nada se le puede añadir ni quitar,"
+        },
+        {
+          "numero": "22",
+          "verso": "ni tiene necesidad de consejero alguno."
+        },
+        {
+          "numero": "23",
+          "verso": "¡Qué admirables son todas sus obras! y eso que apenas un destello se puede contemplar."
+        },
+        {
+          "numero": "24",
+          "verso": "Todas ellas viven y permanecen por siglos, y en cualquier circunstancia todas le obedecen."
+        },
+        {
+          "numero": "25",
+          "verso": "Todas son dobles, una frente a otra, Él no ha hecho nada imperfecto."
+        },
+        {
+          "numero": "26",
+          "verso": "Una confirma la bondad de la otra, ¿quién se saciará de contemplar su gloria?"
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 33:2-9",
+      "lecturaNombreNormalizado": "Sal33,2-9",
+      "versos": [
+        {
+          "numero": "2",
+          "verso": "Alabad al Señor con la cítara, entonadle salmos con el arpa de diez cuerdas."
+        },
+        {
+          "numero": "3",
+          "verso": "Cantadle un cántico nuevo, acompasadlo con sonidos de trompeta."
+        },
+        {
+          "numero": "4",
+          "verso": "La palabra del Señor es recta, y hace con fidelidad todas sus obras."
+        },
+        {
+          "numero": "5",
+          "verso": "Él ama la justicia y el derecho: la tierra está llena de su misericordia."
+        },
+        {
+          "numero": "6",
+          "verso": "Por la palabra del Señor fueron hechos los cielos, y por el aliento de su boca todos sus ejércitos."
+        },
+        {
+          "numero": "7",
+          "verso": "Reunió las aguas del mar como en un odre, metió en depósitos las aguas del abismo."
+        },
+        {
+          "numero": "8",
+          "verso": "Tema al Señor la tierra entera, tiemblen ante Él cuantos habitan el orbe,"
+        },
+        {
+          "numero": "9",
+          "verso": "porque Él habló, y existió, Él lo ordenó, y se mantuvo."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Marcos 10:46-52",
+      "lecturaNombreNormalizado": "Mc10,46-52",
+      "versos": [
+        {
+          "numero": "46",
+          "verso": "Llegan a Jericó. Y cuando salía él de Jericó con sus discípulos y una gran multitud, el hijo de Timeo, Bartimeo, un mendigo ciego, estaba sentado al lado del camino."
+        },
+        {
+          "numero": "47",
+          "verso": "Y al oír que era Jesús Nazareno, comenzó a decir a gritos: —¡Jesús, Hijo de David, ten piedad de mí!"
+        },
+        {
+          "numero": "48",
+          "verso": "Y muchos le reprendían para que se callara. Pero él gritaba mucho más: —¡Hijo de David, ten piedad de mí!"
+        },
+        {
+          "numero": "49",
+          "verso": "Se paró Jesús y dijo: —Llamadle. Llamaron al ciego diciéndole: —¡Ánimo!, levántate, te llama."
+        },
+        {
+          "numero": "50",
+          "verso": "Él, arrojando su manto, dio un salto y se acercó a Jesús."
+        },
+        {
+          "numero": "51",
+          "verso": "Jesús le preguntó: —¿Qué quieres que te haga? —Rabboni, que vea —le respondió el ciego."
+        },
+        {
+          "numero": "52",
+          "verso": "Entonces Jesús le dijo: —Anda, tu fe te ha salvado. Y al instante recobró la vista. Y le seguía por el camino."
+        }
+      ]
+    }
+  ]
+}

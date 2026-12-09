@@ -1,0 +1,155 @@
+{
+  "fecha": "2027-08-13",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Josué 24:1-13",
+      "lecturaNombreNormalizado": "Jos24,1-13",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Josué reunió a todas las tribus de Israel en Siquem y llamó a los ancianos de Israel, a los jefes, a los jueces y a los capataces, y se presentaron delante de Dios."
+        },
+        {
+          "numero": "2",
+          "verso": "Josué dijo a todo el pueblo: —Así dice el Señor, Dios de Israel: «Vuestros antepasados, Téraj, el padre de Abrahán y de Najor, habitaron desde siempre en el otro lado del río y sirvieron a otros dioses."
+        },
+        {
+          "numero": "3",
+          "verso": "Tomé a vuestro padre Abrahán del otro lado del río y lo hice caminar por toda la tierra de Canaán, multipliqué su descendencia y le di a Isaac."
+        },
+        {
+          "numero": "4",
+          "verso": "A Isaac le di a Jacob y Esaú. A Esaú le otorgué la posesión de la montaña de Seír, mientras que Jacob y sus hijos bajaron a Egipto."
+        },
+        {
+          "numero": "5",
+          "verso": "Envié a Moisés y a Aarón, y golpeé a Egipto con lo que realicé en medio de él. Después os saqué a vosotros."
+        },
+        {
+          "numero": "6",
+          "verso": "Saqué a vuestros padres de Egipto y llegaron al mar mientras que los egipcios les perseguían con carros y caballeros hasta el Mar Rojo."
+        },
+        {
+          "numero": "7",
+          "verso": "Clamaron al Señor, que puso tinieblas entre vosotros y los egipcios, trajo sobre ellos el mar y los cubrió. Vuestros ojos han visto todo lo que hice en Egipto. »Habitasteis en el desierto durante mucho tiempo"
+        },
+        {
+          "numero": "8",
+          "verso": "y os traje a la tierra del amorreo, que habita a este lado del Jordán. Lucharon contra vosotros y los puse en vuestras manos; ocupasteis su tierra y los quité de vuestra presencia."
+        },
+        {
+          "numero": "9",
+          "verso": "Se levantó Balac, hijo de Sipor, rey de Moab, y luchó contra Israel. Mandó llamar a Balaam, hijo de Beor, para maldeciros;"
+        },
+        {
+          "numero": "10",
+          "verso": "pero no consentí que Balaam le obedeciera: él os bendijo y Yo os libré de su mano."
+        },
+        {
+          "numero": "11",
+          "verso": "Pasaron el Jordán y llegaron a Jericó. Lucharon contra vosotros los hombres de Jericó, el amorreo, el perezeo, el cananeo, el hitita, el guirgaseo, el jeveo y el jebuseo, pero los puse en vuestras manos."
+        },
+        {
+          "numero": "12",
+          "verso": "Envié avispas que os quitaron de delante a los dos reyes amorreos, sin que tuvierais que utilizar ni vuestra espada ni vuestro arco."
+        },
+        {
+          "numero": "13",
+          "verso": "Y os di una tierra que no labrasteis, ciudades que no edificasteis para que habitarais en ellas. Os alimentáis de viñas y olivos que no plantasteis»."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 136:1-3, 16-18, 21-22, 24",
+      "lecturaNombreNormalizado": "Sal136,1-3,16-18,21-22,24",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Dad gracias al Señor, porque es bueno, porque es eterna su misericordia."
+        },
+        {
+          "numero": "2",
+          "verso": "Dad gracias al Dios de los dioses, porque es eterna su misericordia."
+        },
+        {
+          "numero": "3",
+          "verso": "Dad gracias al Señor de los señores, porque es eterna su misericordia."
+        },
+        {
+          "numero": "16",
+          "verso": "Él condujo a su pueblo por el desierto, porque es eterna su misericordia."
+        },
+        {
+          "numero": "17",
+          "verso": "Él hirió a reyes potentes, porque es eterna su misericordia;"
+        },
+        {
+          "numero": "18",
+          "verso": "y dio muerte a reyes poderosos, porque es eterna su misericordia:"
+        },
+        {
+          "numero": "21",
+          "verso": "y dio sus tierras en heredad, porque es eterna su misericordia,"
+        },
+        {
+          "numero": "22",
+          "verso": "en heredad a Israel, su siervo, porque es eterna su misericordia."
+        },
+        {
+          "numero": "24",
+          "verso": "y nos libró de nuestros adversarios, porque es eterna su misericordia."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Mateo 19:3-12",
+      "lecturaNombreNormalizado": "Mt19,3-12",
+      "versos": [
+        {
+          "numero": "3",
+          "verso": "Se acercaron entonces a él unos fariseos y le preguntaron para tentarle: —¿Le es lícito a un hombre repudiar a su mujer por cualquier motivo?"
+        },
+        {
+          "numero": "4",
+          "verso": "Él respondió: —¿No habéis leído que al principio el Creador los hizo hombre y mujer,"
+        },
+        {
+          "numero": "5",
+          "verso": "y que dijo: Por eso dejará el hombre a su padre y a su madre y se unirá a su mujer, y serán los dos una sola carne?"
+        },
+        {
+          "numero": "6",
+          "verso": "De modo que ya no son dos, sino una sola carne. Por tanto, lo que Dios ha unido, que no lo separe el hombre."
+        },
+        {
+          "numero": "7",
+          "verso": "Ellos le replicaron: —¿Por qué entonces Moisés mandó dar el libelo de repudio y despedirla?"
+        },
+        {
+          "numero": "8",
+          "verso": "Él les respondió: —Moisés os permitió repudiar a vuestras mujeres a causa de la dureza de vuestro corazón; pero al principio no fue así."
+        },
+        {
+          "numero": "9",
+          "verso": "Sin embargo, yo os digo: cualquiera que repudie a su mujer —a no ser por fornicación— y se case con otra, comete adulterio."
+        },
+        {
+          "numero": "10",
+          "verso": "Le dicen los discípulos: —Si esa es la condición del hombre con respecto a su mujer, no trae cuenta casarse."
+        },
+        {
+          "numero": "11",
+          "verso": "—No todos son capaces de entender esta doctrina —les respondió él—, sino aquellos a quienes se les ha concedido."
+        },
+        {
+          "numero": "12",
+          "verso": "Pues, hay eunucos que nacieron así del vientre de su madre; también hay eunucos que han quedado así por obra de los hombres; y los hay que se han hecho eunucos a sí mismos por el Reino de los Cielos. Quien sea capaz de entender, que entienda."
+        }
+      ]
+    }
+  ]
+}

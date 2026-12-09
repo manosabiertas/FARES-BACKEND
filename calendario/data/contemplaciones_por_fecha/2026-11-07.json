@@ -1,0 +1,119 @@
+{
+  "fecha": "2026-11-07",
+  "color": "blanco",
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Filipenses 4:10-19",
+      "lecturaNombreNormalizado": "Flp4,10-19",
+      "versos": [
+        {
+          "numero": "10",
+          "verso": "Me alegré mucho en el Señor de que por fin hayáis podido manifestar de nuevo el afecto que sentíais por mí, porque, aunque lo sentíais, no se os había presentado la ocasión de expresarlo."
+        },
+        {
+          "numero": "11",
+          "verso": "No os lo digo porque esté necesitado, pues he aprendido a contentarme con lo que tengo:"
+        },
+        {
+          "numero": "12",
+          "verso": "he aprendido a vivir en la pobreza, he aprendido a vivir en la abundancia, estoy acostumbrado a todo en todo lugar, a la hartura y a la escasez, a la riqueza y a la pobreza."
+        },
+        {
+          "numero": "13",
+          "verso": "Todo lo puedo en Aquel que me conforta."
+        },
+        {
+          "numero": "14",
+          "verso": "No obstante, habéis hecho bien al compartir mi tribulación."
+        },
+        {
+          "numero": "15",
+          "verso": "Sabéis bien vosotros, filipenses, que al principio de la evangelización, cuando salí de Macedonia, ninguna iglesia me abrió una cuenta de «debe» y «haber», excepto vosotros,"
+        },
+        {
+          "numero": "16",
+          "verso": "pues una y otra vez enviasteis a Tesalónica con qué atender a mis necesidades."
+        },
+        {
+          "numero": "17",
+          "verso": "No es que yo busque dádivas, sino que deseo que aumenten los intereses en vuestra cuenta."
+        },
+        {
+          "numero": "18",
+          "verso": "He recibido todo y tengo de sobra, estoy colmado con los bienes recibidos de parte vuestra por medio de Epafrodito, una ofrenda aceptable, de suave olor, agradable ante Dios."
+        },
+        {
+          "numero": "19",
+          "verso": "Mi Dios colmará todas vuestras necesidades, generosamente según su riqueza, con la gloria por Cristo Jesús."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo Responsorial",
+      "lecturaNombre": "Salmo 112:1-2, 5-6, 8-9",
+      "lecturaNombreNormalizado": "Sal112,1-2,5-6,8-9",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Aleluya. (Alef) Dichoso el hombre que teme al Señor,\n(Bet) y se complace de lleno en sus mandamientos."
+        },
+        {
+          "numero": "2",
+          "verso": "(Guímel) Poderoso en la tierra será su linaje. (Dálet) Bendita será la descendencia de los rectos."
+        },
+        {
+          "numero": "5",
+          "verso": "(Tet) Feliz el hombre compasivo y que presta, (Yod) y que administra sus asuntos con justicia;"
+        },
+        {
+          "numero": "6",
+          "verso": "(Kaf) no vacilará jamás. (Lámed) El justo será siempre recordado;"
+        },
+        {
+          "numero": "8",
+          "verso": "(Sámek) su corazón está seguro, sin temer, (Áin) hasta que mire por encima a sus enemigos."
+        },
+        {
+          "numero": "9",
+          "verso": "(Pe) Reparte generosamente a los pobres; (Sade) su justicia permanece para siempre;\n(Qof) lleva alta su frente con honor."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Lucas 16:9-15",
+      "lecturaNombreNormalizado": "Lc16,9-15",
+      "versos": [
+        {
+          "numero": "9",
+          "verso": "»Y yo os digo: haceos amigos con las riquezas injustas, para que, cuando falten, os reciban en las moradas eternas."
+        },
+        {
+          "numero": "10",
+          "verso": "»Quien es fiel en lo poco también es fiel en lo mucho; y quien es injusto en lo poco también es injusto en lo mucho."
+        },
+        {
+          "numero": "11",
+          "verso": "Por tanto, si no fuisteis fieles en la riqueza injusta, ¿quién os confiará la verdadera?"
+        },
+        {
+          "numero": "12",
+          "verso": "Y si en lo ajeno no fuisteis fieles, ¿quién os dará lo vuestro?"
+        },
+        {
+          "numero": "13",
+          "verso": "»Ningún criado puede servir a dos señores, porque o tendrá odio a uno y amor al otro, o prestará su adhesión al primero y menospreciará al segundo: no podéis servir a Dios y a las riquezas."
+        },
+        {
+          "numero": "14",
+          "verso": "Oían todas estas cosas los fariseos, que eran amantes del dinero, y se burlaban de él."
+        },
+        {
+          "numero": "15",
+          "verso": "Y les dijo: —Vosotros os hacéis pasar por justos delante de los hombres, pero Dios conoce vuestros corazones; porque lo que parece ser excelso ante los hombres es abominable delante de Dios."
+        }
+      ]
+    }
+  ]
+}

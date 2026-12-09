@@ -1,0 +1,106 @@
+{
+  "fecha": "2027-07-04",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Ezequiel 2:2-5",
+      "lecturaNombreNormalizado": "Ez2,2-5",
+      "versos": [
+        {
+          "numero": "2",
+          "verso": "Mientras hablaba, entró en mí un espíritu que me puso en pie. Y oí al que me hablaba."
+        },
+        {
+          "numero": "3",
+          "verso": "Me dijo: —Hijo de hombre, te envío a los hijos de Israel, a un pueblo de rebeldes que se han rebelado contra Mí. Ellos y sus padres han estado ofendiéndome hasta hoy."
+        },
+        {
+          "numero": "4",
+          "verso": "Te envío a hijos de semblante impenetrable y de corazón duro. Les dirás: «Esto dice el Señor Dios»."
+        },
+        {
+          "numero": "5",
+          "verso": "Ellos, te escuchen o no te escuchen, porque son una casa rebelde, sabrán que hay un profeta en medio de ellos."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 123:1-4",
+      "lecturaNombreNormalizado": "Sal123,1-4",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Canto de las subidas. A Ti levanto mis ojos, a Ti que estás sentado en los cielos."
+        },
+        {
+          "numero": "2",
+          "verso": "Como los ojos de los esclavos miran a las manos de sus señores, como los ojos de la esclava, a la mano de su señora, así miran nuestros ojos al Señor, nuestro Dios, hasta que se apiade de nosotros."
+        },
+        {
+          "numero": "3",
+          "verso": "Ten piedad de nosotros, Señor, ten piedad de nosotros, porque estamos saturados de desprecios,"
+        },
+        {
+          "numero": "4",
+          "verso": "saturada está nuestra alma de la burla de los indolentes, del desprecio de los soberbios."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "2 Corintios 12:7-10",
+      "lecturaNombreNormalizado": "2Corintios12,7-10",
+      "versos": [
+        {
+          "numero": "7",
+          "verso": "o a causa de la grandeza de las revelaciones. Por eso, para que no me engría, me fue clavado un aguijón en la carne, un ángel de Satanás, para que me abofetee, y no me envanezca."
+        },
+        {
+          "numero": "8",
+          "verso": "Por esto, rogué tres veces al Señor que lo apartase de mí;"
+        },
+        {
+          "numero": "9",
+          "verso": "pero Él me dijo: «Te basta mi gracia, porque la fuerza se perfecciona en la flaqueza». Por eso, con sumo gusto me gloriaré más todavía en mis flaquezas, para que habite en mí la fuerza de Cristo."
+        },
+        {
+          "numero": "10",
+          "verso": "Por lo cual me complazco en las flaquezas, en los oprobios, en las necesidades, en las persecuciones y angustias, por Cristo; pues cuando soy débil, entonces soy fuerte."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Marcos 6:1-6",
+      "lecturaNombreNormalizado": "Mc6,1-6",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Salió de allí y se fue a su ciudad, y le seguían sus discípulos."
+        },
+        {
+          "numero": "2",
+          "verso": "Y cuando llegó el sábado comenzó a enseñar en la sinagoga, y muchos de los que le oían decían admirados: —¿De dónde sabe éste estas cosas? ¿Y qué sabiduría es la que se le ha dado y estos milagros que se hacen por sus manos?"
+        },
+        {
+          "numero": "3",
+          "verso": "¿No es éste el artesano, el hijo de María, y hermano de Santiago y de José y de Judas y de Simón? ¿Y sus hermanas no viven aquí entre nosotros? Y se escandalizaban de él."
+        },
+        {
+          "numero": "4",
+          "verso": "Y les decía Jesús: —No hay profeta que sea menospreciado, si no es en su tierra, entre sus parientes y en su casa."
+        },
+        {
+          "numero": "5",
+          "verso": "Y no podía hacer allí ningún milagro; solamente sanó a unos pocos enfermos imponiéndoles las manos."
+        },
+        {
+          "numero": "6",
+          "verso": "Y se asombraba por su incredulidad. Y recorría las aldeas de los contornos enseñando."
+        }
+      ]
+    }
+  ]
+}

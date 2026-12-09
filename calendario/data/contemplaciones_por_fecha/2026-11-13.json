@@ -1,0 +1,119 @@
+{
+  "fecha": "2026-11-13",
+  "color": "blanco",
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "2 Juan 4-9",
+      "lecturaNombreNormalizado": "2Juan4-9",
+      "versos": [
+        {
+          "numero": "4",
+          "verso": "Me alegré mucho al haber encontrado entre tus hijos a quienes caminan en la verdad, conforme al mandamiento que recibimos del Padre."
+        },
+        {
+          "numero": "5",
+          "verso": "Y ahora te ruego, Señora, no como escribiéndote un mandamiento nuevo, sino el que tenemos desde el principio: que nos amemos unos a otros."
+        },
+        {
+          "numero": "6",
+          "verso": "Y en esto consiste el amor: en que caminemos conforme a sus mandamientos. Éste es el mandamiento, tal y como habéis oído desde el principio: que caminéis en el amor."
+        },
+        {
+          "numero": "7",
+          "verso": "Porque han aparecido en el mundo muchos seductores, que no confiesan a Jesucristo venido en carne. Ése es el seductor y el Anticristo."
+        },
+        {
+          "numero": "8",
+          "verso": "Mirad por vosotros, para que no perdáis el fruto de vuestro trabajo, sino que recibáis la recompensa plena."
+        },
+        {
+          "numero": "9",
+          "verso": "Todo el que se sale de la doctrina de Cristo, y no permanece en ella, no posee a Dios; quien permanece en la doctrina, ése posee al Padre y al Hijo."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo Responsorial",
+      "lecturaNombre": "Salmo 119:1-2, 10-11, 17-18",
+      "lecturaNombreNormalizado": "Sal119,1-2,10-11,17-18",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "(Alef) Dichosos los de conducta íntegra, los que caminan en la Ley del Señor."
+        },
+        {
+          "numero": "2",
+          "verso": "Dichosos los que guardan sus preceptos y le buscan de todo corazón;"
+        },
+        {
+          "numero": "10",
+          "verso": "Con todo el corazón te busco; no permitas que me desvíe de tus mandamientos."
+        },
+        {
+          "numero": "11",
+          "verso": "En mi corazón he guardado tus palabras para no pecar contra ti."
+        },
+        {
+          "numero": "17",
+          "verso": "(Guímel) Favorece a tu siervo para vivir y guardar tu palabra."
+        },
+        {
+          "numero": "18",
+          "verso": "Abre mis ojos para contemplar las maravillas de tu Ley."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Lucas 17:26-37",
+      "lecturaNombreNormalizado": "Lc17,26-37",
+      "versos": [
+        {
+          "numero": "26",
+          "verso": "Y como ocurrió en los días de Noé, así será también en los días del Hijo del Hombre."
+        },
+        {
+          "numero": "27",
+          "verso": "Comían y bebían, tomaban mujer o marido, hasta el día en que Noé entró en el arca, y vino el diluvio e hizo perecer a todos."
+        },
+        {
+          "numero": "28",
+          "verso": "Lo mismo sucedió en los días de Lot: comían y bebían, compraban y vendían, plantaban y edificaban;"
+        },
+        {
+          "numero": "29",
+          "verso": "pero el día en que salió Lot de Sodoma, llovió del cielo fuego y azufre y los hizo perecer a todos."
+        },
+        {
+          "numero": "30",
+          "verso": "Del mismo modo sucederá el día en que se manifieste el Hijo del Hombre."
+        },
+        {
+          "numero": "31",
+          "verso": "Ese día, quien esté en el terrado y tenga sus cosas en la casa, que no baje por ellas; y lo mismo quien esté en el campo, que no vuelva atrás."
+        },
+        {
+          "numero": "32",
+          "verso": "Acordaos de la mujer de Lot."
+        },
+        {
+          "numero": "33",
+          "verso": "Quien pretenda guardar su vida la perderá; y quien la pierda la conservará viva."
+        },
+        {
+          "numero": "34",
+          "verso": "Yo os digo que esa noche estarán dos en el mismo lecho: uno será tomado y el otro dejado."
+        },
+        {
+          "numero": "35",
+          "verso": "Estarán dos moliendo juntas: una será tomada y la otra dejada."
+        },
+        {
+          "numero": "37",
+          "verso": "Y a esto le dijeron: —¿Dónde, Señor?\nÉl les respondió:\n—Dondequiera que esté el cuerpo, allí se reunirán los buitres."
+        }
+      ]
+    }
+  ]
+}

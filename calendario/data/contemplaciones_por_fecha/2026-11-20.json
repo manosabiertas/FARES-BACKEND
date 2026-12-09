@@ -1,0 +1,83 @@
+{
+  "fecha": "2026-11-20",
+  "color": "verde",
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Apocalipsis 10:8-11",
+      "lecturaNombreNormalizado": "Ap10,8-11",
+      "versos": [
+        {
+          "numero": "8",
+          "verso": "Entonces la voz que había oído del cielo me habló de nuevo: —Ve y toma el libro abierto de la mano del ángel que está de pie sobre el mar y sobre la tierra."
+        },
+        {
+          "numero": "9",
+          "verso": "Me acerqué al ángel y le dije que me diera el pequeño libro. Él me contestó: —Toma y devóralo, te amargará las entrañas, pero en tu boca será dulce como la miel."
+        },
+        {
+          "numero": "10",
+          "verso": "Tomé el pequeño libro de la mano del ángel y lo devoré. En mi boca fue dulce como la miel, pero cuando lo comí se me amargaron las entrañas."
+        },
+        {
+          "numero": "11",
+          "verso": "Entonces me dijeron: —Es necesario que profetices de nuevo contra muchos pueblos, naciones, lenguas y reyes."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo Responsorial",
+      "lecturaNombre": "Salmo 119:14, 24, 72, 103, 111, 131",
+      "lecturaNombreNormalizado": "Sal119,14,24,72,103,111,131",
+      "versos": [
+        {
+          "numero": "14",
+          "verso": "En el camino de tus preceptos me deleito más que en todas las riquezas."
+        },
+        {
+          "numero": "24",
+          "verso": "Pues tus preceptos son mi gozo, y tus decretos, mis consejeros."
+        },
+        {
+          "numero": "72",
+          "verso": "Mejor es para mí la Ley de tu boca que montones de oro y plata."
+        },
+        {
+          "numero": "103",
+          "verso": "¡Qué dulces al paladar son tus palabras! Más que la miel en mi boca."
+        },
+        {
+          "numero": "111",
+          "verso": "Tus preceptos son mi herencia perpetua, la alegría de mi corazón."
+        },
+        {
+          "numero": "131",
+          "verso": "Abro la boca y aspiro el aliento, pues ansío tus mandatos."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Lucas 19:45-48",
+      "lecturaNombreNormalizado": "Lc19,45-48",
+      "versos": [
+        {
+          "numero": "45",
+          "verso": "Entró en el Templo y comenzó a expulsar a los que vendían,"
+        },
+        {
+          "numero": "46",
+          "verso": "diciéndoles: —Está escrito: Mi casa será casa de oración, pero vosotros la habéis convertido en una cueva de ladrones."
+        },
+        {
+          "numero": "47",
+          "verso": "Y enseñaba todos los días en el Templo. Pero los príncipes de los sacerdotes y los escribas buscaban acabar con él, lo mismo que los jefes del pueblo,"
+        },
+        {
+          "numero": "48",
+          "verso": "pero no encontraban cómo hacerlo, pues todo el pueblo estaba pendiente escuchándole."
+        }
+      ]
+    }
+  ]
+}

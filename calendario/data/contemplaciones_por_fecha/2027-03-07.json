@@ -1,0 +1,154 @@
+{
+  "fecha": "2027-03-07",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "2 Crónicas 36:14-17, 19-23",
+      "lecturaNombreNormalizado": "2Crónicas36,14-17,19-23",
+      "versos": [
+        {
+          "numero": "14",
+          "verso": "También todos los jefes de los sacerdotes y el pueblo multiplicaron sus infidelidades, imitando en todo las abominaciones de las naciones; profanaron el Templo que el Señor se había consagrado en Jerusalén."
+        },
+        {
+          "numero": "15",
+          "verso": "El Señor, Dios de sus padres, les envió advertencias con rapidez y sin cesar por medio de sus mensajeros, porque sentía compasión de su pueblo y de su Morada."
+        },
+        {
+          "numero": "16",
+          "verso": "Pero ellos hicieron burla de sus mensajeros, despreciaron sus palabras y se mofaron de sus profetas, hasta que la ira del Señor contra su pueblo alcanzó un punto tal, que ya no hubo remedio."
+        },
+        {
+          "numero": "17",
+          "verso": "Entonces el Señor hizo subir contra ellos al rey de los caldeos, que mató a espada a los mejores hombres jóvenes en el interior del Santuario sin tener piedad ni de muchachos ni de doncellas, ni de ancianos ni de viejos; a todos los puso en sus manos."
+        },
+        {
+          "numero": "19",
+          "verso": "Luego incendiaron el Templo, demolieron los muros de Jerusalén, prendieron fuego a todos sus palacios y destruyeron todas las cosas de valor."
+        },
+        {
+          "numero": "20",
+          "verso": "Finalmente deportaron a Babilonia a todos los que se habían librado de la espada, sirviendo de esclavos suyos y de sus hijos hasta la llegada del reino persa."
+        },
+        {
+          "numero": "21",
+          "verso": "Así se cumplió la palabra del Señor pronunciada por Jeremías: «Hasta que el país llegue a disfrutar los sábados perdidos, vivirá en un sábado prolongado durante los días de la desolación, en concreto, setenta años»."
+        },
+        {
+          "numero": "22",
+          "verso": "El año primero de Ciro, rey de Persia, en cumplimiento de la palabra del Señor por boca de Jeremías, el Señor movió el espíritu de Ciro, rey de Persia, que proclamó por todo su imperio de viva voz y por escrito el siguiente edicto:"
+        },
+        {
+          "numero": "23",
+          "verso": "«Así dice Ciro, rey de Persia: “El Señor, Dios de los cielos, me ha entregado todos los reinos de la tierra. Él mismo me ha encomendado construir en su honor un Templo en Jerusalén que está en Judá. El que de vosotros pertenezca a ese pueblo, que el Señor, su Dios, esté con él y que suba”»."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 137:1-6",
+      "lecturaNombreNormalizado": "Sal137,1-6",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Junto a los ríos de Babilonia, allí nos sentábamos y llorábamos, acordándonos de Sión."
+        },
+        {
+          "numero": "2",
+          "verso": "En los sauces, en medio de ella, colgábamos nuestras cítaras."
+        },
+        {
+          "numero": "3",
+          "verso": "Allí, los que nos deportaron nos pedían cantares, nuestros opresores, diversión: «Cantadnos canciones de Sión»."
+        },
+        {
+          "numero": "4",
+          "verso": "¿Cómo cantar un cántico del Señor en tierra extraña?"
+        },
+        {
+          "numero": "5",
+          "verso": "Si me olvido de ti, Jerusalén, que se paralice mi diestra;"
+        },
+        {
+          "numero": "6",
+          "verso": "que se me pegue la lengua al paladar si no me acuerdo de ti, si no pongo a Jerusalén en el colmo de mi gozo."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "Efesios 2:4-10",
+      "lecturaNombreNormalizado": "Ef2,4-10",
+      "versos": [
+        {
+          "numero": "4",
+          "verso": "Pero Dios, que es rico en misericordia, por el gran amor con que nos amó,"
+        },
+        {
+          "numero": "5",
+          "verso": "aunque estábamos muertos por nuestros pecados, nos dio vida en Cristo —por gracia habéis sido salvados—,"
+        },
+        {
+          "numero": "6",
+          "verso": "y con él nos resucitó y nos hizo sentar en los cielos por Cristo Jesús,"
+        },
+        {
+          "numero": "7",
+          "verso": "a fin de manifestar a los siglos venideros las abundantes riquezas de su gracia, por su bondad con nosotros por medio de Cristo Jesús."
+        },
+        {
+          "numero": "8",
+          "verso": "Así pues, por gracia habéis sido salvados mediante la fe; y esto no procede de vosotros, puesto que es un don de Dios:"
+        },
+        {
+          "numero": "9",
+          "verso": "es decir, no procede de las obras, para que nadie se gloríe,"
+        },
+        {
+          "numero": "10",
+          "verso": "ya que somos hechura suya, creados en Cristo Jesús, para hacer las obras buenas, que Dios había preparado para que las practicáramos."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Juan 3:14-21",
+      "lecturaNombreNormalizado": "Jn3,14-21",
+      "versos": [
+        {
+          "numero": "14",
+          "verso": "Igual que Moisés levantó la serpiente en el desierto, así debe ser levantado el Hijo del Hombre,"
+        },
+        {
+          "numero": "15",
+          "verso": "para que todo el que crea tenga vida eterna en él."
+        },
+        {
+          "numero": "16",
+          "verso": "Tanto amó Dios al mundo que le entregó a su Hijo Unigénito, para que todo el que cree en él no perezca, sino que tenga vida eterna."
+        },
+        {
+          "numero": "17",
+          "verso": "Pues Dios no envió a su Hijo al mundo para juzgar al mundo, sino para que el mundo se salve por él."
+        },
+        {
+          "numero": "18",
+          "verso": "El que cree en él no es juzgado; pero quien no cree ya está juzgado, porque no cree en el nombre del Hijo Unigénito de Dios."
+        },
+        {
+          "numero": "19",
+          "verso": "Éste es el juicio: que vino la luz al mundo y los hombres amaron más las tinieblas que la luz, porque sus obras eran malas."
+        },
+        {
+          "numero": "20",
+          "verso": "Pues todo el que obra mal odia la luz y no viene a la luz, para que sus obras no le acusen."
+        },
+        {
+          "numero": "21",
+          "verso": "Pero el que obra según la verdad viene a la luz, para que sus obras se pongan de manifiesto, porque han sido hechas según Dios."
+        }
+      ]
+    }
+  ]
+}

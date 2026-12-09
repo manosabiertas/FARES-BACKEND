@@ -1,0 +1,99 @@
+{
+  "fecha": "2027-10-26",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Romanos 8:18-25",
+      "lecturaNombreNormalizado": "Rom8,18-25",
+      "versos": [
+        {
+          "numero": "18",
+          "verso": "Porque estoy convencido de que los padecimientos del tiempo presente no son comparables con la gloria futura que se va a manifestar en nosotros."
+        },
+        {
+          "numero": "19",
+          "verso": "En efecto, la espera ansiosa de la creación anhela la manifestación de los hijos de Dios."
+        },
+        {
+          "numero": "20",
+          "verso": "Porque la creación se ve sujeta a la vanidad, no por su voluntad, sino por quien la sometió, con la esperanza"
+        },
+        {
+          "numero": "21",
+          "verso": "de que también la misma creación será liberada de la esclavitud de la corrupción para participar de la libertad gloriosa de los hijos de Dios."
+        },
+        {
+          "numero": "22",
+          "verso": "Pues sabemos que la creación entera gime y sufre con dolores de parto hasta el momento presente."
+        },
+        {
+          "numero": "23",
+          "verso": "Y no sólo ella, sino que nosotros, que poseemos ya los primeros frutos del Espíritu, también gemimos en nuestro interior aguardando la adopción de hijos, la redención de nuestro cuerpo."
+        },
+        {
+          "numero": "24",
+          "verso": "Porque hemos sido salvados por la esperanza. Ahora bien, una esperanza que se ve no es esperanza; pues ¿acaso uno espera lo que ve?"
+        },
+        {
+          "numero": "25",
+          "verso": "Por eso, si esperamos lo que no vemos, lo aguardamos mediante la paciencia."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 126:1-6",
+      "lecturaNombreNormalizado": "Sal126,1-6",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Canto de las subidas. Cuando el Señor hizo volver a los cautivos de Sión, nos parecía soñar."
+        },
+        {
+          "numero": "2",
+          "verso": "Se nos llenaba de risas la boca, la lengua, de cantares de alegría. Entonces se decía entre las naciones: «El Señor ha hecho con ellos cosas grandes»."
+        },
+        {
+          "numero": "3",
+          "verso": "El Señor ha hecho con nosotros cosas grandes: estamos llenos de alegría."
+        },
+        {
+          "numero": "4",
+          "verso": "Haz volver, Señor, a nuestros cautivos como los torrentes del Négueb."
+        },
+        {
+          "numero": "5",
+          "verso": "Los que siembran con lágrimas cosechan entre cantares de alegría."
+        },
+        {
+          "numero": "6",
+          "verso": "Al marchar iban llorando, llevando las semillas. Al volver vienen cantando, trayendo sus gavillas."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Lucas 13:18-21",
+      "lecturaNombreNormalizado": "Lc13,18-21",
+      "versos": [
+        {
+          "numero": "18",
+          "verso": "Y decía: —¿A qué se parece el Reino de Dios y con qué lo compararé?"
+        },
+        {
+          "numero": "19",
+          "verso": "Es como un grano de mostaza, que tomó un hombre y lo echó en su huerto, y creció y llegó a hacerse un árbol, y las aves del cielo anidaron en sus ramas."
+        },
+        {
+          "numero": "20",
+          "verso": "Y dijo también: —¿Con qué compararé el Reino de Dios?"
+        },
+        {
+          "numero": "21",
+          "verso": "Es como la levadura que tomó una mujer y la mezcló con tres medidas de harina hasta que fermentó todo."
+        }
+      ]
+    }
+  ]
+}

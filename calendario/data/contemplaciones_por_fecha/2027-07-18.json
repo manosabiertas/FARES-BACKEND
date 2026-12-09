@@ -1,0 +1,126 @@
+{
+  "fecha": "2027-07-18",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Jeremías 23:1-6",
+      "lecturaNombreNormalizado": "Jer23,1-6",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "«¡Ay de los pastores que pierden y dispersan las ovejas de mi majada!» —oráculo del Señor—."
+        },
+        {
+          "numero": "2",
+          "verso": "Por eso, así dice el Señor, Dios de Israel, acerca de los pastores que apacientan a mi pueblo: «Vosotros habéis dispersado mis ovejas, las habéis ahuyentado, no habéis cuidado de ellas. Mirad que Yo mismo me ocuparé de castigar la maldad de vuestras obras —oráculo del Señor—."
+        },
+        {
+          "numero": "3",
+          "verso": "Congregaré los restos de mis ovejas de todas las tierras adonde las expulsé, y las haré volver a sus pastos para que crezcan y se multipliquen."
+        },
+        {
+          "numero": "4",
+          "verso": "Pondré sobre ellas pastores que las apacienten, para que no teman más, ni se espanten, ni falte ninguna —oráculo del Señor—."
+        },
+        {
+          "numero": "5",
+          "verso": "Mirad que vienen días —oráculo del Señor—, en que suscitaré a David un brote justo, que rija como rey y sea prudente, y ejerza el derecho y la justicia en la tierra."
+        },
+        {
+          "numero": "6",
+          "verso": "En sus días Judá será salvada, e Israel habitará en seguridad, y éste será el nombre con que le llamen: “El Señor, nuestra Justicia”."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 23:1-6",
+      "lecturaNombreNormalizado": "Sal23,1-6",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Salmo. De David. El Señor es mi pastor, nada me falta."
+        },
+        {
+          "numero": "2",
+          "verso": "En verdes prados me hace reposar; hacia aguas tranquilas me guía;"
+        },
+        {
+          "numero": "3",
+          "verso": "reconforta mi alma, me conduce por sendas rectas por honor de su Nombre."
+        },
+        {
+          "numero": "4",
+          "verso": "Aunque camine por valles oscuros, no temo ningún mal, porque Tú estás conmigo; tu vara y tu cayado me sosiegan."
+        },
+        {
+          "numero": "5",
+          "verso": "Preparas una mesa para mí frente a mis adversarios. Unges con óleo mi cabeza, mi copa rebosa."
+        },
+        {
+          "numero": "6",
+          "verso": "Tu bondad y misericordia me acompañan todos los días de mi vida; y habitaré en la Casa del Señor por dilatados días."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "Efesios 2:13-18",
+      "lecturaNombreNormalizado": "Ef2,13-18",
+      "versos": [
+        {
+          "numero": "13",
+          "verso": "Ahora, sin embargo, por Cristo Jesús, vosotros, que en otro tiempo estabais lejos, habéis sido acercados por la sangre de Cristo."
+        },
+        {
+          "numero": "14",
+          "verso": "En efecto, él es nuestra paz: el que hizo de los dos pueblos uno solo y derribó el muro de la separación, la enemistad,"
+        },
+        {
+          "numero": "15",
+          "verso": "anulando en su carne la ley decretada en los mandamientos. De ese modo creó en sí mismo de los dos un hombre nuevo, estableciendo la paz"
+        },
+        {
+          "numero": "16",
+          "verso": "y reconciliando a ambos con Dios en un solo cuerpo, por medio de la cruz, dando muerte en sí mismo a la enemistad."
+        },
+        {
+          "numero": "17",
+          "verso": "Y en su venida os anunció la paz a vosotros, que estabais lejos, y también la paz a los de cerca,"
+        },
+        {
+          "numero": "18",
+          "verso": "pues por él unos y otros tenemos acceso al Padre en un mismo Espíritu."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Marcos 6:30-34",
+      "lecturaNombreNormalizado": "Mc6,30-34",
+      "versos": [
+        {
+          "numero": "30",
+          "verso": "Reunidos los apóstoles con Jesús, le explicaron todo lo que habían hecho y enseñado."
+        },
+        {
+          "numero": "31",
+          "verso": "Y les dice: —Venid vosotros solos a un lugar apartado, y descansad un poco. Porque eran muchos los que iban y venían, y ni siquiera tenían tiempo para comer."
+        },
+        {
+          "numero": "32",
+          "verso": "Y se marcharon en la barca a un lugar apartado ellos solos."
+        },
+        {
+          "numero": "33",
+          "verso": "Pero los vieron marchar, y muchos los reconocieron. Y desde todas las ciudades, salieron deprisa hacia allí por tierra y llegaron antes que ellos."
+        },
+        {
+          "numero": "34",
+          "verso": "Al desembarcar vio una gran multitud y se llenó de compasión por ella, porque estaban como ovejas que no tienen pastor, y se puso a enseñarles muchas cosas."
+        }
+      ]
+    }
+  ]
+}

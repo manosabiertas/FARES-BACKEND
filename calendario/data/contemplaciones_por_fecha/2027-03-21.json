@@ -1,0 +1,730 @@
+{
+  "fecha": "2027-03-21",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Isaías 50:4-7",
+      "lecturaNombreNormalizado": "Is50,4-7",
+      "versos": [
+        {
+          "numero": "4",
+          "verso": "El Señor Dios me ha dado una lengua de discípulo para saber alentar al abatido con palabra que incita. Por la mañana, cada mañana, incita mi oído a escuchar como los discípulos."
+        },
+        {
+          "numero": "5",
+          "verso": "El Señor Dios me ha abierto el oído, yo no me he rebelado, no me he echado atrás."
+        },
+        {
+          "numero": "6",
+          "verso": "He ofrecido mi espalda a los que me golpeaban, y mis mejillas a quienes me arrancaban la barba. No he ocultado mi rostro a las afrentas y salivazos."
+        },
+        {
+          "numero": "7",
+          "verso": "El Señor Dios me sostiene, por eso no me siento avergonzado; por eso he endurecido mi rostro como el pedernal y sé que no quedaré avergonzado."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 22:8-9, 17-20, 23-24",
+      "lecturaNombreNormalizado": "Sal22,8-9,17-20,23-24",
+      "versos": [
+        {
+          "numero": "8",
+          "verso": "Al verme, todos hacen burla de mí, tuercen los labios, mueven la cabeza:"
+        },
+        {
+          "numero": "9",
+          "verso": "«Confió en el Señor: que lo salve Él, que lo libre, si es que lo ama»."
+        },
+        {
+          "numero": "17",
+          "verso": "Me rodea una jauría de perros, me asedia una banda de malvados. Han taladrado mis manos y mis pies."
+        },
+        {
+          "numero": "18",
+          "verso": "Puedo contar todos mis huesos. Ellos miran, me observan,"
+        },
+        {
+          "numero": "19",
+          "verso": "se reparten mis ropas y echan a suertes mi túnica."
+        },
+        {
+          "numero": "20",
+          "verso": "Pero Tú, Señor, no te alejes. Fuerza mía, date prisa en socorrerme."
+        },
+        {
+          "numero": "23",
+          "verso": "Anunciaré tu Nombre a mis hermanos, te alabaré en medio de la asamblea."
+        },
+        {
+          "numero": "24",
+          "verso": "Los que teméis al Señor, alabadle; estirpe toda de Jacob, glorificadle, temedle, estirpe toda de Israel."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "Filipenses 2:6-11",
+      "lecturaNombreNormalizado": "Flp2,6-11",
+      "versos": [
+        {
+          "numero": "6",
+          "verso": "el cual, siendo de condición divina, no consideró como presa codiciable el ser igual a Dios,"
+        },
+        {
+          "numero": "7",
+          "verso": "sino que se anonadó a sí mismo tomando la forma de siervo, hecho semejante a los hombres; y, mostrándose igual que los demás hombres,"
+        },
+        {
+          "numero": "8",
+          "verso": "se humilló a sí mismo haciéndose obediente hasta la muerte, y muerte de cruz."
+        },
+        {
+          "numero": "9",
+          "verso": "Y por eso Dios lo exaltó y le otorgó el nombre que está sobre todo nombre;"
+        },
+        {
+          "numero": "10",
+          "verso": "para que al nombre de Jesús toda rodilla se doble en los cielos, en la tierra y en los abismos,"
+        },
+        {
+          "numero": "11",
+          "verso": "y toda lengua confiese: «¡Jesucristo es el Señor!», para gloria de Dios Padre."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Marcos 14:1--15:47",
+      "lecturaNombreNormalizado": "Mc14,1--15,47",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Dos días después era la Pascua y los Ácimos. Y los príncipes de los sacerdotes y los escribas buscaban cómo apoderarse de él con engaño y darle muerte,"
+        },
+        {
+          "numero": "2",
+          "verso": "pues decían: —Que no sea durante la fiesta, para que no se produzca un alboroto del pueblo."
+        },
+        {
+          "numero": "3",
+          "verso": "Se encontraba en Betania en la casa de Simón el leproso, y, mientras estaba recostado a la mesa, vino una mujer que llevaba un frasco de alabastro con perfume de nardo puro, de mucho precio. Y rompiendo el frasco, se lo derramó por la cabeza."
+        },
+        {
+          "numero": "4",
+          "verso": "Algunos de los que estaban allí, indignados, se decían: —¿Para qué se ha hecho este despilfarro de perfume?"
+        },
+        {
+          "numero": "5",
+          "verso": "Se podía haber vendido este perfume por más de trescientos denarios y darlo a los pobres —y la reprendían."
+        },
+        {
+          "numero": "6",
+          "verso": "Pero Jesús dijo: —Dejadla, ¿por qué la molestáis? Ha hecho una buena obra conmigo,"
+        },
+        {
+          "numero": "7",
+          "verso": "porque a los pobres los tenéis siempre con vosotros, y podéis hacerles bien cuando queráis, pero a mí no siempre me tenéis."
+        },
+        {
+          "numero": "8",
+          "verso": "Ha hecho cuanto estaba en su mano: se ha anticipado a embalsamar mi cuerpo para la sepultura."
+        },
+        {
+          "numero": "9",
+          "verso": "En verdad os digo: dondequiera que se predique el Evangelio, en todo el mundo, también lo que ella ha hecho se contará en memoria suya."
+        },
+        {
+          "numero": "10",
+          "verso": "Entonces Judas Iscariote, uno de los doce, fue a los príncipes de los sacerdotes para entregárselo."
+        },
+        {
+          "numero": "11",
+          "verso": "Éstos, al oírle, se alegraron y prometieron darle dinero. Y él buscaba cómo podría entregárselo en una ocasión propicia."
+        },
+        {
+          "numero": "12",
+          "verso": "El primer día de los Ácimos, cuando sacrificaban el cordero pascual, le dicen sus discípulos: —¿Dónde quieres que vayamos a prepararte la cena de Pascua?"
+        },
+        {
+          "numero": "13",
+          "verso": "Entonces envía dos de sus discípulos, y les dice: —Id a la ciudad y os saldrá al encuentro un hombre que lleva un cántaro de agua. Seguidle,"
+        },
+        {
+          "numero": "14",
+          "verso": "y allí donde entre decidle al dueño de la casa: «El Maestro dice: “¿Dónde tengo la sala, donde pueda comer la Pascua con mis discípulos?”»"
+        },
+        {
+          "numero": "15",
+          "verso": "Y él os mostrará una habitación en el piso de arriba, grande, ya lista y dispuesta. Preparádnosla allí."
+        },
+        {
+          "numero": "16",
+          "verso": "Y marcharon los discípulos, llegaron a la ciudad, lo encontraron todo como les había dicho, y prepararon la Pascua."
+        },
+        {
+          "numero": "17",
+          "verso": "Al anochecer, llega con los doce."
+        },
+        {
+          "numero": "18",
+          "verso": "Y cuando estaban recostados a la mesa cenando, Jesús dijo: —En verdad os digo que uno de vosotros me va a entregar: el que come conmigo."
+        },
+        {
+          "numero": "19",
+          "verso": "Comenzaron a entristecerse, y a decirle cada uno: —¿Acaso soy yo?"
+        },
+        {
+          "numero": "20",
+          "verso": "Pero él les dijo: —Uno de los doce, el que moja conmigo en el plato."
+        },
+        {
+          "numero": "21",
+          "verso": "Ciertamente que el Hijo del Hombre se va, según está escrito sobre él; pero ¡ay de aquel hombre por quien es entregado el Hijo del Hombre! Más le valdría a ese hombre no haber nacido."
+        },
+        {
+          "numero": "22",
+          "verso": "Mientras cenaban, tomó pan y, después de pronunciar la bendición, lo partió, se lo dio a ellos y dijo: —Tomad, esto es mi cuerpo."
+        },
+        {
+          "numero": "23",
+          "verso": "Y tomando el cáliz, habiendo dado gracias, se lo dio y todos bebieron de él."
+        },
+        {
+          "numero": "24",
+          "verso": "Y les dijo: —Ésta es mi sangre de la nueva alianza, que es derramada por muchos."
+        },
+        {
+          "numero": "25",
+          "verso": "En verdad os digo que ya no beberé del fruto de la vid hasta aquel día, cuando beba el nuevo en el Reino de Dios."
+        },
+        {
+          "numero": "26",
+          "verso": "Después de recitar el himno, salieron hacia el Monte de los Olivos."
+        },
+        {
+          "numero": "27",
+          "verso": "Y les dijo Jesús: —Todos os escandalizaréis, porque está escrito: Heriré al pastor y se dispersarán las ovejas."
+        },
+        {
+          "numero": "28",
+          "verso": "»Pero, después de que haya resucitado, iré delante de vosotros a Galilea."
+        },
+        {
+          "numero": "29",
+          "verso": "Pedro le dijo: —Aunque todos se escandalicen, yo no."
+        },
+        {
+          "numero": "30",
+          "verso": "Jesús le responde: —En verdad te digo que tú hoy, esta misma noche, antes de que cante el gallo dos veces, me habrás negado tres."
+        },
+        {
+          "numero": "31",
+          "verso": "Pero él insistió: —Aunque tenga que morir contigo, jamás te negaré. Lo mismo decían todos."
+        },
+        {
+          "numero": "32",
+          "verso": "Llegan a un lugar llamado Getsemaní. Y les dice a sus discípulos: —Sentaos aquí, mientras hago oración."
+        },
+        {
+          "numero": "33",
+          "verso": "Y se llevó con él a Pedro, a Santiago y a Juan, y comenzó a afligirse y a sentir angustia."
+        },
+        {
+          "numero": "34",
+          "verso": "Y les dice: —Mi alma está triste hasta la muerte. Quedaos aquí y velad."
+        },
+        {
+          "numero": "35",
+          "verso": "Y adelantándose un poco, se postró en tierra y rogaba que, a ser posible, se alejase de él aquella hora."
+        },
+        {
+          "numero": "36",
+          "verso": "Decía: —¡Abbá, Padre! Todo te es posible, aparta de mí este cáliz; pero que no sea lo que yo quiero, sino lo que quieres tú."
+        },
+        {
+          "numero": "37",
+          "verso": "Vuelve y los encuentra dormidos, y le dice a Pedro: —Simón, ¿duermes? ¿No has sido capaz de velar una hora?"
+        },
+        {
+          "numero": "38",
+          "verso": "Velad y orad para no caer en tentación; el espíritu está pronto, pero la carne es débil."
+        },
+        {
+          "numero": "39",
+          "verso": "De nuevo se apartó y oró diciendo las mismas palabras."
+        },
+        {
+          "numero": "40",
+          "verso": "Al volver los encontró dormidos, pues sus ojos estaban cargados de sueño; y no sabían qué responderle."
+        },
+        {
+          "numero": "41",
+          "verso": "Vuelve por tercera vez y les dice: —Dormid entretanto y descansad. Se acabó; llegó la hora. Mirad que el Hijo del Hombre va a ser entregado en manos de los pecadores."
+        },
+        {
+          "numero": "42",
+          "verso": "Levantaos, vamos; ya llega el que me va a entregar."
+        },
+        {
+          "numero": "43",
+          "verso": "Todavía estaba hablando, cuando de repente llegó Judas, uno de los doce, acompañado de un tropel de gente con espadas y palos, enviados por los príncipes de los sacerdotes, por los escribas y por los ancianos."
+        },
+        {
+          "numero": "44",
+          "verso": "El que lo entregó les había dado esta señal: «Al que yo bese, ése es; prendedlo y llevadlo bien custodiado»."
+        },
+        {
+          "numero": "45",
+          "verso": "Y nada más llegar se acercó y le dijo: —Rabbí —y le besó."
+        },
+        {
+          "numero": "46",
+          "verso": "Entonces le echaron mano y lo apresaron."
+        },
+        {
+          "numero": "47",
+          "verso": "Pero uno de los que le rodeaban, desenvainando la espada, hirió al criado del sumo sacerdote y le cortó la oreja."
+        },
+        {
+          "numero": "48",
+          "verso": "En respuesta Jesús les dijo: —¿Como contra un ladrón habéis salido con espadas y palos a prenderme?"
+        },
+        {
+          "numero": "49",
+          "verso": "Todos los días estaba entre vosotros en el Templo enseñando, y no me prendisteis. Pero que así se cumplan las Escrituras."
+        },
+        {
+          "numero": "50",
+          "verso": "Entonces, lo abandonaron y huyeron todos."
+        },
+        {
+          "numero": "51",
+          "verso": "Y un joven, que se cubría el cuerpo tan sólo con una sábana, le seguía. Y lo agarraron."
+        },
+        {
+          "numero": "52",
+          "verso": "Pero él, soltando la sábana, se escapó desnudo."
+        },
+        {
+          "numero": "53",
+          "verso": "Condujeron a Jesús al sumo sacerdote; y se reunieron todos los príncipes de los sacerdotes, los ancianos y los escribas."
+        },
+        {
+          "numero": "54",
+          "verso": "Pedro le siguió desde lejos hasta el interior del palacio del sumo sacerdote y se sentó con los sirvientes para calentarse junto a la lumbre."
+        },
+        {
+          "numero": "55",
+          "verso": "Los príncipes de los sacerdotes y todo el Sanedrín buscaban contra Jesús un testimonio para darle muerte, y no lo encontraban."
+        },
+        {
+          "numero": "56",
+          "verso": "Porque muchos atestiguaban en falso contra él, pero los testimonios no coincidían."
+        },
+        {
+          "numero": "57",
+          "verso": "Y levantándose algunos atestiguaban en falso contra él, diciendo:"
+        },
+        {
+          "numero": "58",
+          "verso": "—Nosotros le hemos oído decir: «Yo destruiré este Templo, hecho por mano de hombre, y en tres días edificaré otro no hecho por mano de hombre»."
+        },
+        {
+          "numero": "59",
+          "verso": "Y ni aun así coincidía su testimonio."
+        },
+        {
+          "numero": "60",
+          "verso": "Entonces el sumo sacerdote se puso de pie en el centro y le preguntó a Jesús: —¿No respondes nada a lo que éstos testifican contra ti?"
+        },
+        {
+          "numero": "61",
+          "verso": "Pero él permanecía en silencio y nada respondió. De nuevo el sumo sacerdote le pregunta. Y le dice: —¿Eres tú el Mesías, el Hijo del Bendito?"
+        },
+        {
+          "numero": "62",
+          "verso": "—Yo soy —respondió Jesús—, y veréis al Hijo del Hombre sentado a la diestra del Poder y venir sobre las nubes del cielo."
+        },
+        {
+          "numero": "63",
+          "verso": "El sumo sacerdote, rasgándose las vestiduras, dijo: —¿Qué necesidad tenemos ya de testigos?"
+        },
+        {
+          "numero": "64",
+          "verso": "Acabáis de oír la blasfemia. ¿Qué os parece? Todos ellos sentenciaron que era reo de muerte."
+        },
+        {
+          "numero": "65",
+          "verso": "Y algunos empezaron a escupirle, a taparle la cara, a golpearle y a decirle: —Profetiza —y los criados le recibieron a bofetadas."
+        },
+        {
+          "numero": "66",
+          "verso": "Pedro se encontraba abajo en el atrio, cuando llegó una de las criadas del sumo sacerdote"
+        },
+        {
+          "numero": "67",
+          "verso": "y, al ver a Pedro que se estaba calentando, le miró y le dijo: —Tú también estabas con Jesús, el Nazareno."
+        },
+        {
+          "numero": "68",
+          "verso": "Pero él lo negó: —Ni lo conozco, ni sé de qué me hablas. Y salió fuera, al vestíbulo de la casa, y cantó un gallo."
+        },
+        {
+          "numero": "69",
+          "verso": "Y al verle la criada empezó a decirles otra vez a los que estaban alrededor: —Éste es de los suyos."
+        },
+        {
+          "numero": "70",
+          "verso": "Pero él lo volvía a negar. Un poco después, los que estaban allí le decían a Pedro: —Desde luego eres de ellos, porque también tú eres galileo."
+        },
+        {
+          "numero": "71",
+          "verso": "Pero él comenzó a lanzar imprecaciones y a jurar: —¡No conozco a ese hombre del que habláis!"
+        },
+        {
+          "numero": "72",
+          "verso": "Y al momento cantó un gallo por segunda vez. Entonces Pedro se acordó de las palabras que le había dicho Jesús: «Antes de que cante el gallo dos veces, me habrás negado tres». Y rompió a llorar."
+        },
+        {
+          "numero": "1",
+          "verso": "Y de mañana, enseguida, se reunieron en consejo los príncipes de los sacerdotes con los ancianos y los escribas y todo el Sanedrín y, atando a Jesús, lo llevaron y lo entregaron a Pilato."
+        },
+        {
+          "numero": "2",
+          "verso": "Y le preguntó Pilato: —¿Eres tú el Rey de los Judíos? —Tú lo dices —le respondió él."
+        },
+        {
+          "numero": "3",
+          "verso": "Y los príncipes de los sacerdotes le acusaban de muchas cosas."
+        },
+        {
+          "numero": "4",
+          "verso": "Entonces Pilato volvió a preguntarle: —¿No respondes nada? Mira de cuántas cosas te acusan."
+        },
+        {
+          "numero": "5",
+          "verso": "Pero Jesús ya no respondió nada, de modo que Pilato estaba admirado."
+        },
+        {
+          "numero": "6",
+          "verso": "En el día de la fiesta acostumbraba a conceder la libertad de uno de los presos, el que pidieran."
+        },
+        {
+          "numero": "7",
+          "verso": "Había uno que se llamaba Barrabás, apresado con otros sediciosos, que en una revuelta habían cometido un homicidio."
+        },
+        {
+          "numero": "8",
+          "verso": "Subió la gente y comenzó a pedirle lo que les solía conceder."
+        },
+        {
+          "numero": "9",
+          "verso": "Pilato les respondió diciendo: —¿Queréis que os suelte al Rey de los Judíos?"
+        },
+        {
+          "numero": "10",
+          "verso": "—pues sabía que los príncipes de los sacerdotes lo habían entregado por envidia."
+        },
+        {
+          "numero": "11",
+          "verso": "Pero los príncipes de los sacerdotes incitaron a la gente, para que mejor les soltase a Barrabás."
+        },
+        {
+          "numero": "12",
+          "verso": "Pilato de nuevo les preguntaba: —¿Y entonces qué queréis que haga con el Rey de los Judíos?"
+        },
+        {
+          "numero": "13",
+          "verso": "Ellos volvieron a gritar: —¡Crucifícalo!"
+        },
+        {
+          "numero": "14",
+          "verso": "Pilato les decía: —¿Y qué mal ha hecho? Pero ellos gritaban más fuerte: —¡Crucifícalo!"
+        },
+        {
+          "numero": "15",
+          "verso": "Pilato, queriendo contentar a la muchedumbre, les soltó a Barrabás; y a Jesús, después de haberle hecho azotar, lo entregó para que fuera crucificado."
+        },
+        {
+          "numero": "16",
+          "verso": "Los soldados lo condujeron dentro del patio, es decir, el pretorio, y convocaron a toda la cohorte."
+        },
+        {
+          "numero": "17",
+          "verso": "Lo vistieron de púrpura y le pusieron una corona de espinas que habían trenzado."
+        },
+        {
+          "numero": "18",
+          "verso": "Y comenzaron a saludarle: —Salve, Rey de los Judíos."
+        },
+        {
+          "numero": "19",
+          "verso": "Y le golpeaban en la cabeza con una caña, le escupían e hincando las rodillas se postraban ante él."
+        },
+        {
+          "numero": "20",
+          "verso": "Después de reírse de él, le despojaron de la púrpura y le colocaron sus vestiduras. Entonces lo sacaron para crucificarlo."
+        },
+        {
+          "numero": "21",
+          "verso": "Y a uno que pasaba por allí, que venía del campo, a Simón Cireneo, el padre de Alejandro y de Rufo, le forzaron a que le llevara la cruz."
+        },
+        {
+          "numero": "22",
+          "verso": "Y le condujeron al lugar del Gólgota, que significa «lugar de la Calavera»."
+        },
+        {
+          "numero": "23",
+          "verso": "Y le daban a beber vino con mirra, pero él no lo aceptó."
+        },
+        {
+          "numero": "24",
+          "verso": "Y le crucificaron y se repartieron sus ropas echando suertes sobre ellas para ver qué se llevaba cada uno."
+        },
+        {
+          "numero": "25",
+          "verso": "Era la hora tercia cuando lo crucificaron."
+        },
+        {
+          "numero": "26",
+          "verso": "Y tenía escrita la inscripción con la causa de su condena: «El Rey de los Judíos»."
+        },
+        {
+          "numero": "27",
+          "verso": "También crucificaron con él a dos ladrones: uno a su derecha y otro a su izquierda."
+        },
+        {
+          "numero": "29",
+          "verso": "Los que pasaban le injuriaban, moviendo la cabeza y diciendo: —¡Eh! Tú que destruyes el Templo y lo edificas en tres días,"
+        },
+        {
+          "numero": "30",
+          "verso": "sálvate a ti mismo, bajando de la cruz."
+        },
+        {
+          "numero": "31",
+          "verso": "Del mismo modo, los príncipes de los sacerdotes se burlaban entre ellos a una con los escribas y decían: —Salvó a otros, y a sí mismo no puede salvarse."
+        },
+        {
+          "numero": "32",
+          "verso": "Que el Cristo, el Rey de Israel, baje ahora de la cruz, para que veamos y creamos. Incluso los que estaban crucificados con él le insultaban."
+        },
+        {
+          "numero": "33",
+          "verso": "Y cuando llegó la hora sexta, toda la tierra se cubrió de tinieblas hasta la hora nona."
+        },
+        {
+          "numero": "34",
+          "verso": "Y a la hora nona exclamó Jesús con fuerte voz: —Eloí, Eloí, ¿lemá sabacthaní? —que significa Dios mío, Dios mío, ¿por qué me has abandonado?"
+        },
+        {
+          "numero": "35",
+          "verso": "Y algunos de los que estaban cerca, al oírlo, decían: —Mirad, llama a Elías."
+        },
+        {
+          "numero": "36",
+          "verso": "Uno corrió a empapar una esponja con vinagre, la sujetó a una caña y se lo daba a beber mientras decía: —Dejad, veamos si viene Elías a bajarlo."
+        },
+        {
+          "numero": "37",
+          "verso": "Pero Jesús, dando una gran voz, expiró."
+        },
+        {
+          "numero": "38",
+          "verso": "Y el velo del Templo se rasgó en dos de arriba abajo."
+        },
+        {
+          "numero": "39",
+          "verso": "El centurión, que estaba enfrente de él, al ver cómo había expirado, dijo: —Verdaderamente, este hombre era Hijo de Dios."
+        },
+        {
+          "numero": "40",
+          "verso": "Había también unas mujeres mirando desde lejos, entre las que estaban María Magdalena y María —la madre de Santiago el Menor y de José— y Salomé,"
+        },
+        {
+          "numero": "41",
+          "verso": "que le seguían y le servían cuando estaba en Galilea, y otras muchas que habían subido con él a Jerusalén."
+        },
+        {
+          "numero": "42",
+          "verso": "Y ya al atardecer, puesto que era la Parasceve —es decir, el día anterior al sábado—,"
+        },
+        {
+          "numero": "43",
+          "verso": "vino José de Arimatea, miembro ilustre del Consejo, que también él esperaba el Reino de Dios, y con audacia llegó hasta Pilato y le pidió el cuerpo de Jesús."
+        },
+        {
+          "numero": "44",
+          "verso": "Pilato se sorprendió de que ya hubiera muerto y, llamando al centurión, le preguntó si efectivamente había muerto."
+        },
+        {
+          "numero": "45",
+          "verso": "Informado por el centurión, le dio el cuerpo muerto a José."
+        },
+        {
+          "numero": "46",
+          "verso": "Entonces éste, después de comprar una sábana, lo descolgó y lo envolvió en ella, lo depositó en un sepulcro que estaba excavado en una roca e hizo rodar una piedra a la entrada del sepulcro."
+        },
+        {
+          "numero": "47",
+          "verso": "María Magdalena y María la de José observaban dónde lo colocaban."
+        },
+        {
+          "numero": "1",
+          "verso": "Y de mañana, enseguida, se reunieron en consejo los príncipes de los sacerdotes con los ancianos y los escribas y todo el Sanedrín y, atando a Jesús, lo llevaron y lo entregaron a Pilato."
+        },
+        {
+          "numero": "2",
+          "verso": "Y le preguntó Pilato: —¿Eres tú el Rey de los Judíos? —Tú lo dices —le respondió él."
+        },
+        {
+          "numero": "3",
+          "verso": "Y los príncipes de los sacerdotes le acusaban de muchas cosas."
+        },
+        {
+          "numero": "4",
+          "verso": "Entonces Pilato volvió a preguntarle: —¿No respondes nada? Mira de cuántas cosas te acusan."
+        },
+        {
+          "numero": "5",
+          "verso": "Pero Jesús ya no respondió nada, de modo que Pilato estaba admirado."
+        },
+        {
+          "numero": "6",
+          "verso": "En el día de la fiesta acostumbraba a conceder la libertad de uno de los presos, el que pidieran."
+        },
+        {
+          "numero": "7",
+          "verso": "Había uno que se llamaba Barrabás, apresado con otros sediciosos, que en una revuelta habían cometido un homicidio."
+        },
+        {
+          "numero": "8",
+          "verso": "Subió la gente y comenzó a pedirle lo que les solía conceder."
+        },
+        {
+          "numero": "9",
+          "verso": "Pilato les respondió diciendo: —¿Queréis que os suelte al Rey de los Judíos?"
+        },
+        {
+          "numero": "10",
+          "verso": "—pues sabía que los príncipes de los sacerdotes lo habían entregado por envidia."
+        },
+        {
+          "numero": "11",
+          "verso": "Pero los príncipes de los sacerdotes incitaron a la gente, para que mejor les soltase a Barrabás."
+        },
+        {
+          "numero": "12",
+          "verso": "Pilato de nuevo les preguntaba: —¿Y entonces qué queréis que haga con el Rey de los Judíos?"
+        },
+        {
+          "numero": "13",
+          "verso": "Ellos volvieron a gritar: —¡Crucifícalo!"
+        },
+        {
+          "numero": "14",
+          "verso": "Pilato les decía: —¿Y qué mal ha hecho? Pero ellos gritaban más fuerte: —¡Crucifícalo!"
+        },
+        {
+          "numero": "15",
+          "verso": "Pilato, queriendo contentar a la muchedumbre, les soltó a Barrabás; y a Jesús, después de haberle hecho azotar, lo entregó para que fuera crucificado."
+        },
+        {
+          "numero": "16",
+          "verso": "Los soldados lo condujeron dentro del patio, es decir, el pretorio, y convocaron a toda la cohorte."
+        },
+        {
+          "numero": "17",
+          "verso": "Lo vistieron de púrpura y le pusieron una corona de espinas que habían trenzado."
+        },
+        {
+          "numero": "18",
+          "verso": "Y comenzaron a saludarle: —Salve, Rey de los Judíos."
+        },
+        {
+          "numero": "19",
+          "verso": "Y le golpeaban en la cabeza con una caña, le escupían e hincando las rodillas se postraban ante él."
+        },
+        {
+          "numero": "20",
+          "verso": "Después de reírse de él, le despojaron de la púrpura y le colocaron sus vestiduras. Entonces lo sacaron para crucificarlo."
+        },
+        {
+          "numero": "21",
+          "verso": "Y a uno que pasaba por allí, que venía del campo, a Simón Cireneo, el padre de Alejandro y de Rufo, le forzaron a que le llevara la cruz."
+        },
+        {
+          "numero": "22",
+          "verso": "Y le condujeron al lugar del Gólgota, que significa «lugar de la Calavera»."
+        },
+        {
+          "numero": "23",
+          "verso": "Y le daban a beber vino con mirra, pero él no lo aceptó."
+        },
+        {
+          "numero": "24",
+          "verso": "Y le crucificaron y se repartieron sus ropas echando suertes sobre ellas para ver qué se llevaba cada uno."
+        },
+        {
+          "numero": "25",
+          "verso": "Era la hora tercia cuando lo crucificaron."
+        },
+        {
+          "numero": "26",
+          "verso": "Y tenía escrita la inscripción con la causa de su condena: «El Rey de los Judíos»."
+        },
+        {
+          "numero": "27",
+          "verso": "También crucificaron con él a dos ladrones: uno a su derecha y otro a su izquierda."
+        },
+        {
+          "numero": "29",
+          "verso": "Los que pasaban le injuriaban, moviendo la cabeza y diciendo: —¡Eh! Tú que destruyes el Templo y lo edificas en tres días,"
+        },
+        {
+          "numero": "30",
+          "verso": "sálvate a ti mismo, bajando de la cruz."
+        },
+        {
+          "numero": "31",
+          "verso": "Del mismo modo, los príncipes de los sacerdotes se burlaban entre ellos a una con los escribas y decían: —Salvó a otros, y a sí mismo no puede salvarse."
+        },
+        {
+          "numero": "32",
+          "verso": "Que el Cristo, el Rey de Israel, baje ahora de la cruz, para que veamos y creamos. Incluso los que estaban crucificados con él le insultaban."
+        },
+        {
+          "numero": "33",
+          "verso": "Y cuando llegó la hora sexta, toda la tierra se cubrió de tinieblas hasta la hora nona."
+        },
+        {
+          "numero": "34",
+          "verso": "Y a la hora nona exclamó Jesús con fuerte voz: —Eloí, Eloí, ¿lemá sabacthaní? —que significa Dios mío, Dios mío, ¿por qué me has abandonado?"
+        },
+        {
+          "numero": "35",
+          "verso": "Y algunos de los que estaban cerca, al oírlo, decían: —Mirad, llama a Elías."
+        },
+        {
+          "numero": "36",
+          "verso": "Uno corrió a empapar una esponja con vinagre, la sujetó a una caña y se lo daba a beber mientras decía: —Dejad, veamos si viene Elías a bajarlo."
+        },
+        {
+          "numero": "37",
+          "verso": "Pero Jesús, dando una gran voz, expiró."
+        },
+        {
+          "numero": "38",
+          "verso": "Y el velo del Templo se rasgó en dos de arriba abajo."
+        },
+        {
+          "numero": "39",
+          "verso": "El centurión, que estaba enfrente de él, al ver cómo había expirado, dijo: —Verdaderamente, este hombre era Hijo de Dios."
+        }
+      ]
+    }
+  ]
+}

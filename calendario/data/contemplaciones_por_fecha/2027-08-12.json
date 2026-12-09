@@ -1,0 +1,155 @@
+{
+  "fecha": "2027-08-12",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Josué 3:7-11, 13-17",
+      "lecturaNombreNormalizado": "Jos3,7-11,13-17",
+      "versos": [
+        {
+          "numero": "7",
+          "verso": "Entonces el Señor dijo a Josué: —A partir de hoy te haré grande a los ojos de todo Israel porque sabrán que estaré contigo lo mismo que estuve con Moisés."
+        },
+        {
+          "numero": "8",
+          "verso": "Tú, da esta orden a los sacerdotes que llevan el arca de la alianza: «Cuando lleguéis a la orilla del Jordán, deteneos»."
+        },
+        {
+          "numero": "9",
+          "verso": "Josué dijo a los israelitas: —Acercaos aquí y escuchad las palabras del Señor, vuestro Dios."
+        },
+        {
+          "numero": "10",
+          "verso": "Y añadió Josué: —Vais a saber que el Dios vivo está en medio de vosotros y os quitará de delante al cananeo, al hitita, al jeveo, al perezeo, al guirgaseo, al amorreo y al jebuseo."
+        },
+        {
+          "numero": "11",
+          "verso": "Mirad, el arca del Señor de toda la tierra va a cruzar el Jordán delante de vosotros."
+        },
+        {
+          "numero": "13",
+          "verso": "Cuando los sacerdotes que llevan el arca del Señor, el Señor de toda la tierra, apoyen la planta de sus pies en las aguas del Jordán, las aguas del Jordán se dividirán y las aguas que bajan desde arriba se alzarán como un dique."
+        },
+        {
+          "numero": "14",
+          "verso": "El pueblo partió del campamento para pasar el Jordán, y los sacerdotes llevaban el arca de la alianza delante del pueblo."
+        },
+        {
+          "numero": "15",
+          "verso": "Y en cuanto los que llevaban el arca llegaron al río, cuando los pies de los sacerdotes que llevaban el arca se sumergieron en el agua de la orilla —pues el Jordán durante todo el tiempo de la siega inunda sus riberas—,"
+        },
+        {
+          "numero": "16",
+          "verso": "se detuvieron las aguas que bajaban desde arriba; y, muy lejos, en Adam, la ciudad que está al lado de Saretón, se alzaron como un dique. Mientras, las aguas que bajaban al Mar de la Arabá, al Mar de la Sal, se separaron de ellas por completo. Y el pueblo pasó frente a Jericó."
+        },
+        {
+          "numero": "17",
+          "verso": "En tanto que todo Israel pasaba por tierra seca, los sacerdotes que llevaban el arca de la alianza del Señor permanecían quietos en lugar seco en medio del cauce del río hasta que toda la gente terminó de pasar el Jordán."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 114:1-6",
+      "lecturaNombreNormalizado": "Sal114,1-6",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "¡Aleluya! Cuando Israel salió de Egipto, la casa de Jacob, de un pueblo de habla extraña,"
+        },
+        {
+          "numero": "2",
+          "verso": "Judá fue su santuario, Israel, su dominio."
+        },
+        {
+          "numero": "3",
+          "verso": "El mar, al verlos, huyó, el Jordán se volvió atrás."
+        },
+        {
+          "numero": "4",
+          "verso": "Los montes saltaron como carneros, las colinas como corderos."
+        },
+        {
+          "numero": "5",
+          "verso": "¿Qué te pasa, mar, que huyes? ¿A ti, Jordán, que te vuelves atrás?"
+        },
+        {
+          "numero": "6",
+          "verso": "¿A vosotros, montes, que saltáis como carneros? ¿Y a vosotras, colinas, como corderos?"
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Mateo 18:21--19:1",
+      "lecturaNombreNormalizado": "Mt18,21--19,1",
+      "versos": [
+        {
+          "numero": "21",
+          "verso": "Entonces, se acercó Pedro a preguntarle: —Señor, ¿cuántas veces tengo que perdonar a mi hermano cuando peque contra mí? ¿Hasta siete?"
+        },
+        {
+          "numero": "22",
+          "verso": "Jesús le respondió: —No te digo que hasta siete veces, sino hasta setenta veces siete."
+        },
+        {
+          "numero": "23",
+          "verso": "Por eso el Reino de los Cielos viene a ser como un rey que quiso arreglar cuentas con sus siervos."
+        },
+        {
+          "numero": "24",
+          "verso": "Puesto a hacer cuentas, le presentaron uno que le debía diez mil talentos."
+        },
+        {
+          "numero": "25",
+          "verso": "Como no podía pagar, el señor mandó que fuese vendido él con su mujer y sus hijos y todo lo que tenía, y que así pagase."
+        },
+        {
+          "numero": "26",
+          "verso": "Entonces el siervo se echó a sus pies y le suplicaba: «Ten paciencia conmigo y te pagaré todo»."
+        },
+        {
+          "numero": "27",
+          "verso": "El señor, compadecido de aquel siervo, lo mandó soltar y le perdonó la deuda."
+        },
+        {
+          "numero": "28",
+          "verso": "Al salir aquel siervo, encontró a uno de sus compañeros que le debía cien denarios y, agarrándole, lo ahogaba y le decía: «Págame lo que me debes»."
+        },
+        {
+          "numero": "29",
+          "verso": "Su compañero, se echó a sus pies y se puso a rogarle: «Ten paciencia conmigo y te pagaré»."
+        },
+        {
+          "numero": "30",
+          "verso": "Pero él no quiso, sino que fue y lo hizo meter en la cárcel, hasta que pagase la deuda."
+        },
+        {
+          "numero": "31",
+          "verso": "Al ver sus compañeros lo ocurrido, se disgustaron mucho y fueron a contar a su señor lo que había pasado."
+        },
+        {
+          "numero": "32",
+          "verso": "Entonces su señor lo mandó llamar y le dijo: «Siervo malvado, yo te he perdonado toda la deuda porque me lo has suplicado."
+        },
+        {
+          "numero": "33",
+          "verso": "¿No debías tú también tener compasión de tu compañero, como yo la he tenido de ti?»"
+        },
+        {
+          "numero": "34",
+          "verso": "Y su señor, irritado, lo entregó a los verdugos, hasta que pagase toda la deuda."
+        },
+        {
+          "numero": "35",
+          "verso": "Del mismo modo hará con vosotros mi Padre celestial, si cada uno no perdona de corazón a su hermano."
+        },
+        {
+          "numero": "1",
+          "verso": "Cuando terminó Jesús estos discursos, partió de Galilea y fue a la región de Judea, al otro lado del Jordán."
+        }
+      ]
+    }
+  ]
+}

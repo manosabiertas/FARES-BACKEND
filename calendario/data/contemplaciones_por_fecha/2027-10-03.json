@@ -1,0 +1,202 @@
+{
+  "fecha": "2027-10-03",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Génesis 2:18-24",
+      "lecturaNombreNormalizado": "Gn2,18-24",
+      "versos": [
+        {
+          "numero": "18",
+          "verso": "Entonces dijo el Señor Dios: —No es bueno que el hombre esté solo; voy a hacerle una ayuda adecuada para él."
+        },
+        {
+          "numero": "19",
+          "verso": "El Señor Dios formó de la tierra todos los animales del campo y todas las aves del cielo, y los llevó ante el hombre para ver cómo los llamaba, de modo que cada ser vivo tuviera el nombre que él le hubiera impuesto."
+        },
+        {
+          "numero": "20",
+          "verso": "Y el hombre puso nombre a todos los ganados, a las aves del cielo y a todas las fieras del campo; pero para él no encontró una ayuda adecuada."
+        },
+        {
+          "numero": "21",
+          "verso": "Entonces el Señor Dios infundió un profundo sueño al hombre y éste se durmió; tomó luego una de sus costillas y cerró el hueco con carne."
+        },
+        {
+          "numero": "22",
+          "verso": "Y el Señor Dios, de la costilla que había tomado del hombre, formó una mujer y la presentó al hombre."
+        },
+        {
+          "numero": "23",
+          "verso": "Entonces dijo el hombre: —Ésta sí es hueso de mis huesos, y carne de mi carne. Se la llamará mujer, porque del varón fue hecha."
+        },
+        {
+          "numero": "24",
+          "verso": "Por eso, dejará el hombre a su padre y a su madre y se unirá a su mujer y serán una sola carne."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 128:1-6",
+      "lecturaNombreNormalizado": "Sal128,1-6",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Canto de las subidas. Dichoso el que teme al Señor y anda por sus caminos."
+        },
+        {
+          "numero": "2",
+          "verso": "Del trabajo de tus manos comerás; serás dichoso, y te irá bien."
+        },
+        {
+          "numero": "3",
+          "verso": "Tu mujer será como viña fecunda paredes adentro de tu casa. Tus hijos, como brotes de olivos, en torno a tu mesa."
+        },
+        {
+          "numero": "4",
+          "verso": "Pues así es bendecido el hombre que teme al Señor."
+        },
+        {
+          "numero": "5",
+          "verso": "Que el Señor te bendiga desde Sión. Que veas el bienestar de Jerusalén todos los días de tu vida."
+        },
+        {
+          "numero": "6",
+          "verso": "Que veas los hijos de tus hijos. ¡Paz a Israel!"
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "Hebreos 2:9-11",
+      "lecturaNombreNormalizado": "Heb2,9-11",
+      "versos": [
+        {
+          "numero": "9",
+          "verso": "En cambio, a aquel que fue hecho por un momento inferior a los ángeles, a Jesús, le vemos coronado de gloria y honor a causa de la muerte padecida. De modo que, por gracia de Dios, experimentó la muerte en beneficio de todos."
+        },
+        {
+          "numero": "10",
+          "verso": "Porque convenía que Aquel para quien y por quien son todas las cosas, habiéndose propuesto llevar muchos hijos a la gloria, perfeccionase mediante los sufrimientos al que iba a llevarlos a la salvación."
+        },
+        {
+          "numero": "11",
+          "verso": "Porque quien santifica y quienes son santificados vienen todos de uno solo; por eso no se avergüenza de llamarlos hermanos,"
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Marcos 10:2-16",
+      "lecturaNombreNormalizado": "Mc10,2-16",
+      "versos": [
+        {
+          "numero": "2",
+          "verso": "Se acercaron entonces unos fariseos que le preguntaban, para tentarle, si le es lícito al marido repudiar a la mujer."
+        },
+        {
+          "numero": "3",
+          "verso": "Él les respondió: —¿Qué os mandó Moisés?"
+        },
+        {
+          "numero": "4",
+          "verso": "—Moisés permitió escribir el libelo de repudio y despedirla —dijeron ellos."
+        },
+        {
+          "numero": "5",
+          "verso": "Pero Jesús les dijo: —Por la dureza de vuestro corazón os escribió este precepto."
+        },
+        {
+          "numero": "6",
+          "verso": "Pero en el principio de la creación los hizo hombre y mujer."
+        },
+        {
+          "numero": "7",
+          "verso": "Por eso dejará el hombre a su padre y a su madre y se unirá a su mujer,"
+        },
+        {
+          "numero": "8",
+          "verso": "y serán los dos una sola carne. De modo que ya no son dos, sino una sola carne."
+        },
+        {
+          "numero": "9",
+          "verso": "Por tanto, lo que Dios ha unido, que no lo separe el hombre."
+        },
+        {
+          "numero": "10",
+          "verso": "Una vez en la casa, sus discípulos volvieron a preguntarle sobre esto."
+        },
+        {
+          "numero": "11",
+          "verso": "Y les dijo: —Cualquiera que repudie a su mujer y se case con otra, comete adulterio contra aquélla;"
+        },
+        {
+          "numero": "12",
+          "verso": "y si la mujer repudia a su marido y se casa con otro, comete adulterio."
+        },
+        {
+          "numero": "13",
+          "verso": "Le presentaban unos niños para que los tomara en sus brazos; pero los discípulos les reñían."
+        },
+        {
+          "numero": "14",
+          "verso": "Al verlo Jesús se enfadó y les dijo: —Dejad que los niños vengan a mí, y no se lo impidáis, porque de los que son como ellos es el Reino de Dios."
+        },
+        {
+          "numero": "15",
+          "verso": "En verdad os digo: quien no reciba el Reino de Dios como un niño no entrará en él."
+        },
+        {
+          "numero": "16",
+          "verso": "Y abrazándolos, los bendecía imponiéndoles las manos."
+        },
+        {
+          "numero": "2",
+          "verso": "Se acercaron entonces unos fariseos que le preguntaban, para tentarle, si le es lícito al marido repudiar a la mujer."
+        },
+        {
+          "numero": "3",
+          "verso": "Él les respondió: —¿Qué os mandó Moisés?"
+        },
+        {
+          "numero": "4",
+          "verso": "—Moisés permitió escribir el libelo de repudio y despedirla —dijeron ellos."
+        },
+        {
+          "numero": "5",
+          "verso": "Pero Jesús les dijo: —Por la dureza de vuestro corazón os escribió este precepto."
+        },
+        {
+          "numero": "6",
+          "verso": "Pero en el principio de la creación los hizo hombre y mujer."
+        },
+        {
+          "numero": "7",
+          "verso": "Por eso dejará el hombre a su padre y a su madre y se unirá a su mujer,"
+        },
+        {
+          "numero": "8",
+          "verso": "y serán los dos una sola carne. De modo que ya no son dos, sino una sola carne."
+        },
+        {
+          "numero": "9",
+          "verso": "Por tanto, lo que Dios ha unido, que no lo separe el hombre."
+        },
+        {
+          "numero": "10",
+          "verso": "Una vez en la casa, sus discípulos volvieron a preguntarle sobre esto."
+        },
+        {
+          "numero": "11",
+          "verso": "Y les dijo: —Cualquiera que repudie a su mujer y se case con otra, comete adulterio contra aquélla;"
+        },
+        {
+          "numero": "12",
+          "verso": "y si la mujer repudia a su marido y se casa con otro, comete adulterio."
+        }
+      ]
+    }
+  ]
+}

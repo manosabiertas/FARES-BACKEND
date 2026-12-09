@@ -1,0 +1,154 @@
+{
+  "fecha": "2027-07-25",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "2 Reyes 4:42-44",
+      "lecturaNombreNormalizado": "2Reyes4,42-44",
+      "versos": [
+        {
+          "numero": "42",
+          "verso": "Vino un hombre de Baal–Salisá y trajo al hombre de Dios pan de las primicias, veinte panes de cebada y trigo nuevo en su alforja. Y dijo Eliseo: —Dadlo a la gente para que coma."
+        },
+        {
+          "numero": "43",
+          "verso": "Pero su administrador replicó: —¿Qué voy a dar con esto a cien hombres? Le respondió: —Dáselo a la gente y que coman, porque así dice el Señor: «Comed, que sobrará»."
+        },
+        {
+          "numero": "44",
+          "verso": "Él les sirvió; comieron y sobró conforme a la palabra del Señor."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 145:10-11, 15-18",
+      "lecturaNombreNormalizado": "Sal145,10-11,15-18",
+      "versos": [
+        {
+          "numero": "10",
+          "verso": "(Yod) Que todas tus obras te den gracias, Señor, y tus fieles te bendigan."
+        },
+        {
+          "numero": "11",
+          "verso": "(Kaf) Que proclamen la gloria de tu reino y anuncien tu poder."
+        },
+        {
+          "numero": "15",
+          "verso": "(Áin) Los ojos de todos se dirigen a Ti esperando: Tú les das el alimento a su tiempo."
+        },
+        {
+          "numero": "16",
+          "verso": "(Pe) Tú abres tu mano y sacias de buen grado a todo viviente."
+        },
+        {
+          "numero": "17",
+          "verso": "(Sade) El Señor es justo en todos sus caminos, misericordioso en todas sus acciones."
+        },
+        {
+          "numero": "18",
+          "verso": "(Qof) El Señor está cerca de los que le invocan, de cuantos le invocan de verdad."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "Efesios 4:1-6",
+      "lecturaNombreNormalizado": "Ef4,1-6",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Así pues, os ruego yo, el prisionero por el Señor, que viváis una vida digna de la vocación a la que habéis sido llamados,"
+        },
+        {
+          "numero": "2",
+          "verso": "con toda humildad y mansedumbre, con longanimidad, sobrellevándoos unos a otros con caridad,"
+        },
+        {
+          "numero": "3",
+          "verso": "continuamente dispuestos a conservar la unidad del Espíritu con el vínculo de la paz."
+        },
+        {
+          "numero": "4",
+          "verso": "Un solo Cuerpo y un solo Espíritu, como habéis sido llamados a una sola esperanza: la de vuestra vocación."
+        },
+        {
+          "numero": "5",
+          "verso": "Un solo Señor, una sola fe, un solo bautismo,"
+        },
+        {
+          "numero": "6",
+          "verso": "un solo Dios y Padre de todos: el que está sobre todos, por todos y en todos."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Juan 6:1-15",
+      "lecturaNombreNormalizado": "Jn6,1-15",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Después de esto partió Jesús a la otra orilla del mar de Galilea, el de Tiberíades."
+        },
+        {
+          "numero": "2",
+          "verso": "Le seguía una gran muchedumbre porque veían los signos que hacía con los enfermos."
+        },
+        {
+          "numero": "3",
+          "verso": "Jesús subió al monte y se sentó allí con sus discípulos."
+        },
+        {
+          "numero": "4",
+          "verso": "Pronto iba a ser la Pascua, la fiesta de los judíos."
+        },
+        {
+          "numero": "5",
+          "verso": "Jesús, al levantar la mirada y ver que venía hacia él una gran muchedumbre, le dijo a Felipe: —¿Dónde vamos a comprar pan para que coman éstos?"
+        },
+        {
+          "numero": "6",
+          "verso": "—lo decía para probarle, pues él sabía lo que iba a hacer."
+        },
+        {
+          "numero": "7",
+          "verso": "Felipe le respondió: —Doscientos denarios de pan no bastan ni para que cada uno coma un poco."
+        },
+        {
+          "numero": "8",
+          "verso": "Uno de sus discípulos, Andrés, el hermano de Simón Pedro, le dijo:"
+        },
+        {
+          "numero": "9",
+          "verso": "—Aquí hay un muchacho que tiene cinco panes de cebada y dos peces; pero, ¿qué es esto para tantos?"
+        },
+        {
+          "numero": "10",
+          "verso": "Jesús dijo: —Mandad a la gente que se siente —había en aquel lugar hierba abundante. Y se sentaron un total de unos cinco mil hombres."
+        },
+        {
+          "numero": "11",
+          "verso": "Jesús tomó los panes y, después de dar gracias, los repartió a los que estaban sentados, e igualmente les dio cuantos peces quisieron."
+        },
+        {
+          "numero": "12",
+          "verso": "Cuando quedaron saciados, les dijo a sus discípulos: —Recoged los trozos que han sobrado para que no se pierda nada."
+        },
+        {
+          "numero": "13",
+          "verso": "Y los recogieron, y llenaron doce cestos con los trozos de los cinco panes de cebada que sobraron a los que habían comido."
+        },
+        {
+          "numero": "14",
+          "verso": "Aquellos hombres, viendo el signo que Jesús había hecho, decían: —Éste es verdaderamente el Profeta que viene al mundo."
+        },
+        {
+          "numero": "15",
+          "verso": "Jesús, conociendo que estaban dispuestos a llevárselo para hacerle rey, se retiró otra vez al monte él solo."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "fecha": "2027-06-04",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Oseas 11:1, 3-4, 8-9",
+      "lecturaNombreNormalizado": "Os11,1,3-4,8-9",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Cuando Israel era niño, Yo lo amé, y de Egipto llamé a mi hijo."
+        },
+        {
+          "numero": "3",
+          "verso": "Yo enseñé a andar a Efraím, lo tomaba en mis brazos; pero ellos no entendían que Yo los cuidaba."
+        },
+        {
+          "numero": "4",
+          "verso": "Con vínculos de afecto los atraje, con lazos de amor. Era para ellos como quien alza a un niño hasta sus mejillas, y me inclinaba a él y le daba de comer."
+        },
+        {
+          "numero": "8",
+          "verso": "¿Podré abandonarte, Efraím, podré entregarte, Israel? ¿Podré abandonarte como a Admá, tratarte como a Seboim? Me da un vuelco el corazón, se conmueven a la vez mis entrañas."
+        },
+        {
+          "numero": "9",
+          "verso": "No dejaré que prenda el ardor de mi cólera, no volveré a destruir a Efraím, porque Yo soy Dios, y no un hombre; soy el Santo en medio de ti y no voy a llegar con mi ira."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Isaías 12:2-6",
+      "lecturaNombreNormalizado": "Is12,2-6",
+      "versos": [
+        {
+          "numero": "2",
+          "verso": "Éste es el Dios de mi salvación: confío y no temo, porque el Señor es mi fuerza y mi canción, y Él me ha salvado»."
+        },
+        {
+          "numero": "3",
+          "verso": "Sacaréis aguas con gozo de las fuentes de la salvación;"
+        },
+        {
+          "numero": "4",
+          "verso": "y aquel día diréis: «Alabad al Señor, invocad su Nombre, contad a los pueblos sus hazañas, recordad que su Nombre es excelso."
+        },
+        {
+          "numero": "5",
+          "verso": "Cantad al Señor, porque ha hecho proezas ¡que sean conocidas en toda la tierra!"
+        },
+        {
+          "numero": "6",
+          "verso": "¡Exulta y grita de júbilo, tú que habitas en Sión, que es grande en medio de ti el Santo de Israel!»."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "Efesios 3:8-12, 14-19",
+      "lecturaNombreNormalizado": "Ef3,8-12,14-19",
+      "versos": [
+        {
+          "numero": "8",
+          "verso": "A mí, el menor de todos los santos, me ha sido otorgada esta gracia: anunciar a los gentiles la insondable riqueza de Cristo"
+        },
+        {
+          "numero": "9",
+          "verso": "e iluminar a todos acerca del cumplimiento del misterio que durante siglos estuvo escondido en Dios, el Creador de todas las cosas,"
+        },
+        {
+          "numero": "10",
+          "verso": "para dar a conocer ahora a los principados y a las potestades en los cielos las múltiples formas de la sabiduría de Dios, por medio de la Iglesia,"
+        },
+        {
+          "numero": "11",
+          "verso": "conforme al plan eterno que ha realizado por medio de Cristo Jesús, Señor nuestro,"
+        },
+        {
+          "numero": "12",
+          "verso": "en quien tenemos la segura confianza de llegar a Dios, mediante la fe en él."
+        },
+        {
+          "numero": "14",
+          "verso": "Por este motivo, me pongo de rodillas ante el Padre,"
+        },
+        {
+          "numero": "15",
+          "verso": "de quien toma nombre toda familia en los cielos y en la tierra,"
+        },
+        {
+          "numero": "16",
+          "verso": "para que, conforme a las riquezas de su gloria, os conceda fortaleceros firmemente en el hombre interior mediante su Espíritu."
+        },
+        {
+          "numero": "17",
+          "verso": "Que Cristo habite en vuestros corazones por la fe, para que, arraigados y fundamentados en la caridad,"
+        },
+        {
+          "numero": "18",
+          "verso": "podáis comprender con todos los santos cuál es la anchura y la longitud, la altura y la profundidad;"
+        },
+        {
+          "numero": "19",
+          "verso": "y conocer también el amor de Cristo, que supera todo conocimiento, para que os llenéis por completo de toda la plenitud de Dios."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Juan 19:31-37",
+      "lecturaNombreNormalizado": "Jn19,31-37",
+      "versos": [
+        {
+          "numero": "31",
+          "verso": "Como era la Parasceve, para que no se quedaran los cuerpos en la cruz el sábado, porque aquel sábado era un día grande, los judíos rogaron a Pilato que les rompieran las piernas y los retirasen."
+        },
+        {
+          "numero": "32",
+          "verso": "Vinieron los soldados y rompieron las piernas al primero y al otro que había sido crucificado con él."
+        },
+        {
+          "numero": "33",
+          "verso": "Pero cuando llegaron a Jesús, al verle ya muerto, no le quebraron las piernas,"
+        },
+        {
+          "numero": "34",
+          "verso": "sino que uno de los soldados le abrió el costado con la lanza. Y al instante brotó sangre y agua."
+        },
+        {
+          "numero": "35",
+          "verso": "El que lo vio da testimonio, y su testimonio es verdadero; y él sabe que dice la verdad para que también vosotros creáis."
+        },
+        {
+          "numero": "36",
+          "verso": "Esto ocurrió para que se cumpliera la Escritura: No le quebrantarán ni un hueso."
+        },
+        {
+          "numero": "37",
+          "verso": "Y también otro pasaje de la Escritura dice: Mirarán al que traspasaron."
+        }
+      ]
+    }
+  ]
+}

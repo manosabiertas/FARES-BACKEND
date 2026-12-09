@@ -1,0 +1,130 @@
+{
+  "fecha": "2027-06-20",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Job 38:1, 8-11",
+      "lecturaNombreNormalizado": "Job38,1,8-11",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Entonces el Señor respondió a Job desde el seno del torbellino diciendo:"
+        },
+        {
+          "numero": "8",
+          "verso": "¿Quién encerró el mar con doble puerta, cuando salía a borbotones del seno materno,"
+        },
+        {
+          "numero": "9",
+          "verso": "cuando le puse las nubes por vestido y por pañales la niebla,"
+        },
+        {
+          "numero": "10",
+          "verso": "cuando le fijé un límite y le puse cerrojos y puertas,"
+        },
+        {
+          "numero": "11",
+          "verso": "y le dije: «Hasta aquí llegarás y no más, aquí se romperá la soberbia de tus olas»?"
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 107:23-26, 28-31",
+      "lecturaNombreNormalizado": "Sal107,23-26,28-31",
+      "versos": [
+        {
+          "numero": "23",
+          "verso": "Los que se hacen a la mar en las naves y ejercen el comercio por inmensas aguas,"
+        },
+        {
+          "numero": "24",
+          "verso": "ven las obras del Señor, sus maravillas en alta mar."
+        },
+        {
+          "numero": "25",
+          "verso": "Pues Él habla y se levanta un viento borrascoso, que encrespa sus olas;"
+        },
+        {
+          "numero": "26",
+          "verso": "suben hasta el cielo y bajan a los abismos, desfalleciendo su alma por las desgracias."
+        },
+        {
+          "numero": "28",
+          "verso": "En su angustia clamaron al Señor, y los libró de sus tribulaciones."
+        },
+        {
+          "numero": "29",
+          "verso": "Convierte la tormenta en bonanza, enmudece el oleaje,"
+        },
+        {
+          "numero": "30",
+          "verso": "y se regocijan por haberse calmado: Él los conduce al ansiado puerto."
+        },
+        {
+          "numero": "31",
+          "verso": "Den gracias al Señor por su misericordia, por sus maravillas con los hijos de Adán."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "2 Corintios 5:14-17",
+      "lecturaNombreNormalizado": "2Corintios5,14-17",
+      "versos": [
+        {
+          "numero": "14",
+          "verso": "Porque el amor de Cristo nos urge, persuadidos de que si uno murió por todos, en consecuencia todos murieron."
+        },
+        {
+          "numero": "15",
+          "verso": "Y murió por todos a fin de que los que viven, ya no vivan para sí, sino para aquel que murió y resucitó por ellos."
+        },
+        {
+          "numero": "16",
+          "verso": "De manera que desde ahora no conocemos a nadie según la carne; y si conocimos a Cristo según la carne, ahora ya no le conocemos así."
+        },
+        {
+          "numero": "17",
+          "verso": "Por tanto, si alguno está en Cristo, es una nueva criatura: lo viejo pasó, ya ha llegado lo nuevo."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Marcos 4:35-41",
+      "lecturaNombreNormalizado": "Mc4,35-41",
+      "versos": [
+        {
+          "numero": "35",
+          "verso": "Aquel día, llegada la tarde, les dice: —Crucemos a la otra orilla."
+        },
+        {
+          "numero": "36",
+          "verso": "Y, despidiendo a la muchedumbre, le llevaron en la barca tal como estaba. Y le acompañaban otras barcas."
+        },
+        {
+          "numero": "37",
+          "verso": "Y se levantó una gran tempestad de viento, y las olas se echaban encima de la barca, hasta el punto de que la barca ya se inundaba."
+        },
+        {
+          "numero": "38",
+          "verso": "Él estaba en la popa durmiendo sobre un cabezal. Entonces le despiertan, y le dicen: —Maestro, ¿no te importa que perezcamos?"
+        },
+        {
+          "numero": "39",
+          "verso": "Y, puesto en pie, increpó al viento y dijo al mar: —¡Calla, enmudece! Y se calmó el viento y sobrevino una gran calma."
+        },
+        {
+          "numero": "40",
+          "verso": "Entonces les dijo: —¿Por qué os asustáis? ¿Todavía no tenéis fe?"
+        },
+        {
+          "numero": "41",
+          "verso": "Y se llenaron de gran temor y se decían unos a otros: —¿Quién es éste, que hasta el viento y el mar le obedecen?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "fecha": "2027-08-27",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "1 Tesalonicenses 4:1-8",
+      "lecturaNombreNormalizado": "1Tesalonicenses4,1-8",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Por lo demás, hermanos, os rogamos y os exhortamos en el Señor Jesús a que, conforme aprendisteis de nosotros sobre el modo de comportaros y de agradar al Señor, y tal como ya estáis haciendo, progreséis cada vez más."
+        },
+        {
+          "numero": "2",
+          "verso": "Pues conocéis los preceptos que os dimos de parte del Señor Jesús."
+        },
+        {
+          "numero": "3",
+          "verso": "Porque ésta es la voluntad de Dios: vuestra santificación; que os abstengáis de la fornicación:"
+        },
+        {
+          "numero": "4",
+          "verso": "que cada uno sepa guardar su propio cuerpo santamente y con honor,"
+        },
+        {
+          "numero": "5",
+          "verso": "sin dejarse dominar por la concupiscencia, como los gentiles, que no conocen a Dios."
+        },
+        {
+          "numero": "6",
+          "verso": "En este asunto, que nadie abuse ni engañe a su hermano, pues el Señor toma venganza de todas estas cosas, como ya os advertimos y aseguramos;"
+        },
+        {
+          "numero": "7",
+          "verso": "porque Dios no nos llamó a la impureza, sino a la santidad."
+        },
+        {
+          "numero": "8",
+          "verso": "Por tanto, el que menosprecia esto no menosprecia a un hombre, sino a Dios, que además os concede el don del Espíritu Santo."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 97:1-2, 5-6, 10-12",
+      "lecturaNombreNormalizado": "Sal97,1-2,5-6,10-12",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "El Señor reina: exulte la tierra, alégrense las islas incontables."
+        },
+        {
+          "numero": "2",
+          "verso": "Nubes y tinieblas lo rodean, justicia y derecho son el fundamento de su trono."
+        },
+        {
+          "numero": "5",
+          "verso": "Los montes se derriten como cera ante el Señor, ante el Dueño de toda la tierra."
+        },
+        {
+          "numero": "6",
+          "verso": "Los cielos anuncian su justicia, y todos los pueblos contemplan su gloria."
+        },
+        {
+          "numero": "10",
+          "verso": "Los que amáis al Señor, odiad el mal: Él guarda las almas de sus fieles, los libra de las manos de los impíos."
+        },
+        {
+          "numero": "11",
+          "verso": "La luz ha sido esparcida para el justo, la alegría, para los rectos de corazón."
+        },
+        {
+          "numero": "12",
+          "verso": "Alegraos, justos, en el Señor, celebrad su memoria santa."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Mateo 25:1-13",
+      "lecturaNombreNormalizado": "Mt25,1-13",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "»Entonces el Reino de los Cielos será como diez vírgenes, que tomaron sus lámparas y salieron a recibir al esposo."
+        },
+        {
+          "numero": "2",
+          "verso": "Cinco de ellas eran necias y cinco prudentes;"
+        },
+        {
+          "numero": "3",
+          "verso": "pero las necias, al tomar sus lámparas, no llevaron consigo aceite;"
+        },
+        {
+          "numero": "4",
+          "verso": "las prudentes, en cambio, junto con las lámparas llevaron aceite en sus alcuzas."
+        },
+        {
+          "numero": "5",
+          "verso": "Como tardaba en venir el esposo, les entró sueño a todas y se durmieron."
+        },
+        {
+          "numero": "6",
+          "verso": "A medianoche se oyó una voz: «¡Ya está aquí el esposo! ¡Salid a su encuentro!»"
+        },
+        {
+          "numero": "7",
+          "verso": "Entonces se levantaron todas aquellas vírgenes y aderezaron sus lámparas."
+        },
+        {
+          "numero": "8",
+          "verso": "Y las necias les dijeron a las prudentes: «Dadnos aceite del vuestro porque nuestras lámparas se apagan»."
+        },
+        {
+          "numero": "9",
+          "verso": "Pero las prudentes les respondieron: «No, no sea que no alcance para nosotras y vosotras. Mejor es que vayáis a quienes lo venden y compréis para vosotras»."
+        },
+        {
+          "numero": "10",
+          "verso": "Mientras fueron a comprarlo vino el esposo, y las que estaban preparadas entraron con él a las bodas y se cerró la puerta."
+        },
+        {
+          "numero": "11",
+          "verso": "Luego llegaron las otras vírgenes diciendo: «¡Señor, señor, ábrenos!»"
+        },
+        {
+          "numero": "12",
+          "verso": "Pero él les respondió: «En verdad os digo que no os conozco»."
+        },
+        {
+          "numero": "13",
+          "verso": "Por eso: velad, porque no sabéis el día ni la hora."
+        }
+      ]
+    }
+  ]
+}

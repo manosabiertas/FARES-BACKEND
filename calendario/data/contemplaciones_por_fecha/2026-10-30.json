@@ -1,0 +1,119 @@
+{
+  "fecha": "2026-10-30",
+  "color": "verde",
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Filipenses 1:1-11",
+      "lecturaNombreNormalizado": "Flp1,1-11",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Pablo y Timoteo, siervos de Cristo Jesús, a todos los santos en Cristo Jesús que están en Filipos, con los obispos y diáconos:"
+        },
+        {
+          "numero": "2",
+          "verso": "la gracia y la paz de Dios, nuestro Padre, y del Señor Jesucristo estén con vosotros."
+        },
+        {
+          "numero": "3",
+          "verso": "Doy gracias a mi Dios cada vez que os recuerdo,"
+        },
+        {
+          "numero": "4",
+          "verso": "y siempre que rezo por todos vosotros, lo hago con alegría,"
+        },
+        {
+          "numero": "5",
+          "verso": "por vuestra participación en la difusión del Evangelio desde el primer día hasta hoy,"
+        },
+        {
+          "numero": "6",
+          "verso": "convencido de que quien comenzó en vosotros la obra buena la llevará a cabo hasta el día de Cristo Jesús."
+        },
+        {
+          "numero": "7",
+          "verso": "Es justo que yo sienta esto por cada uno de vosotros, ya que os tengo en el corazón, porque todos vosotros sois partícipes de mi gracia, tanto en mis cadenas como en la defensa y consolidación del Evangelio."
+        },
+        {
+          "numero": "8",
+          "verso": "Dios es testigo de cómo os amo a todos vosotros en las entrañas de Cristo Jesús."
+        },
+        {
+          "numero": "9",
+          "verso": "Pido también que vuestro amor crezca cada vez más en perfecto conocimiento y en plena sensatez,"
+        },
+        {
+          "numero": "10",
+          "verso": "para que sepáis discernir lo mejor, a fin de que seáis puros y sin falta hasta el día de Cristo,"
+        },
+        {
+          "numero": "11",
+          "verso": "llenos de los frutos de justicia que proceden de Jesucristo, para gloria y alabanza de Dios."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo Responsorial",
+      "lecturaNombre": "Salmo 111:1-6",
+      "lecturaNombreNormalizado": "Sal111,1-6",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Aleluya. (Alef) Doy gracias al Señor, de todo corazón,\n(Bet) en el consejo de los rectos y en la asamblea."
+        },
+        {
+          "numero": "2",
+          "verso": "(Guímel) Grandes son las obras del Señor; (Dálet) dignas de ser contempladas por todos los que las aman."
+        },
+        {
+          "numero": "3",
+          "verso": "(He) Esplendor y majestad son su obra, (Vav) y su justicia permanece para siempre."
+        },
+        {
+          "numero": "4",
+          "verso": "(Záin) Ha hecho maravillas dignas de recordar. (Het) El Señor es clemente y compasivo."
+        },
+        {
+          "numero": "5",
+          "verso": "(Tet) Da alimento a quienes le temen, (Yod) recuerda siempre su alianza."
+        },
+        {
+          "numero": "6",
+          "verso": "(Kaf) Manifestó a su pueblo la fuerza de su obrar, (Lámed) al darle la heredad de las naciones."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Lucas 14:1-6",
+      "lecturaNombreNormalizado": "Lc14,1-6",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Un sábado, entró él a comer en casa de uno de los principales fariseos y ellos le estaban observando."
+        },
+        {
+          "numero": "2",
+          "verso": "Y resultó que delante de él había un hombre hidrópico."
+        },
+        {
+          "numero": "3",
+          "verso": "Y tomando la palabra, les dijo Jesús a los doctores de la Ley y a los fariseos: —¿Es lícito curar en sábado o no?"
+        },
+        {
+          "numero": "4",
+          "verso": "Pero ellos callaron. Y tomándolo, lo curó y lo despidió."
+        },
+        {
+          "numero": "5",
+          "verso": "Y les dijo: —¿Quién de vosotros, si se le cae al pozo un hijo o un buey, no lo saca enseguida un día de sábado?"
+        },
+        {
+          "numero": "6",
+          "verso": "Y no pudieron responderle a esto."
+        }
+      ]
+    }
+  ]
+}

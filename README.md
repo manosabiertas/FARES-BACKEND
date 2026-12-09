@@ -8,6 +8,39 @@ API backend que integra un asistente de OpenAI con búsqueda en Google Drive par
 
 **Documentación interactiva:** `http://localhost:8000/docs`
 
+## 🐳 Ejecución con Docker
+
+Requisitos: Docker con Compose v2 y el archivo `.env` en la raíz (ver `CLAUDE.md`
+para las variables). El `.env` no se copia a la imagen: se monta en el contenedor
+al ejecutarlo.
+
+```bash
+docker compose build        # construir la imagen (primera vez o tras cambios)
+docker compose up -d api    # levantar la API en http://localhost:8000
+docker compose logs -f api  # ver logs
+docker compose down         # detener
+```
+
+Atajos equivalentes: `make build`, `make up`, `make logs`, `make down` (`make help`
+lista todos).
+
+Sin Docker: `pip install -r requirements.txt` y `python main.py`.
+
+## 📅 Calendario litúrgico
+
+El módulo [`calendario/`](calendario/README.md) mantiene el calendario de
+contemplaciones: descarga por scraping las lecturas de cada día desde la fuente
+de verdad (aciprensa.com, hoy redirigida a EWTN News) y genera
+`calendario/dist/ids.json` con las contemplaciones de cada fecha.
+
+```bash
+make calendario-estado       # hasta qué fecha hay datos
+make calendario-actualizar   # descarga los días nuevos y regenera ids.json
+```
+
+Los comandos, el procedimiento de actualización y qué hacer si la fuente cambia
+están en [calendario/README.md](calendario/README.md).
+
 ## 📝 Endpoints disponibles
 
 ### 1. **POST `/ask`** - Chat con Asistente OpenAI

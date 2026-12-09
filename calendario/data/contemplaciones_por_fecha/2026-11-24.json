@@ -1,0 +1,95 @@
+{
+  "fecha": "2026-11-24",
+  "color": "rojo",
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Apocalipsis 14:14-19",
+      "lecturaNombreNormalizado": "Ap14,14-19",
+      "versos": [
+        {
+          "numero": "14",
+          "verso": "Entonces, en la visión, apareció una nube blanca, y sobre la nube sentado uno semejante a un Hijo de hombre, con una corona de oro sobre la cabeza y una hoz afilada en la mano."
+        },
+        {
+          "numero": "15",
+          "verso": "Y otro ángel salió del templo, gritando con voz fuerte al que estaba sentado sobre la nube: —¡Mete la hoz y siega, que ha llegado la hora de segar, porque está en sazón la mies de la tierra!"
+        },
+        {
+          "numero": "16",
+          "verso": "El que estaba sentado sobre la nube acercó la hoz a la tierra y quedó segada la tierra."
+        },
+        {
+          "numero": "17",
+          "verso": "Otro ángel salió del templo que está en el cielo, llevando él también una hoz afilada."
+        },
+        {
+          "numero": "18",
+          "verso": "Y otro ángel, el que tiene poder sobre el fuego, salió del altar y clamó con voz fuerte al que tenía la hoz afilada: —¡Mete la hoz afilada y vendimia los racimos de la viña de la tierra, porque sus uvas están maduras!"
+        },
+        {
+          "numero": "19",
+          "verso": "Acercó el ángel la hoz a la tierra, vendimió la viña de la tierra y la echó en el gran lagar de la ira de Dios."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo Responsorial",
+      "lecturaNombre": "Salmo 96:10-13",
+      "lecturaNombreNormalizado": "Sal96,10-13",
+      "versos": [
+        {
+          "numero": "10",
+          "verso": "Decid a las naciones: «El Señor reina. Él afianza el orbe, y no vacilará.\nÉl juzga a los pueblos con rectitud»."
+        },
+        {
+          "numero": "11",
+          "verso": "Alégrense los cielos y exulte la tierra, brame el mar y cuanto lo llena;"
+        },
+        {
+          "numero": "12",
+          "verso": "que se gocen los campos y cuanto hay en ellos. Entonces exultarán todos los árboles del bosque"
+        },
+        {
+          "numero": "13",
+          "verso": "ante el Señor, que ya viene, que viene a juzgar la tierra:\njuzgará al mundo con justicia\ny a los pueblos con rectitud."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Lucas 21:5-11",
+      "lecturaNombreNormalizado": "Lc21,5-11",
+      "versos": [
+        {
+          "numero": "5",
+          "verso": "Como algunos le hablaban del Templo, que estaba adornado con bellas piedras y ofrendas votivas, dijo:"
+        },
+        {
+          "numero": "6",
+          "verso": "—Vendrán días en los que de esto que veis no quedará piedra sobre piedra que no sea destruida."
+        },
+        {
+          "numero": "7",
+          "verso": "Le preguntaron: —Maestro, ¿cuándo ocurrirán estas cosas y cuál será la señal de que están a punto de suceder?"
+        },
+        {
+          "numero": "8",
+          "verso": "Él dijo: —Mirad, no os dejéis engañar; porque vendrán en mi nombre muchos diciendo: «Yo soy», y «el momento está próximo». No les sigáis."
+        },
+        {
+          "numero": "9",
+          "verso": "Cuando oigáis hablar de guerras y de revoluciones, no os aterréis, porque es necesario que sucedan primero estas cosas. Pero el fin no es inmediato."
+        },
+        {
+          "numero": "10",
+          "verso": "Entonces les decía: —Se alzará pueblo contra pueblo y reino contra reino;"
+        },
+        {
+          "numero": "11",
+          "verso": "habrá grandes terremotos y hambre y peste en diversos lugares; habrá cosas aterradoras y grandes señales en el cielo."
+        }
+      ]
+    }
+  ]
+}

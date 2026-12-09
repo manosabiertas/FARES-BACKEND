@@ -1,0 +1,119 @@
+{
+  "fecha": "2026-11-16",
+  "color": "verde",
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Apocalipsis 1:1-4; 2:1-5",
+      "lecturaNombreNormalizado": "Ap1,1-4;2,1-5",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Revelación de Jesucristo, que Dios le ha comunicado para manifestar a sus siervos lo que va a suceder pronto, y que, enviando a su ángel, dio a conocer a su siervo Juan,"
+        },
+        {
+          "numero": "2",
+          "verso": "quien ha dado testimonio de todo lo que vio: la palabra de Dios y el testimonio de Jesucristo."
+        },
+        {
+          "numero": "3",
+          "verso": "Bienaventurado quien lea y quienes escuchen las palabras de esta profecía, y guarden lo que está escrito en ella; porque el momento está cerca."
+        },
+        {
+          "numero": "4",
+          "verso": "Juan, a las siete iglesias que están en Asia: la gracia y la paz estén con vosotros, de parte de aquel que es, que era y que va a venir; de parte de los siete espíritus que están delante de su trono,"
+        },
+        {
+          "numero": "1",
+          "verso": "Al ángel de la iglesia de Éfeso escríbele: «Esto dice el que tiene las siete estrellas en la mano derecha, el que anda por en medio de los siete candelabros de oro:"
+        },
+        {
+          "numero": "2",
+          "verso": "“Conozco tus obras, tu fatiga y tu paciencia; que no puedes soportar a los malvados y que has puesto a prueba a los que se dicen apóstoles y no lo son, y los encontraste mentirosos;"
+        },
+        {
+          "numero": "3",
+          "verso": "que tienes paciencia y has sufrido por mi nombre, sin desfallecer."
+        },
+        {
+          "numero": "4",
+          "verso": "Pero tengo contra ti que has perdido la caridad que tenías al principio."
+        },
+        {
+          "numero": "5",
+          "verso": "Recuerda, por tanto, de dónde has caído, arrepiéntete, y practica las obras de antes. De lo contrario, iré adonde estás tú y desplazaré tu candelabro de su sitio, a no ser que te conviertas."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo Responsorial",
+      "lecturaNombre": "Salmo 1:1-4, 6",
+      "lecturaNombreNormalizado": "Sal1,1-4,6",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Dichoso el hombre que no sigue el consejo de impíos,\nni se detiene en el camino de pecadores,\nni toma asiento con farsantes,"
+        },
+        {
+          "numero": "2",
+          "verso": "sino que se complace en la Ley del Señor, y noche y día medita en su Ley."
+        },
+        {
+          "numero": "3",
+          "verso": "Será como un árbol plantado al borde de la acequia,\nque da fruto a su tiempo,\ny no se marchitan sus hojas:\ncuanto hace prospera."
+        },
+        {
+          "numero": "4",
+          "verso": "No así los impíos, no así. Son como polvo que dispersa el viento."
+        },
+        {
+          "numero": "6",
+          "verso": "Porque el Señor vela sobre el camino de los justos, mientras el de los impíos acaba en perdición."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Lucas 18:35-43",
+      "lecturaNombreNormalizado": "Lc18,35-43",
+      "versos": [
+        {
+          "numero": "35",
+          "verso": "Cuando se acercaban a Jericó, un ciego estaba sentado al lado del camino mendigando."
+        },
+        {
+          "numero": "36",
+          "verso": "Al oír que pasaba mucha gente, preguntó qué era aquello."
+        },
+        {
+          "numero": "37",
+          "verso": "Le contestaron: —Es Jesús Nazareno, que pasa."
+        },
+        {
+          "numero": "38",
+          "verso": "Y gritó diciendo: —¡Jesús, Hijo de David, ten piedad de mí!"
+        },
+        {
+          "numero": "39",
+          "verso": "Y los que iban delante le reprendían para que se estuviera callado. Pero él gritaba mucho más: —¡Hijo de David, ten piedad de mí!"
+        },
+        {
+          "numero": "40",
+          "verso": "Jesús, parándose, mandó que lo trajeran ante él. Y cuando se acercó, le preguntó:"
+        },
+        {
+          "numero": "41",
+          "verso": "—¿Qué quieres que te haga? —Señor, que vea —respondió él."
+        },
+        {
+          "numero": "42",
+          "verso": "Y Jesús le dijo: —Recobra la vista, tu fe te ha salvado."
+        },
+        {
+          "numero": "43",
+          "verso": "Y al instante recobró la vista, y le seguía glorificando a Dios. Y todo el pueblo, al presenciarlo, alabó a Dios."
+        }
+      ]
+    }
+  ]
+}

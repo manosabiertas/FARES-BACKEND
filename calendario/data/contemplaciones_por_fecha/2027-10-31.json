@@ -1,0 +1,126 @@
+{
+  "fecha": "2027-10-31",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Deuteronomio 6:2-6",
+      "lecturaNombreNormalizado": "Dt6,2-6",
+      "versos": [
+        {
+          "numero": "2",
+          "verso": "a fin de que temas al Señor, tu Dios, y guardes todas sus leyes y mandamientos que yo te he ordenado, tú, tu hijo y el hijo de tu hijo, durante toda tu vida, y así se prolonguen tus días."
+        },
+        {
+          "numero": "3",
+          "verso": "Escucha, pues, Israel, y esmérate en cumplir lo que te hará feliz y muy numeroso en una tierra que mana leche y miel, según te anunció el Señor, Dios de tus padres."
+        },
+        {
+          "numero": "4",
+          "verso": "»Escucha, Israel: el Señor es nuestro Dios, el Señor es Uno."
+        },
+        {
+          "numero": "5",
+          "verso": "»Amarás al Señor, tu Dios, con todo tu corazón, con toda tu alma y con todas tus fuerzas."
+        },
+        {
+          "numero": "6",
+          "verso": "»Que estas palabras que yo te dicto hoy estén en tu corazón."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 18:2-4, 47, 51",
+      "lecturaNombreNormalizado": "Sal18,2-4,47,51",
+      "versos": [
+        {
+          "numero": "2",
+          "verso": "Y dijo: Yo te amo, Señor, fortaleza mía,"
+        },
+        {
+          "numero": "3",
+          "verso": "Señor, mi roca, mi fortaleza, mi libertador, mi Dios, mi peña donde me refugio, mi escudo, la fuerza de mi salvación, mi alcázar."
+        },
+        {
+          "numero": "4",
+          "verso": "Invoco al Señor, digno de alabanza, y quedo a salvo de mis enemigos."
+        },
+        {
+          "numero": "47",
+          "verso": "¡Viva el Señor! ¡Bendita sea mi Roca! ¡Exaltado sea el Dios de mi salvación!"
+        },
+        {
+          "numero": "51",
+          "verso": "Él hace grandes las victorias de su rey y tiene misericordia de su Ungido, de David y su descendencia por siempre."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "Hebreos 7:23-28",
+      "lecturaNombreNormalizado": "Heb7,23-28",
+      "versos": [
+        {
+          "numero": "23",
+          "verso": "Y si aquéllos eran constituidos sacerdotes en gran número, porque la muerte les impedía permanecer,"
+        },
+        {
+          "numero": "24",
+          "verso": "éste, al contrario, como vive para siempre, posee un sacerdocio perpetuo."
+        },
+        {
+          "numero": "25",
+          "verso": "Por eso puede también salvar perfectamente a los que se acercan a Dios a través de él, ya que vive siempre para interceder por nosotros."
+        },
+        {
+          "numero": "26",
+          "verso": "Nos convenía, en efecto, que el Sumo Sacerdote fuera santo, inocente, inmaculado, separado de los pecadores y encumbrado por encima de los cielos;"
+        },
+        {
+          "numero": "27",
+          "verso": "que no tiene necesidad de ofrecer todos los días, como aquellos sumos sacerdotes, primero unas víctimas por sus propios pecados y luego por los del pueblo, porque esto lo hizo de una vez para siempre cuando se ofreció él mismo."
+        },
+        {
+          "numero": "28",
+          "verso": "Pues la Ley constituye sumos sacerdotes a unos hombres con debilidades, mientras que la palabra del juramento, que sucede a la Ley, hace al Hijo perfecto para siempre."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Marcos 12:28-34",
+      "lecturaNombreNormalizado": "Mc12,28-34",
+      "versos": [
+        {
+          "numero": "28",
+          "verso": "Se acercó uno de los escribas, que había oído la discusión y, al ver lo bien que les había respondido, le preguntó: —¿Cuál es el primero de todos los mandamientos?"
+        },
+        {
+          "numero": "29",
+          "verso": "Jesús respondió: —El primero es: Escucha, Israel, el Señor Dios nuestro es el único Señor;"
+        },
+        {
+          "numero": "30",
+          "verso": "y amarás al Señor tu Dios con todo tu corazón y con toda tu alma y con toda tu mente y con todas tus fuerzas."
+        },
+        {
+          "numero": "31",
+          "verso": "El segundo es éste: Amarás a tu prójimo como a ti mismo. No hay otro mandamiento mayor que éstos."
+        },
+        {
+          "numero": "32",
+          "verso": "Y le dijo el escriba: —¡Bien, Maestro! Con verdad has dicho que Dios es uno solo y no hay otro fuera de Él;"
+        },
+        {
+          "numero": "33",
+          "verso": "y amarle con todo el corazón y con toda la inteligencia y con toda la fuerza, y amar al prójimo como a sí mismo, vale más que todos los holocaustos y sacrificios."
+        },
+        {
+          "numero": "34",
+          "verso": "Viendo Jesús que le había respondido con sensatez, le dijo: —No estás lejos del Reino de Dios. Y ninguno se atrevía ya a hacerle preguntas."
+        }
+      ]
+    }
+  ]
+}

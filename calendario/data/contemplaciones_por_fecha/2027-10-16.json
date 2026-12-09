@@ -1,0 +1,87 @@
+{
+  "fecha": "2027-10-16",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Romanos 4:13, 16-18",
+      "lecturaNombreNormalizado": "Rom4,13,16-18",
+      "versos": [
+        {
+          "numero": "13",
+          "verso": "En efecto, la promesa de ser heredero del mundo no se hizo a Abrahán o a su descendencia por medio de la Ley, sino por medio de la justicia de la fe."
+        },
+        {
+          "numero": "16",
+          "verso": "Y por tanto, la promesa viene de la fe, para que, en virtud de la gracia, sea firme la promesa para toda la descendencia: no sólo para los que proceden de la Ley, sino también para los que proceden de la fe de Abrahán, que es padre de todos nosotros"
+        },
+        {
+          "numero": "17",
+          "verso": "—conforme está escrito: Te he constituido padre de muchos pueblos—, delante de Aquel a quien creyó, Dios, que da la vida a los muertos y llama a las cosas que no existen como si ya existieran."
+        },
+        {
+          "numero": "18",
+          "verso": "Él, esperando contra toda esperanza, creyó que llegaría a ser padre de muchos pueblos conforme está dicho: Así será tu descendencia."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 105:6-9, 42-43",
+      "lecturaNombreNormalizado": "Sal105,6-9,42-43",
+      "versos": [
+        {
+          "numero": "6",
+          "verso": "linaje de Abrahán, su siervo, hijos de Jacob, su elegido!"
+        },
+        {
+          "numero": "7",
+          "verso": "Él es el Señor, nuestro Dios; sus juicios alcanzan toda la tierra."
+        },
+        {
+          "numero": "8",
+          "verso": "Él recuerda siempre su alianza, la palabra que ordenó por mil generaciones,"
+        },
+        {
+          "numero": "9",
+          "verso": "que selló con Abrahán; el juramento hecho a Isaac,"
+        },
+        {
+          "numero": "42",
+          "verso": "Pues se acordó de su palabra santa, que había dado a Abrahán, su siervo."
+        },
+        {
+          "numero": "43",
+          "verso": "Y sacó a su pueblo con gozo, a sus elegidos con gritos de júbilo."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Lucas 12:8-12",
+      "lecturaNombreNormalizado": "Lc12,8-12",
+      "versos": [
+        {
+          "numero": "8",
+          "verso": "»Os digo, pues: a todo el que me confiese delante de los hombres, también el Hijo del Hombre le confesará delante de los ángeles de Dios."
+        },
+        {
+          "numero": "9",
+          "verso": "Pero el que me niegue ante los hombres, será negado ante los ángeles de Dios."
+        },
+        {
+          "numero": "10",
+          "verso": "»A todo el que diga una palabra contra el Hijo del Hombre se le perdonará; pero al que blasfeme contra el Espíritu Santo no se le perdonará."
+        },
+        {
+          "numero": "11",
+          "verso": "»Cuando os lleven a las sinagogas, y ante los magistrados y las autoridades, no os preocupéis de cómo defenderos, o qué tenéis que decir,"
+        },
+        {
+          "numero": "12",
+          "verso": "porque el Espíritu Santo os enseñará en aquella hora qué es lo que hay que decir."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "fecha": "2027-07-13",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Éxodo 2:1-15",
+      "lecturaNombreNormalizado": "Ex2,1-15",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Un hombre de la casa de Leví tomó por esposa a una mujer de su misma tribu;"
+        },
+        {
+          "numero": "2",
+          "verso": "ella concibió y dio a luz un niño y, viendo que era hermoso, lo tuvo escondido durante tres meses."
+        },
+        {
+          "numero": "3",
+          "verso": "Al no poderlo ocultar por más tiempo, tomó una cesta de papiro, la calafateó con betún y pez, colocó en ella al niño y la puso entre los juncos, a la orilla del Nilo."
+        },
+        {
+          "numero": "4",
+          "verso": "La hermana del niño se situó a lo lejos, para ver qué le ocurría."
+        },
+        {
+          "numero": "5",
+          "verso": "La hija del Faraón bajó a bañarse mientras sus doncellas paseaban por la orilla del río. Cuando descubrió la cesta en medio de los juncos, envió a su sierva para que la recogiera."
+        },
+        {
+          "numero": "6",
+          "verso": "Al abrirla vio al niño que lloraba, se compadeció de él y dijo: —Es un niño de los hebreos."
+        },
+        {
+          "numero": "7",
+          "verso": "Entonces la hermana del niño dijo a la hija del Faraón: —¿Quieres que vaya a buscarte una nodriza que te amamante al niño?"
+        },
+        {
+          "numero": "8",
+          "verso": "—Ve —le contestó la hija del Faraón. Fue, pues, la joven y llamó a la madre del niño."
+        },
+        {
+          "numero": "9",
+          "verso": "Y la hija del Faraón le dijo: —Llévate este niño y amamántamelo, que yo te daré tu salario. Tomó la mujer al niño y lo amamantó."
+        },
+        {
+          "numero": "10",
+          "verso": "Cuando el niño creció, su madre lo llevó a la hija del Faraón, que lo trató como a un hijo y le impuso el nombre de Moisés, diciendo: «De las aguas lo he sacado»."
+        },
+        {
+          "numero": "11",
+          "verso": "En aquellos días, cuando Moisés se hizo mayor, salió adonde sus hermanos y comprobó sus duros trabajos. Vio entonces que un egipcio golpeaba a un hebreo, a uno de sus hermanos."
+        },
+        {
+          "numero": "12",
+          "verso": "Se volvió a un lado y a otro y, viendo que no había nadie, mató al egipcio y lo enterró en la arena."
+        },
+        {
+          "numero": "13",
+          "verso": "Salió al día siguiente, vio a dos hebreos riñendo y dijo al agresor: —¿Por qué golpeas a tu compañero?"
+        },
+        {
+          "numero": "14",
+          "verso": "Él respondió: —¿Quién te ha constituido príncipe y juez sobre nosotros? ¿Piensas acaso matarme como mataste al egipcio? Moisés tuvo miedo y se dijo: «Seguramente aquello ha trascendido»."
+        },
+        {
+          "numero": "15",
+          "verso": "Se enteró el Faraón del hecho y trató de matar a Moisés; pero Moisés huyó y se estableció en el país de Madián. Un día vino a sentarse junto al pozo."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 69:3, 14, 30-31, 33-34",
+      "lecturaNombreNormalizado": "Sal69,3,14,30-31,33-34",
+      "versos": [
+        {
+          "numero": "3",
+          "verso": "Estoy hundido en un fango profundo, no puedo apoyar el pie; he llegado a las profundidades del agua, me arrastra la corriente."
+        },
+        {
+          "numero": "14",
+          "verso": "Pero yo te dirijo mi plegaria, Señor, en el tiempo de gracia. Oh Dios, por tu gran misericordia, escúchame, por tu fidelidad que salva."
+        },
+        {
+          "numero": "30",
+          "verso": "Yo soy un pobre y afligido, que tu salvación, Dios mío, me proteja."
+        },
+        {
+          "numero": "31",
+          "verso": "Ensalzaré el Nombre de Dios con un cántico, y proclamaré su grandeza con la acción de gracias,"
+        },
+        {
+          "numero": "33",
+          "verso": "Que lo vean los pobres y se alegren. Los que buscáis a Dios, reanimad vuestro corazón."
+        },
+        {
+          "numero": "34",
+          "verso": "Porque el Señor escucha a los necesitados, no desdeña a sus cautivos."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Mateo 11:20-24",
+      "lecturaNombreNormalizado": "Mt11,20-24",
+      "versos": [
+        {
+          "numero": "20",
+          "verso": "Entonces se puso a reprochar a las ciudades donde se habían realizado la mayoría de sus milagros, porque no se habían convertido:"
+        },
+        {
+          "numero": "21",
+          "verso": "—¡Ay de ti, Corazín, ay de ti, Betsaida! Porque si en Tiro y en Sidón se hubieran realizado los milagros que se han obrado en vosotras, hace tiempo que habrían hecho penitencia en saco y ceniza."
+        },
+        {
+          "numero": "22",
+          "verso": "Sin embargo, os digo que en el día del Juicio Tiro y Sidón serán tratadas con menos rigor que vosotras."
+        },
+        {
+          "numero": "23",
+          "verso": "»Y tú, Cafarnaún, ¿acaso serás exaltada hasta el cielo? ¡Hasta los infiernos vas a descender! Porque si en Sodoma hubieran sido realizados los milagros que se han obrado en ti, perduraría hasta hoy."
+        },
+        {
+          "numero": "24",
+          "verso": "En verdad os digo que en el día del Juicio la tierra de Sodoma será tratada con menos rigor que tú."
+        }
+      ]
+    }
+  ]
+}

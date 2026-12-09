@@ -1,0 +1,198 @@
+{
+  "fecha": "2026-11-15",
+  "color": "verde",
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Proverbios 31:10-13, 19-20, 30-31",
+      "lecturaNombreNormalizado": "Prov31,10-13,19-20,30-31",
+      "versos": [
+        {
+          "numero": "10",
+          "verso": "(Alef) Una mujer fuerte, ¿quién la encontrara? Vale mucho más que las perlas."
+        },
+        {
+          "numero": "11",
+          "verso": "(Bet) En ella confía el corazón de su marido y no le faltará ganancia."
+        },
+        {
+          "numero": "12",
+          "verso": "(Guímel) Le procura bien y no mal todos los días de la vida."
+        },
+        {
+          "numero": "13",
+          "verso": "(Dálet) Busca lana y lino y trabaja con diligencia."
+        },
+        {
+          "numero": "19",
+          "verso": "(Yod) Aplica sus manos a la rueca, sus palmas empuñan el huso."
+        },
+        {
+          "numero": "20",
+          "verso": "(Kaf) Abre su palma al indigente y extiende su mano al pobre."
+        },
+        {
+          "numero": "30",
+          "verso": "(Shin) Falaz es la gracia y vana la hermosura, la mujer que teme al Señor será alabada."
+        },
+        {
+          "numero": "31",
+          "verso": "(Tav) Dadle el fruto de sus manos y que sus obras la alaben en las puertas."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo Responsorial",
+      "lecturaNombre": "Salmo 128:1-5",
+      "lecturaNombreNormalizado": "Sal128,1-5",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Canto de las subidas. Dichoso el que teme al Señor\ny anda por sus caminos."
+        },
+        {
+          "numero": "2",
+          "verso": "Del trabajo de tus manos comerás; serás dichoso, y te irá bien."
+        },
+        {
+          "numero": "3",
+          "verso": "Tu mujer será como viña fecunda paredes adentro de tu casa.\nTus hijos, como brotes de olivos,\nen torno a tu mesa."
+        },
+        {
+          "numero": "4",
+          "verso": "Pues así es bendecido el hombre que teme al Señor."
+        },
+        {
+          "numero": "5",
+          "verso": "Que el Señor te bendiga desde Sión. Que veas el bienestar de Jerusalén\ntodos los días de tu vida."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "1 Tesalonicenses 5:1-6",
+      "lecturaNombreNormalizado": "1Tesalonicenses5,1-6",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Sobre el tiempo y el momento, hermanos, no necesitáis que os escriba,"
+        },
+        {
+          "numero": "2",
+          "verso": "porque vosotros mismos sabéis muy bien que el día del Señor vendrá como un ladrón en la noche."
+        },
+        {
+          "numero": "3",
+          "verso": "Así pues, cuando clamen: «Paz y seguridad», entonces, de repente, se precipitará sobre ellos la ruina —como los dolores de parto de la que está encinta—, sin que puedan escapar."
+        },
+        {
+          "numero": "4",
+          "verso": "Pero vosotros, hermanos, no estáis en tinieblas, de modo que ese día os sorprenda como un ladrón;"
+        },
+        {
+          "numero": "5",
+          "verso": "pues todos vosotros sois hijos de la luz e hijos del día. Nosotros no somos de la noche ni de las tinieblas."
+        },
+        {
+          "numero": "6",
+          "verso": "Por tanto, no durmamos como los demás, sino estemos en vela y mantengámonos sobrios."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Mateo 25:14-30",
+      "lecturaNombreNormalizado": "Mt25,14-30",
+      "versos": [
+        {
+          "numero": "14",
+          "verso": "»Porque es como un hombre que al marcharse de su tierra llamó a sus servidores y les entregó sus bienes."
+        },
+        {
+          "numero": "15",
+          "verso": "A uno le dio cinco talentos, a otro dos y a otro uno sólo: a cada uno según su capacidad; y se marchó."
+        },
+        {
+          "numero": "16",
+          "verso": "El que había recibido cinco talentos fue, trabajó con ellos y ganó otros cinco."
+        },
+        {
+          "numero": "17",
+          "verso": "Del mismo modo, el que había recibido dos ganó otros dos."
+        },
+        {
+          "numero": "18",
+          "verso": "Pero el que había recibido uno fue, hizo un hoyo en la tierra y escondió el dinero de su señor."
+        },
+        {
+          "numero": "19",
+          "verso": "Después de mucho tiempo, regresó el amo de dichos servidores e hizo cuentas con ellos."
+        },
+        {
+          "numero": "20",
+          "verso": "Cuando se presentó el que había recibido los cinco talentos, entregó otros cinco diciendo: «Señor, cinco talentos me entregaste; mira, he ganado otros cinco talentos»."
+        },
+        {
+          "numero": "21",
+          "verso": "Le respondió su amo: «Muy bien, siervo bueno y fiel; como has sido fiel en lo poco, yo te confiaré lo mucho: entra en la alegría de tu señor»."
+        },
+        {
+          "numero": "22",
+          "verso": "Se presentó también el que había recibido los dos talentos y dijo: «Señor, dos talentos me entregaste; mira, he ganado otros dos talentos»."
+        },
+        {
+          "numero": "23",
+          "verso": "Le respondió su amo: «Muy bien, siervo bueno y fiel; como has sido fiel en lo poco, yo te confiaré lo mucho: entra en la alegría de tu señor»."
+        },
+        {
+          "numero": "24",
+          "verso": "Cuando llegó por fin el que había recibido un talento, dijo: «Señor, sé que eres hombre duro, que cosechas donde no sembraste y recoges donde no esparciste;"
+        },
+        {
+          "numero": "25",
+          "verso": "por eso tuve miedo, fui y escondí tu talento en tierra: aquí tienes lo tuyo»."
+        },
+        {
+          "numero": "26",
+          "verso": "Su amo le respondió: «Siervo malo y perezoso, sabías que cosecho donde no he sembrado y que recojo donde no he esparcido;"
+        },
+        {
+          "numero": "27",
+          "verso": "por eso mismo debías haber dado tu dinero a los banqueros, y así, al venir yo, hubiera recibido lo mío con los intereses."
+        },
+        {
+          "numero": "28",
+          "verso": "Por lo tanto, quitadle el talento y dádselo al que tiene los diez."
+        },
+        {
+          "numero": "29",
+          "verso": "»Porque a todo el que tiene se le dará y tendrá en abundancia; pero al que no tiene incluso lo que tiene se le quitará."
+        },
+        {
+          "numero": "30",
+          "verso": "En cuanto al siervo inútil, arrojadlo a las tinieblas de afuera: allí habrá llanto y rechinar de dientes»."
+        },
+        {
+          "numero": "14",
+          "verso": "»Porque es como un hombre que al marcharse de su tierra llamó a sus servidores y les entregó sus bienes."
+        },
+        {
+          "numero": "15",
+          "verso": "A uno le dio cinco talentos, a otro dos y a otro uno sólo: a cada uno según su capacidad; y se marchó."
+        },
+        {
+          "numero": "19",
+          "verso": "Después de mucho tiempo, regresó el amo de dichos servidores e hizo cuentas con ellos."
+        },
+        {
+          "numero": "20",
+          "verso": "Cuando se presentó el que había recibido los cinco talentos, entregó otros cinco diciendo: «Señor, cinco talentos me entregaste; mira, he ganado otros cinco talentos»."
+        },
+        {
+          "numero": "21",
+          "verso": "Le respondió su amo: «Muy bien, siervo bueno y fiel; como has sido fiel en lo poco, yo te confiaré lo mucho: entra en la alegría de tu señor»."
+        }
+      ]
+    }
+  ]
+}

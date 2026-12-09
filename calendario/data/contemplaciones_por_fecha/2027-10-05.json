@@ -1,0 +1,111 @@
+{
+  "fecha": "2027-10-05",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Jonás 3:1-10",
+      "lecturaNombreNormalizado": "Jon3,1-10",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "La palabra del Señor fue dirigida a Jonás por segunda vez, diciéndole:"
+        },
+        {
+          "numero": "2",
+          "verso": "—Levántate, vete a Nínive, la gran ciudad, y pregona en ella el mensaje que voy a decirte."
+        },
+        {
+          "numero": "3",
+          "verso": "Jonás se levantó y se encaminó a Nínive, con arreglo a la orden del Señor. Nínive era una gran ciudad ante Dios. Tres días hacían falta para recorrerla."
+        },
+        {
+          "numero": "4",
+          "verso": "Estuvo Jonás deambulando un día entero por la ciudad, predicando y diciendo: —Dentro de cuarenta días Nínive será destruida."
+        },
+        {
+          "numero": "5",
+          "verso": "Las gentes de Nínive creyeron en Dios. Convocaron a un ayuno y se vistieron de saco del mayor al más pequeño."
+        },
+        {
+          "numero": "6",
+          "verso": "Cuando llegó la noticia al rey de Nínive, se levantó de su trono, se quitó el manto, se cubrió de saco y se sentó en la ceniza."
+        },
+        {
+          "numero": "7",
+          "verso": "Y mandó pregonar y decir en Nínive, por decreto del rey y de sus magnates, lo siguiente: —Hombres y bestias, vacas y ovejas, que no prueben nada, ni pasten ni beban agua."
+        },
+        {
+          "numero": "8",
+          "verso": "Que hombres y bestias se cubran de saco y clamen a Dios con fuerza. Que cada uno se convierta de su mala conducta y de la violencia de sus manos."
+        },
+        {
+          "numero": "9",
+          "verso": "¿Quién sabe si Dios se dolerá y se retraerá, y retornará del ardor de su ira, y no pereceremos nosotros?"
+        },
+        {
+          "numero": "10",
+          "verso": "Dios miró sus obras, cómo se convertían de su mala conducta, y se arrepintió Dios del mal que había dicho que les iba a hacer, y no lo hizo."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 130:1-4, 7-8",
+      "lecturaNombreNormalizado": "Sal130,1-4,7-8",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Canto de las subidas. Desde lo más profundo, Te invoco, Señor."
+        },
+        {
+          "numero": "2",
+          "verso": "Señor, escucha mi clamor; estén atentos tus oídos a la voz de mi súplica."
+        },
+        {
+          "numero": "3",
+          "verso": "Si llevas cuenta de las culpas, Señor, Señor mío, ¿quién podrá quedar en pie?"
+        },
+        {
+          "numero": "4",
+          "verso": "Pero en Ti está el perdón, y así mantenemos tu temor."
+        },
+        {
+          "numero": "7",
+          "verso": "Los centinelas esperan la aurora, pero tú, Israel, espera en el Señor; pues en el Señor está la misericordia, en Él, la redención abundante."
+        },
+        {
+          "numero": "8",
+          "verso": "Él redimirá a Israel de todas sus culpas."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Lucas 10:38-42",
+      "lecturaNombreNormalizado": "Lc10,38-42",
+      "versos": [
+        {
+          "numero": "38",
+          "verso": "Cuando iban de camino entró en cierta aldea, y una mujer que se llamaba Marta le recibió en su casa."
+        },
+        {
+          "numero": "39",
+          "verso": "Tenía ésta una hermana llamada María que, sentada a los pies del Señor, escuchaba su palabra."
+        },
+        {
+          "numero": "40",
+          "verso": "Pero Marta andaba afanada con numerosos quehaceres y poniéndose delante dijo: —Señor, ¿no te importa que mi hermana me deje sola en las tareas de servir? Dile entonces que me ayude."
+        },
+        {
+          "numero": "41",
+          "verso": "Pero el Señor le respondió: —Marta, Marta, tú te preocupas y te inquietas por muchas cosas."
+        },
+        {
+          "numero": "42",
+          "verso": "Pero una sola cosa es necesaria: María ha escogido la mejor parte, que no le será arrebatada."
+        }
+      ]
+    }
+  ]
+}

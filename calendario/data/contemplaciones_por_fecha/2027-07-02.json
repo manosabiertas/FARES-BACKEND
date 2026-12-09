@@ -1,0 +1,143 @@
+{
+  "fecha": "2027-07-02",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Génesis 23:1-4, 19; 24:1-8, 62-67",
+      "lecturaNombreNormalizado": "Gn23,1-4,19;24,1-8,62-67",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Sara vivió ciento veintisiete años"
+        },
+        {
+          "numero": "2",
+          "verso": "y murió en Quiriat–Arbá, esto es, Hebrón, en tierra de Canaán. Abrahán fue a hacer duelo por Sara y a llorarla."
+        },
+        {
+          "numero": "3",
+          "verso": "Después, se levantó Abrahán de junto a su difunta, y habló a los hititas:"
+        },
+        {
+          "numero": "4",
+          "verso": "—Yo soy un extranjero que reside entre vosotros. Dadme en propiedad un sepulcro para enterrar a mi difunta."
+        },
+        {
+          "numero": "19",
+          "verso": "Después de esto, Abrahán dio sepultura a Sara, su mujer, en la cueva del campo de Macpelá, frente a Mambré, es decir, Hebrón, en tierra de Canaán."
+        },
+        {
+          "numero": "1",
+          "verso": "Abrahán era anciano, entrado en años, y el Señor le había bendecido en todo."
+        },
+        {
+          "numero": "2",
+          "verso": "Abrahán dijo al siervo más viejo de su casa, el que administraba todo cuanto tenía: —Pon tu mano bajo mi muslo,"
+        },
+        {
+          "numero": "3",
+          "verso": "que te voy a hacer jurar por el Señor, Dios del cielo y Dios de la tierra, que no buscarás para mi hijo una esposa de las hijas de los cananeos entre los que habito;"
+        },
+        {
+          "numero": "4",
+          "verso": "sino que irás a mi tierra, a mi patria, y buscarás una esposa para mi hijo Isaac."
+        },
+        {
+          "numero": "5",
+          "verso": "El siervo le contestó: —Bien, pero si la mujer no quiere venir conmigo a esta tierra, ¿he de hacer entonces volver a tu hijo a la tierra de donde saliste?"
+        },
+        {
+          "numero": "6",
+          "verso": "Abrahán le respondió: —Guárdate de llevar allí a mi hijo."
+        },
+        {
+          "numero": "7",
+          "verso": "El Señor, Dios del cielo, que me sacó de la casa de mi padre y de mi tierra natal, y que me habló y me juró diciendo: «Yo daré esta tierra a tu descendencia», Él enviará a su ángel delante de ti, y encontrarás allí una esposa para mi hijo."
+        },
+        {
+          "numero": "8",
+          "verso": "Si ella no quiere venir contigo, quedas desligado de este juramento; pero a mi hijo, no le lleves allí."
+        },
+        {
+          "numero": "62",
+          "verso": "Isaac había vuelto del pozo de Lajay–Roy y habitaba en la región del Négueb."
+        },
+        {
+          "numero": "63",
+          "verso": "Un atardecer salió Isaac al campo a distraerse, y al alzar la vista vio que venían camellos."
+        },
+        {
+          "numero": "64",
+          "verso": "También Rebeca alzó la vista y, al ver a Isaac, se bajó del camello"
+        },
+        {
+          "numero": "65",
+          "verso": "y preguntó al siervo: —¿Quién es aquel hombre que viene por el campo a nuestro encuentro? El siervo respondió: —Es mi amo. Entonces ella tomó el velo y se cubrió."
+        },
+        {
+          "numero": "66",
+          "verso": "El siervo contó a Isaac todo lo que había hecho"
+        },
+        {
+          "numero": "67",
+          "verso": "e Isaac condujo a Rebeca a la tienda de Sara, su madre; la tomó consigo y la hizo su esposa. Isaac la amó, y así se consoló de la muerte de su madre."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 106:1-5",
+      "lecturaNombreNormalizado": "Sal106,1-5",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "¡Aleluya! Dad gracias al Señor, porque es bueno, porque es eterna su misericordia."
+        },
+        {
+          "numero": "2",
+          "verso": "¿Quién podrá contar las proezas del Señor, anunciar todas sus alabanzas?"
+        },
+        {
+          "numero": "3",
+          "verso": "Dichosos los que guardan los preceptos, los que cumplen la justicia en todo tiempo."
+        },
+        {
+          "numero": "4",
+          "verso": "Acuérdate de mí, Señor, por amor de tu pueblo. Visítanos con tu salvación,"
+        },
+        {
+          "numero": "5",
+          "verso": "para ver la felicidad de tus elegidos, para sentir la alegría de tu pueblo, y gloriarnos con tu heredad."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Mateo 9:9-13",
+      "lecturaNombreNormalizado": "Mt9,9-13",
+      "versos": [
+        {
+          "numero": "9",
+          "verso": "Al marchar Jesús de allí, vio a un hombre sentado al telonio, que se llamaba Mateo, y le dijo: —Sígueme. Él se levantó y le siguió."
+        },
+        {
+          "numero": "10",
+          "verso": "Ya en la casa, estando a la mesa, vinieron muchos publicanos y pecadores y se sentaron también con Jesús y sus discípulos."
+        },
+        {
+          "numero": "11",
+          "verso": "Los fariseos, al ver esto, empezaron a decir a sus discípulos: —¿Por qué vuestro maestro come con publicanos y pecadores?"
+        },
+        {
+          "numero": "12",
+          "verso": "Pero él lo oyó y dijo: —No tienen necesidad de médico los sanos, sino los enfermos."
+        },
+        {
+          "numero": "13",
+          "verso": "Id y aprended qué sentido tiene: Misericordia quiero y no sacrificio; porque no he venido a llamar a los justos sino a los pecadores."
+        }
+      ]
+    }
+  ]
+}

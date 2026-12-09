@@ -1,0 +1,122 @@
+{
+  "fecha": "2027-05-23",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Deuteronomio 4:32-34, 39-40",
+      "lecturaNombreNormalizado": "Dt4,32-34,39-40",
+      "versos": [
+        {
+          "numero": "32",
+          "verso": "»Interroga, pues, a los tiempos antiguos que te han precedido, desde el día en que Dios creó al hombre sobre la tierra: de un extremo al otro de los cielos ¿se ha producido alguna vez un acontecimiento tan imponente como éste, o se escuchó algo semejante?"
+        },
+        {
+          "numero": "33",
+          "verso": "¿Oyó pueblo alguno la voz de Dios hablándole desde el fuego, como tú le oíste, y quedó con vida?"
+        },
+        {
+          "numero": "34",
+          "verso": "O ¿intentó Dios jamás venir a elegirse un pueblo de en medio de otra nación, con pruebas y señales, con milagros y guerra, con mano fuerte y brazo extendido y causando enormes terrores, como hizo por vosotros el Señor, vuestro Dios, en Egipto, ante tus propios ojos?"
+        },
+        {
+          "numero": "39",
+          "verso": "»Por tanto, reconoce hoy y medita en tu corazón que el Señor es el Dios arriba en los cielos y abajo en la tierra: no hay otro."
+        },
+        {
+          "numero": "40",
+          "verso": "Guarda sus leyes y sus preceptos que yo te ordeno hoy, para que os vaya bien a ti y a los hijos que te sucedan, y para que tengáis larga vida en la tierra que el Señor, tu Dios, te da para siempre."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 33:4-6, 9, 18-20, 22",
+      "lecturaNombreNormalizado": "Sal33,4-6,9,18-20,22",
+      "versos": [
+        {
+          "numero": "4",
+          "verso": "La palabra del Señor es recta, y hace con fidelidad todas sus obras."
+        },
+        {
+          "numero": "5",
+          "verso": "Él ama la justicia y el derecho: la tierra está llena de su misericordia."
+        },
+        {
+          "numero": "6",
+          "verso": "Por la palabra del Señor fueron hechos los cielos, y por el aliento de su boca todos sus ejércitos."
+        },
+        {
+          "numero": "9",
+          "verso": "porque Él habló, y existió, Él lo ordenó, y se mantuvo."
+        },
+        {
+          "numero": "18",
+          "verso": "Los ojos del Señor velan por quienes le temen, por los que esperan en su misericordia,"
+        },
+        {
+          "numero": "19",
+          "verso": "para librar sus almas de la muerte, y hacerlos subsistir en la penuria."
+        },
+        {
+          "numero": "20",
+          "verso": "Nuestra alma espera en el Señor, Él es nuestro socorro y nuestro escudo;"
+        },
+        {
+          "numero": "22",
+          "verso": "Que tu misericordia, Señor, esté sobre nosotros, que hemos puesto en Ti nuestra esperanza."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "Romanos 8:14-17",
+      "lecturaNombreNormalizado": "Rom8,14-17",
+      "versos": [
+        {
+          "numero": "14",
+          "verso": "Porque los que son guiados por el Espíritu de Dios, éstos son hijos de Dios."
+        },
+        {
+          "numero": "15",
+          "verso": "Porque no recibisteis un espíritu de esclavitud para estar de nuevo bajo el temor, sino que recibisteis un Espíritu de hijos de adopción, en el que clamamos: «¡Abbá, Padre!»"
+        },
+        {
+          "numero": "16",
+          "verso": "Pues el Espíritu mismo da testimonio junto con nuestro espíritu de que somos hijos de Dios."
+        },
+        {
+          "numero": "17",
+          "verso": "Y si somos hijos, también herederos: herederos de Dios, coherederos de Cristo; con tal de que padezcamos con él, para ser con él también glorificados."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Mateo 28:16-20",
+      "lecturaNombreNormalizado": "Mt28,16-20",
+      "versos": [
+        {
+          "numero": "16",
+          "verso": "Los once discípulos marcharon a Galilea, al monte que Jesús les había indicado."
+        },
+        {
+          "numero": "17",
+          "verso": "Y en cuanto le vieron le adoraron; pero otros dudaron."
+        },
+        {
+          "numero": "18",
+          "verso": "Y Jesús se acercó y les dijo: —Se me ha dado toda potestad en el cielo y en la tierra."
+        },
+        {
+          "numero": "19",
+          "verso": "Id, pues, y haced discípulos a todos los pueblos, bautizándolos en el nombre del Padre y del Hijo y del Espíritu Santo;"
+        },
+        {
+          "numero": "20",
+          "verso": "y enseñándoles a guardar todo cuanto os he mandado. Y sabed que yo estoy con vosotros todos los días hasta el fin del mundo."
+        }
+      ]
+    }
+  ]
+}

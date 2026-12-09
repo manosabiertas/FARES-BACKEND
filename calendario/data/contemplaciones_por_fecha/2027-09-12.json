@@ -1,0 +1,142 @@
+{
+  "fecha": "2027-09-12",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Isaías 50:5-9",
+      "lecturaNombreNormalizado": "Is50,5-9",
+      "versos": [
+        {
+          "numero": "5",
+          "verso": "El Señor Dios me ha abierto el oído, yo no me he rebelado, no me he echado atrás."
+        },
+        {
+          "numero": "6",
+          "verso": "He ofrecido mi espalda a los que me golpeaban, y mis mejillas a quienes me arrancaban la barba. No he ocultado mi rostro a las afrentas y salivazos."
+        },
+        {
+          "numero": "7",
+          "verso": "El Señor Dios me sostiene, por eso no me siento avergonzado; por eso he endurecido mi rostro como el pedernal y sé que no quedaré avergonzado."
+        },
+        {
+          "numero": "8",
+          "verso": "Cerca está el que me justifica, ¿quién litigará conmigo? Comparezcamos juntos. ¿Quién es mi adversario? Que se acerque a mí."
+        },
+        {
+          "numero": "9",
+          "verso": "Mirad: el Señor Dios me sostiene, ¿quién podrá condenarme? Todos ellos se gastarán como un vestido, la polilla los devorará."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 116:1-6, 8-9",
+      "lecturaNombreNormalizado": "Sal116,1-6,8-9",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "¡Aleluya! Yo amo al Señor, porque escucha la voz de mi súplica;"
+        },
+        {
+          "numero": "2",
+          "verso": "porque inclinó su oído hacia mí los días que le invoqué."
+        },
+        {
+          "numero": "3",
+          "verso": "Me apretaban lazos de muerte, me apretaban las angosturas del sheol, me encontraba entre angustias y dolores."
+        },
+        {
+          "numero": "4",
+          "verso": "Pero invoqué el Nombre del Señor: «¡Te lo suplico, Señor, salva mi alma!»."
+        },
+        {
+          "numero": "5",
+          "verso": "El Señor es clemente y justo, nuestro Dios es compasivo."
+        },
+        {
+          "numero": "6",
+          "verso": "El Señor guarda a los sencillos: estaba yo hundido y me salvó."
+        },
+        {
+          "numero": "8",
+          "verso": "pues ha rescatado mi alma de la muerte, mis ojos, de las lágrimas, mis pies, de la caída."
+        },
+        {
+          "numero": "9",
+          "verso": "Caminaré en la presencia del Señor en la tierra de los vivos."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "Santiago 2:14-18",
+      "lecturaNombreNormalizado": "Stg2,14-18",
+      "versos": [
+        {
+          "numero": "14",
+          "verso": "¿De qué sirve, hermanos míos, que uno diga tener fe, si no tiene obras? ¿Acaso la fe podrá salvarle?"
+        },
+        {
+          "numero": "15",
+          "verso": "Si un hermano o una hermana están desnudos y carecen del sustento cotidiano,"
+        },
+        {
+          "numero": "16",
+          "verso": "y alguno de vosotros les dice: «Id en paz, calentaos y saciaos», pero no les dais lo necesario para el cuerpo, ¿de qué sirve?"
+        },
+        {
+          "numero": "17",
+          "verso": "Así también la fe, si no va acompañada de obras, está realmente muerta."
+        },
+        {
+          "numero": "18",
+          "verso": "Pero alguno podrá decir: «Tú tienes fe, y yo tengo obras. Muéstrame tu fe sin obras, y yo por mis obras te mostraré la fe."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Marcos 8:27-35",
+      "lecturaNombreNormalizado": "Mc8,27-35",
+      "versos": [
+        {
+          "numero": "27",
+          "verso": "Salió Jesús con sus discípulos hacia las aldeas de Cesarea de Filipo. Y en el camino se puso a preguntar a sus discípulos: —¿Quién dicen los hombres que soy yo?"
+        },
+        {
+          "numero": "28",
+          "verso": "Ellos le contestaron: —Juan el Bautista, y otros que Elías; pero otros que uno de los profetas."
+        },
+        {
+          "numero": "29",
+          "verso": "Entonces él les pregunta: —Y vosotros, ¿quién decís que soy yo? Le responde Pedro: —Tú eres el Cristo."
+        },
+        {
+          "numero": "30",
+          "verso": "Y les ordenó que no hablasen a nadie sobre esto."
+        },
+        {
+          "numero": "31",
+          "verso": "Y comenzó a enseñarles que el Hijo del Hombre debía padecer mucho, ser rechazado por los ancianos, por los príncipes de los sacerdotes y por los escribas, y ser llevado a la muerte y resucitar después de tres días."
+        },
+        {
+          "numero": "32",
+          "verso": "Hablaba de esto claramente. Pedro, tomándolo aparte, se puso a reprenderle."
+        },
+        {
+          "numero": "33",
+          "verso": "Pero él se volvió y, mirando a sus discípulos, reprendió a Pedro y le dijo: —¡Apártate de mí, Satanás!, porque no sientes las cosas de Dios, sino las de los hombres."
+        },
+        {
+          "numero": "34",
+          "verso": "Y llamando a la muchedumbre junto con sus discípulos, les dijo: —Si alguno quiere venir detrás de mí, que se niegue a sí mismo, que tome su cruz y que me siga."
+        },
+        {
+          "numero": "35",
+          "verso": "Porque el que quiera salvar su vida la perderá; pero el que pierda su vida por mí y por el Evangelio la salvará."
+        }
+      ]
+    }
+  ]
+}

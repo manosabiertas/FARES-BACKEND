@@ -1,0 +1,186 @@
+{
+  "fecha": "2027-10-10",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Sabiduría 7:7-11",
+      "lecturaNombreNormalizado": "Sab7,7-11",
+      "versos": [
+        {
+          "numero": "7",
+          "verso": "Por eso, rogué prudencia y se me concedió; invoqué un espíritu de sabiduría y vino a mí."
+        },
+        {
+          "numero": "8",
+          "verso": "La antepuse a cetros y tronos y, comparada con ella, tuve en nada la riqueza."
+        },
+        {
+          "numero": "9",
+          "verso": "La piedra más preciosa no la iguala, porque, a la vista de ella, todo el oro es un poco de arena y, ante ella, la plata vale lo que el barro."
+        },
+        {
+          "numero": "10",
+          "verso": "La quise más que la salud y la belleza y preferí tenerla como luz, porque su resplandor no tiene ocaso."
+        },
+        {
+          "numero": "11",
+          "verso": "Con ella me vinieron a la vez todos los bienes, pues en sus manos hay riqueza incalculable."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 90:12-17",
+      "lecturaNombreNormalizado": "Sal90,12-17",
+      "versos": [
+        {
+          "numero": "12",
+          "verso": "Enséñanos a llevar buena cuenta de nuestros días, para que logremos un corazón sabio."
+        },
+        {
+          "numero": "13",
+          "verso": "¡Vuélvete, Señor! ¿Hasta cuándo…? Ten piedad con tus siervos."
+        },
+        {
+          "numero": "14",
+          "verso": "Sácianos de mañana con tu misericordia, exultaremos y nos alegraremos todos nuestros días."
+        },
+        {
+          "numero": "15",
+          "verso": "Haznos gozar por los días en que nos afligiste, por los años en que vimos la desgracia."
+        },
+        {
+          "numero": "16",
+          "verso": "Que se muestre a tus siervos tu obra, y a tus hijos tu majestad."
+        },
+        {
+          "numero": "17",
+          "verso": "El esplendor del Señor, nuestro Dios, esté con nosotros. Haz prósperas las obras de nuestras manos, las obras de nuestras manos hazlas prósperas."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "Hebreos 4:12-13",
+      "lecturaNombreNormalizado": "Heb4,12-13",
+      "versos": [
+        {
+          "numero": "12",
+          "verso": "Ciertamente, la palabra de Dios es viva y eficaz, y más cortante que una espada de doble filo: entra hasta la división del alma y del espíritu, de las articulaciones y de la médula, y descubre los sentimientos y pensamientos del corazón."
+        },
+        {
+          "numero": "13",
+          "verso": "No hay ante ella criatura invisible, sino que todo está desnudo y patente a los ojos de Aquel a quien hemos de rendir cuenta."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Marcos 10:17-30",
+      "lecturaNombreNormalizado": "Mc10,17-30",
+      "versos": [
+        {
+          "numero": "17",
+          "verso": "Cuando salía para ponerse en camino, vino uno corriendo y, arrodillado ante él, le preguntó: —Maestro bueno, ¿qué debo hacer para heredar la vida eterna?"
+        },
+        {
+          "numero": "18",
+          "verso": "Jesús le dijo: —¿Por qué me llamas bueno? Nadie es bueno sino uno solo: Dios."
+        },
+        {
+          "numero": "19",
+          "verso": "Ya conoces los mandamientos: no matarás, no cometerás adulterio, no robarás, no dirás falso testimonio, no defraudarás a nadie, honra a tu padre y a tu madre."
+        },
+        {
+          "numero": "20",
+          "verso": "—Maestro, todo esto lo he guardado desde mi juventud —respondió él."
+        },
+        {
+          "numero": "21",
+          "verso": "Y Jesús fijó en él su mirada y lo amó. Y le dijo: —Una cosa te falta: anda, vende todo lo que tienes y dáselo a los pobres, y tendrás un tesoro en el cielo. Luego, ven y sígueme."
+        },
+        {
+          "numero": "22",
+          "verso": "Pero él, afligido por estas palabras, se marchó triste, porque tenía muchas posesiones."
+        },
+        {
+          "numero": "23",
+          "verso": "Jesús, mirando a su alrededor, les dijo a sus discípulos: —¡Qué difícilmente entrarán en el Reino de Dios los que tienen riquezas!"
+        },
+        {
+          "numero": "24",
+          "verso": "Los discípulos se quedaron impresionados por sus palabras. Y hablándoles de nuevo, dijo: —Hijos, ¡qué difícil es entrar en el Reino de Dios!"
+        },
+        {
+          "numero": "25",
+          "verso": "Es más fácil a un camello pasar por el ojo de una aguja que a un rico entrar en el Reino de Dios."
+        },
+        {
+          "numero": "26",
+          "verso": "Y ellos se quedaron aún más asombrados diciéndose unos a otros: —Entonces, ¿quién puede salvarse?"
+        },
+        {
+          "numero": "27",
+          "verso": "Jesús, con la mirada fija en ellos, les dijo: —Para los hombres es imposible, pero para Dios no; porque para Dios todo es posible."
+        },
+        {
+          "numero": "28",
+          "verso": "Comenzó Pedro a decirle: —Ya ves que nosotros lo hemos dejado todo y te hemos seguido."
+        },
+        {
+          "numero": "29",
+          "verso": "Jesús respondió: —En verdad os digo que no hay nadie que haya dejado casa, hermanos o hermanas, madre o padre, o hijos o campos por mí y por el Evangelio,"
+        },
+        {
+          "numero": "30",
+          "verso": "que no reciba en este mundo cien veces más en casas, hermanos, hermanas, madres, hijos y campos, con persecuciones; y, en el siglo venidero, la vida eterna."
+        },
+        {
+          "numero": "17",
+          "verso": "Cuando salía para ponerse en camino, vino uno corriendo y, arrodillado ante él, le preguntó: —Maestro bueno, ¿qué debo hacer para heredar la vida eterna?"
+        },
+        {
+          "numero": "18",
+          "verso": "Jesús le dijo: —¿Por qué me llamas bueno? Nadie es bueno sino uno solo: Dios."
+        },
+        {
+          "numero": "19",
+          "verso": "Ya conoces los mandamientos: no matarás, no cometerás adulterio, no robarás, no dirás falso testimonio, no defraudarás a nadie, honra a tu padre y a tu madre."
+        },
+        {
+          "numero": "20",
+          "verso": "—Maestro, todo esto lo he guardado desde mi juventud —respondió él."
+        },
+        {
+          "numero": "21",
+          "verso": "Y Jesús fijó en él su mirada y lo amó. Y le dijo: —Una cosa te falta: anda, vende todo lo que tienes y dáselo a los pobres, y tendrás un tesoro en el cielo. Luego, ven y sígueme."
+        },
+        {
+          "numero": "22",
+          "verso": "Pero él, afligido por estas palabras, se marchó triste, porque tenía muchas posesiones."
+        },
+        {
+          "numero": "23",
+          "verso": "Jesús, mirando a su alrededor, les dijo a sus discípulos: —¡Qué difícilmente entrarán en el Reino de Dios los que tienen riquezas!"
+        },
+        {
+          "numero": "24",
+          "verso": "Los discípulos se quedaron impresionados por sus palabras. Y hablándoles de nuevo, dijo: —Hijos, ¡qué difícil es entrar en el Reino de Dios!"
+        },
+        {
+          "numero": "25",
+          "verso": "Es más fácil a un camello pasar por el ojo de una aguja que a un rico entrar en el Reino de Dios."
+        },
+        {
+          "numero": "26",
+          "verso": "Y ellos se quedaron aún más asombrados diciéndose unos a otros: —Entonces, ¿quién puede salvarse?"
+        },
+        {
+          "numero": "27",
+          "verso": "Jesús, con la mirada fija en ellos, les dijo: —Para los hombres es imposible, pero para Dios no; porque para Dios todo es posible."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "fecha": "2027-07-24",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Éxodo 24:3-8",
+      "lecturaNombreNormalizado": "Ex24,3-8",
+      "versos": [
+        {
+          "numero": "3",
+          "verso": "Vino, pues, Moisés y contó al pueblo todas las palabras del Señor y todas las normas. Y el pueblo entero respondió a una sola voz: —Haremos todo lo que ha dicho el Señor."
+        },
+        {
+          "numero": "4",
+          "verso": "Luego Moisés escribió todas las palabras del Señor y, levantándose temprano por la mañana, construyó al pie de la montaña un altar y doce estelas por las doce tribus de Israel."
+        },
+        {
+          "numero": "5",
+          "verso": "Mandó a algunos jóvenes de los hijos de Israel que ofrecieran holocaustos y que inmolaran novillos como sacrificio de comunión en honor del Señor."
+        },
+        {
+          "numero": "6",
+          "verso": "Entonces Moisés tomó la mitad de la sangre y la echó en unos recipientes; la otra mitad la vertió sobre el altar."
+        },
+        {
+          "numero": "7",
+          "verso": "Tomó después el libro de la alianza y lo leyó a oídos del pueblo, que respondió: —Haremos y obedeceremos todo lo que ha dicho el Señor."
+        },
+        {
+          "numero": "8",
+          "verso": "A continuación tomó Moisés la sangre y roció con ella al pueblo, diciendo: —Ésta es la sangre de la alianza que ha hecho el Señor con vosotros de acuerdo con todas estas palabras."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 50:1-2, 5-6, 14-15",
+      "lecturaNombreNormalizado": "Sal50,1-2,5-6,14-15",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Salmo. De Asaf. El Dios de los dioses, el Señor, habla y convoca a la tierra desde la salida del sol hasta su ocaso."
+        },
+        {
+          "numero": "2",
+          "verso": "Desde Sión, dechado de hermosura, Dios resplandece."
+        },
+        {
+          "numero": "5",
+          "verso": "«Reunid ante mí a mis fieles, los que han sellado mi alianza con el sacrificio»."
+        },
+        {
+          "numero": "6",
+          "verso": "Que los cielos pregonen su justicia, porque Dios mismo es el juez."
+        },
+        {
+          "numero": "14",
+          "verso": "Ofrece a Dios un sacrificio de alabanza, cumple tus votos al Altísimo,"
+        },
+        {
+          "numero": "15",
+          "verso": "e invócame en el día de angustia: Yo te libraré y tú me glorificarás."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Mateo 13:24-30",
+      "lecturaNombreNormalizado": "Mt13,24-30",
+      "versos": [
+        {
+          "numero": "24",
+          "verso": "Les propuso otra parábola: —El Reino de los Cielos es como un hombre que sembró buena semilla en su campo."
+        },
+        {
+          "numero": "25",
+          "verso": "Pero, mientras dormían los hombres, vino su enemigo, sembró cizaña en medio del trigo y se fue."
+        },
+        {
+          "numero": "26",
+          "verso": "Cuando brotó la hierba y echó espiga, entonces apareció también la cizaña."
+        },
+        {
+          "numero": "27",
+          "verso": "Los siervos del amo de la casa fueron a decirle: «Señor, ¿no sembraste buena semilla en tu campo? ¿Cómo es que tiene cizaña?»"
+        },
+        {
+          "numero": "28",
+          "verso": "Él les dijo: «Algún enemigo lo habrá hecho». Le respondieron los siervos: «¿Quieres que vayamos a arrancarla?»"
+        },
+        {
+          "numero": "29",
+          "verso": "Pero él les respondió: «No, no vaya a ser que, al arrancar la cizaña, arranquéis también con ella el trigo."
+        },
+        {
+          "numero": "30",
+          "verso": "Dejad que crezcan juntos hasta la siega. Y al tiempo de la siega les diré a los segadores: “Arrancad primero la cizaña y atadla en gavillas para quemarla; el trigo, en cambio, almacenadlo en mi granero”»."
+        }
+      ]
+    }
+  ]
+}

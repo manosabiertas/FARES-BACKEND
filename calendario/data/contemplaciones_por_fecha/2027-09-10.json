@@ -1,0 +1,87 @@
+{
+  "fecha": "2027-09-10",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "1 Timoteo 1:1-2, 12-14",
+      "lecturaNombreNormalizado": "1Timoteo1,1-2,12-14",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Pablo, apóstol de Cristo Jesús por disposición de Dios, nuestro Salvador, y de Cristo Jesús, nuestra esperanza,"
+        },
+        {
+          "numero": "2",
+          "verso": "a Timoteo, verdadero hijo en la fe: gracia, misericordia y paz de parte de Dios Padre y de Cristo Jesús, Señor nuestro."
+        },
+        {
+          "numero": "12",
+          "verso": "Doy gracias a aquel que me ha llenado de fortaleza, a Jesucristo nuestro Señor, porque me ha considerado digno de su confianza al conferirme el ministerio,"
+        },
+        {
+          "numero": "13",
+          "verso": "a mí, que antes era blasfemo, perseguidor e insolente. Pero alcancé misericordia porque actué por ignorancia cuando no tenía fe."
+        },
+        {
+          "numero": "14",
+          "verso": "Y sobreabundó en mí la gracia de nuestro Señor, junto con la fe y la caridad, en Cristo Jesús."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 16:1-2, 5, 7-8, 11",
+      "lecturaNombreNormalizado": "Sal16,1-2,5,7-8,11",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Mictam. De David. Guárdame, Dios mío, que me refugio en Ti."
+        },
+        {
+          "numero": "2",
+          "verso": "Yo digo al Señor: «Tú eres mi Señor. No tengo otro bien que Tú»."
+        },
+        {
+          "numero": "5",
+          "verso": "Señor, Tú eres el lote de mi heredad y de mi copa: Tú sostienes mi parte."
+        },
+        {
+          "numero": "7",
+          "verso": "Yo bendigo al Señor, que me aconseja; hasta de noche mi corazón me instruye."
+        },
+        {
+          "numero": "8",
+          "verso": "Pongo ante mí al Señor sin cesar; con Él a mi derecha, no vacilo."
+        },
+        {
+          "numero": "11",
+          "verso": "Me enseñas la senda de la vida, saciedad de gozo en tu presencia, dicha perpetua a tu derecha."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Lucas 6:39-42",
+      "lecturaNombreNormalizado": "Lc6,39-42",
+      "versos": [
+        {
+          "numero": "39",
+          "verso": "Les dijo también una parábola: —¿Acaso puede un ciego guiar a otro ciego? ¿No caerán los dos en el hoyo?"
+        },
+        {
+          "numero": "40",
+          "verso": "»No está el discípulo por encima del maestro; todo aquel que esté bien instruido podrá ser como su maestro."
+        },
+        {
+          "numero": "41",
+          "verso": "»¿Por qué te fijas en la mota del ojo de tu hermano y no reparas en la viga que hay en tu propio ojo?"
+        },
+        {
+          "numero": "42",
+          "verso": "¿Cómo puedes decir a tu hermano: «Hermano, deja que saque la mota que hay en tu ojo», no viendo tú mismo la viga que hay en el tuyo? Hipócrita: saca primero la viga de tu ojo, y entonces verás con claridad cómo sacar la mota del ojo de tu hermano."
+        }
+      ]
+    }
+  ]
+}

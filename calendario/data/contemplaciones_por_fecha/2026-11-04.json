@@ -1,0 +1,107 @@
+{
+  "fecha": "2026-11-04",
+  "color": "blanco",
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Filipenses 2:12-18",
+      "lecturaNombreNormalizado": "Flp2,12-18",
+      "versos": [
+        {
+          "numero": "12",
+          "verso": "Por tanto, queridísimos míos, así como siempre habéis obedecido, no sólo en mi presencia, sino también mucho más ahora en mi ausencia, trabajad por vuestra salvación con temor y temblor;"
+        },
+        {
+          "numero": "13",
+          "verso": "porque Dios es quien obra en vosotros el querer y el actuar conforme a su beneplácito."
+        },
+        {
+          "numero": "14",
+          "verso": "Hacedlo todo sin murmuraciones ni discusiones,"
+        },
+        {
+          "numero": "15",
+          "verso": "para que lleguéis a ser irreprochables y sencillos, hijos de Dios sin tacha en medio de una generación depravada y perversa, en la cual brilláis como luceros en el mundo"
+        },
+        {
+          "numero": "16",
+          "verso": "al poner en alto la palabra de vida, para gloria mía en el día de Cristo, porque no habré corrido en vano ni en vano habré trabajado."
+        },
+        {
+          "numero": "17",
+          "verso": "Pues, aunque sea derramada mi sangre sobre el sacrificio y ofrenda de vuestra fe, me alegro y me congratulo con todos vosotros;"
+        },
+        {
+          "numero": "18",
+          "verso": "por la misma causa alegraos también vosotros y congratulaos conmigo."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo Responsorial",
+      "lecturaNombre": "Salmo 27:1, 4, 13-14",
+      "lecturaNombreNormalizado": "Sal27,1,4,13-14",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "De David. El Señor es mi luz y mi salvación:\n¿a quién temeré?\nEl Señor es el refugio de mi vida:\n¿de quién tendré miedo?"
+        },
+        {
+          "numero": "4",
+          "verso": "Una cosa pido al Señor, ésta sólo busco:\nhabitar en la Casa del Señor\ntodos los días de mi vida,\npara gozar de las delicias del Señor\ny contemplar su Templo."
+        },
+        {
+          "numero": "13",
+          "verso": "Seguro estoy de ver la bondad del Señor en la tierra de los vivos."
+        },
+        {
+          "numero": "14",
+          "verso": "Espera en el Señor, sé recio, que se reanime tu corazón.\n¡Espera en el Señor!"
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Lucas 14:25-33",
+      "lecturaNombreNormalizado": "Lc14,25-33",
+      "versos": [
+        {
+          "numero": "25",
+          "verso": "Iba con él mucha gente, y se volvió hacia ellos y les dijo:"
+        },
+        {
+          "numero": "26",
+          "verso": "—Si alguno viene a mí y no odia a su padre y a su madre y a su mujer y a sus hijos y a sus hermanos y a sus hermanas, hasta su propia vida, no puede ser mi discípulo."
+        },
+        {
+          "numero": "27",
+          "verso": "Y el que no carga con su cruz y viene detrás de mí, no puede ser mi discípulo."
+        },
+        {
+          "numero": "28",
+          "verso": "»Porque, ¿quién de vosotros, al querer edificar una torre, no se sienta primero a calcular los gastos a ver si tiene para acabarla?"
+        },
+        {
+          "numero": "29",
+          "verso": "No sea que, después de poner los cimientos y no poder acabar, todos los que lo vean empiecen a burlarse de él,"
+        },
+        {
+          "numero": "30",
+          "verso": "y digan: «Este hombre comenzó a edificar y no pudo terminar»."
+        },
+        {
+          "numero": "31",
+          "verso": "¿O qué rey, que sale a luchar contra otro rey, no se sienta antes a deliberar si puede enfrentarse con diez mil hombres al que viene contra él con veinte mil?"
+        },
+        {
+          "numero": "32",
+          "verso": "Y si no, cuando todavía está lejos, envía una embajada para pedir condiciones de paz."
+        },
+        {
+          "numero": "33",
+          "verso": "Así pues, cualquiera de vosotros que no renuncie a todos sus bienes no puede ser mi discípulo."
+        }
+      ]
+    }
+  ]
+}

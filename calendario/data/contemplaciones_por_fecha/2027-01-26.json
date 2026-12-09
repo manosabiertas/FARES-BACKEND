@@ -1,0 +1,159 @@
+{
+  "fecha": "2027-01-26",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "2 Timoteo 1:1-8",
+      "lecturaNombreNormalizado": "2Timoteo1,1-8",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Pablo, apóstol de Cristo Jesús por voluntad de Dios para anunciar la vida prometida que hay en Cristo Jesús,"
+        },
+        {
+          "numero": "2",
+          "verso": "a Timoteo, mi querido hijo: gracia, misericordia y paz de parte de Dios Padre y de Cristo Jesús, Señor nuestro."
+        },
+        {
+          "numero": "3",
+          "verso": "Doy gracias a Dios, a quien sirvo, como mis antepasados, con una conciencia pura, porque continuamente te tengo presente en mis oraciones noche y día."
+        },
+        {
+          "numero": "4",
+          "verso": "Al acordarme de tus lágrimas estoy deseando verte para llenarme de alegría."
+        },
+        {
+          "numero": "5",
+          "verso": "Me viene a la memoria tu fe sincera, que arraigó primero en tu abuela Loide y en tu madre Eunice, y estoy seguro de que también en ti."
+        },
+        {
+          "numero": "6",
+          "verso": "Por esta razón, te recuerdo que tienes que reavivar el don de Dios que recibiste por la imposición de mis manos,"
+        },
+        {
+          "numero": "7",
+          "verso": "porque Dios no nos dio un espíritu de timidez, sino de fortaleza, caridad y templanza."
+        },
+        {
+          "numero": "8",
+          "verso": "Así pues, no te avergüences del testimonio de nuestro Señor, ni de mí, su prisionero; al contrario, comparte conmigo los sufrimientos por el Evangelio con fortaleza de Dios,"
+        },
+        {
+          "numero": "1",
+          "verso": "Pablo, siervo de Dios, apóstol de Jesucristo en favor de la fe de los elegidos de Dios y del conocimiento de la verdad que es conforme a la piedad,"
+        },
+        {
+          "numero": "2",
+          "verso": "basada en la esperanza de la vida eterna, que ha prometido desde toda la eternidad el que no miente, Dios,"
+        },
+        {
+          "numero": "3",
+          "verso": "y que en el tiempo oportuno ha manifestado su palabra mediante la predicación que me ha sido confiada, por mandato de Dios nuestro Salvador, a Tito,"
+        },
+        {
+          "numero": "4",
+          "verso": "verdadero hijo en la fe que nos es común: gracia y paz de parte de Dios Padre y de Cristo Jesús, nuestro Salvador."
+        },
+        {
+          "numero": "5",
+          "verso": "El motivo de haberte dejado en Creta es que pongas en orden las cosas que aún lo requieren y constituyas presbíteros en cada ciudad, conforme a las instrucciones que te di:"
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 96:1-3, 7-8, 10",
+      "lecturaNombreNormalizado": "Sal96,1-3,7-8,10",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Cantad al Señor un cántico nuevo, cantad al Señor, la tierra entera."
+        },
+        {
+          "numero": "2",
+          "verso": "Cantad al Señor, bendecid su Nombre, anunciad, día tras día, su salvación."
+        },
+        {
+          "numero": "3",
+          "verso": "Proclamad su gloria a las naciones, sus maravillas a todos los pueblos."
+        },
+        {
+          "numero": "7",
+          "verso": "Rendid al Señor, familias de los pueblos, rendid al Señor gloria y poder."
+        },
+        {
+          "numero": "8",
+          "verso": "Rendid al Señor la gloria de su Nombre. Llevad ofrendas, entrad en sus atrios."
+        },
+        {
+          "numero": "10",
+          "verso": "Decid a las naciones: «El Señor reina. Él afianza el orbe, y no vacilará. Él juzga a los pueblos con rectitud»."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Marcos 3:31-35",
+      "lecturaNombreNormalizado": "Mc3,31-35",
+      "versos": [
+        {
+          "numero": "31",
+          "verso": "Vinieron su madre y sus hermanos y, quedándose fuera, enviaron a llamarlo."
+        },
+        {
+          "numero": "32",
+          "verso": "Y estaba sentada a su alrededor una muchedumbre, y le dicen: —Mira, tu madre, tus hermanos y tus hermanas te buscan fuera."
+        },
+        {
+          "numero": "33",
+          "verso": "Y, en respuesta, les dice: —¿Quién es mi madre y quiénes mis hermanos?"
+        },
+        {
+          "numero": "34",
+          "verso": "Y mirando a los que estaban sentados a su alrededor, dice: —Éstos son mi madre y mis hermanos:"
+        },
+        {
+          "numero": "35",
+          "verso": "quien hace la voluntad de Dios, ése es mi hermano y mi hermana y mi madre."
+        },
+        {
+          "numero": "1",
+          "verso": "Después de esto designó el Señor a otros setenta y dos, y los envió de dos en dos delante de él a toda ciudad y lugar adonde él había de ir."
+        },
+        {
+          "numero": "2",
+          "verso": "Y les decía: —La mies es mucha, pero los obreros pocos. Rogad, por tanto, al señor de la mies que envíe obreros a su mies."
+        },
+        {
+          "numero": "3",
+          "verso": "Id: mirad que yo os envío como corderos en medio de lobos."
+        },
+        {
+          "numero": "4",
+          "verso": "No llevéis bolsa ni alforja ni sandalias, y no saludéis a nadie por el camino."
+        },
+        {
+          "numero": "5",
+          "verso": "En la casa en que entréis decid primero: «Paz a esta casa»."
+        },
+        {
+          "numero": "6",
+          "verso": "Y si allí hubiera algún hijo de la paz, descansará sobre él vuestra paz; de lo contrario, retornará a vosotros."
+        },
+        {
+          "numero": "7",
+          "verso": "Permaneced en la misma casa comiendo y bebiendo de lo que tengan, porque el que trabaja merece su salario. No vayáis de casa en casa."
+        },
+        {
+          "numero": "8",
+          "verso": "Y en la ciudad donde entréis y os reciban, comed lo que os pongan;"
+        },
+        {
+          "numero": "9",
+          "verso": "curad a los enfermos que haya en ella y decidles: «El Reino de Dios está cerca de vosotros»."
+        }
+      ]
+    }
+  ]
+}

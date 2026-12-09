@@ -1,0 +1,115 @@
+{
+  "fecha": "2026-11-10",
+  "color": "blanco",
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Tito 2:1-8, 11-14",
+      "lecturaNombreNormalizado": "Tit2,1-8,11-14",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Tú, en cambio, habla de lo que está de acuerdo con la sana doctrina."
+        },
+        {
+          "numero": "2",
+          "verso": "Que los ancianos sean sobrios, dignos, prudentes, fuertes en la fe, en la caridad y en la paciencia."
+        },
+        {
+          "numero": "3",
+          "verso": "Que las ancianas, asimismo, se comporten como corresponde a los santos; que no sean ni calumniadoras ni estén dominadas por el vicio del vino, que sean maestras del bien,"
+        },
+        {
+          "numero": "4",
+          "verso": "para que enseñen a las más jóvenes a amar a sus maridos y a sus hijos,"
+        },
+        {
+          "numero": "5",
+          "verso": "a ser prudentes, castas, buenas amas de casa, sujetas a sus maridos, para que no sea ultrajada la palabra de Dios."
+        },
+        {
+          "numero": "6",
+          "verso": "Del mismo modo, a los más jóvenes exhórtales a ser prudentes,"
+        },
+        {
+          "numero": "7",
+          "verso": "mostrándote tú mismo como modelo de buenas obras en todo: pureza de doctrina, dignidad,"
+        },
+        {
+          "numero": "8",
+          "verso": "predicación sana e intachable, para que el adversario se avergüence al no tener nada malo que decir de nosotros."
+        },
+        {
+          "numero": "11",
+          "verso": "Pues se ha manifestado la gracia de Dios, portadora de salvación para todos los hombres,"
+        },
+        {
+          "numero": "12",
+          "verso": "educándonos para que renunciemos a la impiedad y a las concupiscencias mundanas, y vivamos con prudencia, justicia y piedad en este mundo,"
+        },
+        {
+          "numero": "13",
+          "verso": "aguardando la esperanza bienaventurada y la manifestación de la gloria del gran Dios y Salvador nuestro, Jesucristo,"
+        },
+        {
+          "numero": "14",
+          "verso": "que se entregó a sí mismo por nosotros para redimirnos de toda iniquidad, y para purificar para sí un pueblo escogido, celoso por hacer el bien."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo Responsorial",
+      "lecturaNombre": "Salmo 37:3-4, 18, 23, 27, 29",
+      "lecturaNombreNormalizado": "Sal37,3-4,18,23,27,29",
+      "versos": [
+        {
+          "numero": "3",
+          "verso": "(Bet) Confía en el Señor y haz el bien; habita tu tierra y guarda la fidelidad."
+        },
+        {
+          "numero": "4",
+          "verso": "Pon tu delicia en el Señor, y te concederá los deseos de tu corazón."
+        },
+        {
+          "numero": "18",
+          "verso": "(Yod) El Señor conoce los días de los íntegros, su heredad durará por siempre;"
+        },
+        {
+          "numero": "23",
+          "verso": "(Mem) El Señor afianza los pasos del hombre y se complace en su conducta."
+        },
+        {
+          "numero": "27",
+          "verso": "(Sámek) Aléjate del mal y obra el bien, y tendrás una morada para siempre;"
+        },
+        {
+          "numero": "29",
+          "verso": "Los justos heredarán la tierra y habitarán en ella eternamente."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Lucas 17:7-10",
+      "lecturaNombreNormalizado": "Lc17,7-10",
+      "versos": [
+        {
+          "numero": "7",
+          "verso": "»Si uno de vosotros tiene un siervo en la labranza o con el ganado y regresa del campo, ¿acaso le dice: «Entra enseguida y siéntate a la mesa?»"
+        },
+        {
+          "numero": "8",
+          "verso": "Por el contrario, ¿no le dirá más bien: «Prepárame la cena y disponte a servirme mientras como y bebo, que después comerás y beberás tú?»"
+        },
+        {
+          "numero": "9",
+          "verso": "¿Es que tiene que agradecerle al siervo el que haya hecho lo que se le había mandado?"
+        },
+        {
+          "numero": "10",
+          "verso": "Pues igual vosotros, cuando hayáis hecho todo lo que se os ha mandado, decid: «Somos unos siervos inútiles; no hemos hecho más que lo que teníamos que hacer»."
+        }
+      ]
+    }
+  ]
+}

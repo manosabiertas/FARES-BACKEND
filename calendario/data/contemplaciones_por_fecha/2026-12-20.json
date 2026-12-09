@@ -1,0 +1,170 @@
+{
+  "fecha": "2026-12-20",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "2 Samuel 7:1-5, 8-12, 14, 16",
+      "lecturaNombreNormalizado": "2Samuel7,1-5,8-12,14,16",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Cuando el rey se estableció en su casa y el Señor le concedió la paz con los enemigos de alrededor,"
+        },
+        {
+          "numero": "2",
+          "verso": "dijo el rey al profeta Natán: —Mira, yo habito en una casa de cedro, mientras que el arca del Señor habita en una tienda de lona."
+        },
+        {
+          "numero": "3",
+          "verso": "Natán respondió al rey: —Vete y haz lo que te dicta el corazón, porque el Señor está contigo."
+        },
+        {
+          "numero": "4",
+          "verso": "Pero esa misma noche la palabra del Señor llegó sobre Natán en estos términos:"
+        },
+        {
+          "numero": "5",
+          "verso": "—Vete y dile a mi siervo David: «Así dice el Señor: “¿Eres tú el que va a edificar una casa para que Yo habite en ella?"
+        },
+        {
+          "numero": "8",
+          "verso": "»Y ahora así dirás a mi siervo David: «Así dice el Señor de los ejércitos: “Yo te he tomado del aprisco, de detrás del rebaño para que seas príncipe sobre mi pueblo Israel;"
+        },
+        {
+          "numero": "9",
+          "verso": "he estado contigo en todas tus andanzas, he eliminado a todos tus enemigos ante ti y he hecho tu nombre grande entre los grandes de la tierra."
+        },
+        {
+          "numero": "10",
+          "verso": "Asignaré un lugar para mi pueblo Israel y lo plantaré para que habite allí y nadie le moleste; los malvados no volverán a oprimirlo como antes,"
+        },
+        {
+          "numero": "11",
+          "verso": "cuando constituí jueces sobre mi pueblo Israel. Te concederé la paz con todos tus enemigos. El Señor te anuncia que Él te edificará una casa."
+        },
+        {
+          "numero": "12",
+          "verso": "Cuando hayas completado los días de tu vida y descanses con tus padres, suscitaré después de ti un linaje salido de tus entrañas y consolidaré su reino."
+        },
+        {
+          "numero": "14",
+          "verso": "Yo seré para él un padre y él será para mí un hijo; si algo hace mal le castigaré con vara de hombres y con golpes humanos."
+        },
+        {
+          "numero": "16",
+          "verso": "tu casa y tu reino permanecerán para siempre en mi presencia y tu trono será firme también para siempre”»."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 89:2-5, 27, 29",
+      "lecturaNombreNormalizado": "Sal89,2-5,27,29",
+      "versos": [
+        {
+          "numero": "2",
+          "verso": "Las misericordias del Señor cantaré eternamente; de generación en generación anunciaré con mi boca tu fidelidad."
+        },
+        {
+          "numero": "3",
+          "verso": "Pues he dicho: «La misericordia está edificada para siempre; tu fidelidad está firme en los cielos»."
+        },
+        {
+          "numero": "4",
+          "verso": "«Una alianza sellé con mi elegido, juré a David, mi siervo:"
+        },
+        {
+          "numero": "5",
+          "verso": "“Afirmaré tu descendencia para siempre, construiré tu trono por todas las generaciones”». (Pausa)"
+        },
+        {
+          "numero": "27",
+          "verso": "Él me invocará: “Tú eres mi Padre, mi Dios, la Roca de mi salvación”."
+        },
+        {
+          "numero": "29",
+          "verso": "Le guardaré por siempre mi misericordia, mi alianza con él será firme."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "Romanos 16:25-27",
+      "lecturaNombreNormalizado": "Rom16,25-27",
+      "versos": [
+        {
+          "numero": "25",
+          "verso": "Al que tiene el poder de confirmaros según mi evangelio y la predicación de Jesucristo, según la revelación del misterio oculto por los siglos eternos,"
+        },
+        {
+          "numero": "26",
+          "verso": "pero ahora manifestado a través de las Escrituras proféticas conforme al designio del Dios eterno, dado a conocer a todas las gentes para la obediencia de la fe,"
+        },
+        {
+          "numero": "27",
+          "verso": "a Dios, el único sabio, a Él la gloria por medio de Jesucristo por los siglos de los siglos. Amén."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Lucas 1:26-38",
+      "lecturaNombreNormalizado": "Lc1,26-38",
+      "versos": [
+        {
+          "numero": "26",
+          "verso": "En el sexto mes fue enviado el ángel Gabriel de parte de Dios a una ciudad de Galilea llamada Nazaret,"
+        },
+        {
+          "numero": "27",
+          "verso": "a una virgen desposada con un varón de nombre José, de la casa de David. El nombre de la virgen era María."
+        },
+        {
+          "numero": "28",
+          "verso": "Y entró donde ella estaba y le dijo: —Dios te salve, llena de gracia, el Señor es contigo."
+        },
+        {
+          "numero": "29",
+          "verso": "Ella se turbó al oír estas palabras, y consideraba qué podía significar este saludo."
+        },
+        {
+          "numero": "30",
+          "verso": "Y el ángel le dijo: —No temas, María, porque has hallado gracia delante de Dios:"
+        },
+        {
+          "numero": "31",
+          "verso": "concebirás en tu seno y darás a luz un hijo, y le pondrás por nombre Jesús."
+        },
+        {
+          "numero": "32",
+          "verso": "Será grande y será llamado Hijo del Altísimo; el Señor Dios le dará el trono de David, su padre,"
+        },
+        {
+          "numero": "33",
+          "verso": "reinará eternamente sobre la casa de Jacob y su Reino no tendrá fin."
+        },
+        {
+          "numero": "34",
+          "verso": "María le dijo al ángel: —¿De qué modo se hará esto, pues no conozco varón?"
+        },
+        {
+          "numero": "35",
+          "verso": "Respondió el ángel y le dijo: —El Espíritu Santo descenderá sobre ti, y el poder del Altísimo te cubrirá con su sombra; por eso, el que nacerá Santo será llamado Hijo de Dios."
+        },
+        {
+          "numero": "36",
+          "verso": "Y ahí tienes a Isabel, tu pariente, que en su ancianidad ha concebido también un hijo, y la que llamaban estéril está ya en el sexto mes,"
+        },
+        {
+          "numero": "37",
+          "verso": "porque para Dios no hay nada imposible."
+        },
+        {
+          "numero": "38",
+          "verso": "Dijo entonces María: —He aquí la esclava del Señor, hágase en mí según tu palabra. Y el ángel se retiró de su presencia."
+        }
+      ]
+    }
+  ]
+}

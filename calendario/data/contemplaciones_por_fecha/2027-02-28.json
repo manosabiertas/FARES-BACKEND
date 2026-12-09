@@ -1,0 +1,230 @@
+{
+  "fecha": "2027-02-28",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Éxodo 20:1-17",
+      "lecturaNombreNormalizado": "Ex20,1-17",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Entonces Dios pronunció todas estas palabras, diciendo:"
+        },
+        {
+          "numero": "2",
+          "verso": "—Yo soy el Señor, tu Dios, que te ha sacado del país de Egipto, de la casa de la esclavitud."
+        },
+        {
+          "numero": "3",
+          "verso": "»No tendrás otro dios fuera de mí."
+        },
+        {
+          "numero": "4",
+          "verso": "»No te harás escultura ni imagen, ni de lo que hay arriba en el cielo, ni de lo que hay abajo en la tierra, ni de lo que hay en las aguas por debajo de la tierra."
+        },
+        {
+          "numero": "5",
+          "verso": "No te postrarás ante ellos ni les darás culto, porque yo, el Señor, tu Dios, soy un Dios celoso que castigo la culpa de los padres en los hijos hasta la tercera y la cuarta generación de aquellos que me odian;"
+        },
+        {
+          "numero": "6",
+          "verso": "pero tengo misericordia por mil generaciones con los que me aman y guardan mis mandamientos."
+        },
+        {
+          "numero": "7",
+          "verso": "»No tomarás el nombre del Señor, tu Dios, en vano, pues el Señor no dejará impune al que tome su nombre en vano."
+        },
+        {
+          "numero": "8",
+          "verso": "»Recuerda el día del sábado, para santificarlo."
+        },
+        {
+          "numero": "9",
+          "verso": "Durante seis días trabajarás y harás tus tareas."
+        },
+        {
+          "numero": "10",
+          "verso": "Pero el día séptimo es sábado, en honor del Señor, tu Dios. No harás en él trabajo alguno, ni tú ni tu hijo, ni tu hija, ni tu siervo, ni tu sierva, ni tu ganado, ni el extranjero que habita junto a ti."
+        },
+        {
+          "numero": "11",
+          "verso": "Pues el Señor en seis días hizo el cielo y la tierra, el mar y todo lo que contiene, pero el día séptimo descansó. Por eso el Señor bendijo el día del sábado y lo santificó."
+        },
+        {
+          "numero": "12",
+          "verso": "»Honra a tu padre y a tu madre para que se prolonguen tus días sobre la tierra que el Señor, tu Dios, te da."
+        },
+        {
+          "numero": "13",
+          "verso": "»No matarás."
+        },
+        {
+          "numero": "14",
+          "verso": "»No cometerás adulterio."
+        },
+        {
+          "numero": "15",
+          "verso": "»No robarás."
+        },
+        {
+          "numero": "16",
+          "verso": "»No darás falso testimonio contra tu prójimo."
+        },
+        {
+          "numero": "17",
+          "verso": "»No codiciarás los bienes de tu prójimo; ni codiciarás la mujer de tu prójimo, ni su esclavo ni su esclava, ni su buey, ni su asno ni nada de lo que pertenezca a tu prójimo."
+        },
+        {
+          "numero": "1",
+          "verso": "Entonces Dios pronunció todas estas palabras, diciendo:"
+        },
+        {
+          "numero": "2",
+          "verso": "—Yo soy el Señor, tu Dios, que te ha sacado del país de Egipto, de la casa de la esclavitud."
+        },
+        {
+          "numero": "3",
+          "verso": "»No tendrás otro dios fuera de mí."
+        },
+        {
+          "numero": "7",
+          "verso": "»No tomarás el nombre del Señor, tu Dios, en vano, pues el Señor no dejará impune al que tome su nombre en vano."
+        },
+        {
+          "numero": "8",
+          "verso": "»Recuerda el día del sábado, para santificarlo."
+        },
+        {
+          "numero": "12",
+          "verso": "»Honra a tu padre y a tu madre para que se prolonguen tus días sobre la tierra que el Señor, tu Dios, te da."
+        },
+        {
+          "numero": "13",
+          "verso": "»No matarás."
+        },
+        {
+          "numero": "14",
+          "verso": "»No cometerás adulterio."
+        },
+        {
+          "numero": "15",
+          "verso": "»No robarás."
+        },
+        {
+          "numero": "16",
+          "verso": "»No darás falso testimonio contra tu prójimo."
+        },
+        {
+          "numero": "17",
+          "verso": "»No codiciarás los bienes de tu prójimo; ni codiciarás la mujer de tu prójimo, ni su esclavo ni su esclava, ni su buey, ni su asno ni nada de lo que pertenezca a tu prójimo."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 19:8-11",
+      "lecturaNombreNormalizado": "Sal19,8-11",
+      "versos": [
+        {
+          "numero": "8",
+          "verso": "La Ley del Señor es perfecta; reconforta el alma. El mandato del Señor es firme, instruye al sencillo."
+        },
+        {
+          "numero": "9",
+          "verso": "Los preceptos del Señor son rectos, alegran el corazón. Los mandamientos del Señor son puros, dan luz a los ojos."
+        },
+        {
+          "numero": "10",
+          "verso": "El temor del Señor es limpio, dura por siempre. Los juicios del Señor son veraces, son enteramente justos,"
+        },
+        {
+          "numero": "11",
+          "verso": "más preciosos que el oro, que el oro más fino, más dulces que la miel que destila el panal."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "1 Corintios 1:22-25",
+      "lecturaNombreNormalizado": "1Corintios1,22-25",
+      "versos": [
+        {
+          "numero": "22",
+          "verso": "Porque los judíos piden signos, los griegos buscan sabiduría;"
+        },
+        {
+          "numero": "23",
+          "verso": "nosotros en cambio predicamos a Cristo crucificado, escándalo para los judíos, necedad para los gentiles;"
+        },
+        {
+          "numero": "24",
+          "verso": "pero para los llamados, judíos y griegos, predicamos a Cristo, fuerza de Dios y sabiduría de Dios."
+        },
+        {
+          "numero": "25",
+          "verso": "Porque lo necio de Dios es más sabio que los hombres, y lo débil de Dios es más fuerte que los hombres."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Juan 2:13-25",
+      "lecturaNombreNormalizado": "Jn2,13-25",
+      "versos": [
+        {
+          "numero": "13",
+          "verso": "Pronto iba a ser la Pascua de los judíos y Jesús subió a Jerusalén."
+        },
+        {
+          "numero": "14",
+          "verso": "Encontró en el Templo a los vendedores de bueyes, ovejas y palomas, y a los cambistas en sus puestos."
+        },
+        {
+          "numero": "15",
+          "verso": "Con unas cuerdas hizo un látigo y arrojó a todos del Templo, con las ovejas y los bueyes; tiró las monedas de los cambistas y volcó las mesas."
+        },
+        {
+          "numero": "16",
+          "verso": "Y les dijo a los que vendían palomas: —Quitad esto de aquí: no hagáis de la casa de mi Padre un mercado."
+        },
+        {
+          "numero": "17",
+          "verso": "Recordaron sus discípulos que está escrito: El celo de tu casa me consume."
+        },
+        {
+          "numero": "18",
+          "verso": "Entonces los judíos replicaron: —¿Qué signo nos das para hacer esto?"
+        },
+        {
+          "numero": "19",
+          "verso": "Jesús respondió: —Destruid este Templo y en tres días lo levantaré."
+        },
+        {
+          "numero": "20",
+          "verso": "Los judíos contestaron: —¿En cuarenta y seis años ha sido construido este Templo, y tú lo vas a levantar en tres días?"
+        },
+        {
+          "numero": "21",
+          "verso": "Pero él se refería al Templo de su cuerpo."
+        },
+        {
+          "numero": "22",
+          "verso": "Cuando resucitó de entre los muertos, recordaron sus discípulos que él había dicho esto, y creyeron en la Escritura y en las palabras que había pronunciado Jesús."
+        },
+        {
+          "numero": "23",
+          "verso": "Mientras estaba en Jerusalén durante la fiesta de la Pascua, muchos creyeron en su nombre al ver los signos que hacía."
+        },
+        {
+          "numero": "24",
+          "verso": "Pero Jesús no se fiaba de ellos, porque los conocía a todos,"
+        },
+        {
+          "numero": "25",
+          "verso": "y no necesitaba que nadie le diera testimonio acerca de hombre alguno, porque conocía el interior de cada hombre."
+        }
+      ]
+    }
+  ]
+}

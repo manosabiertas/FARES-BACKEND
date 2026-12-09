@@ -1,0 +1,154 @@
+{
+  "fecha": "2027-01-17",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "1 Samuel 3:3-10, 19",
+      "lecturaNombreNormalizado": "1Samuel3,3-10,19",
+      "versos": [
+        {
+          "numero": "3",
+          "verso": "la lámpara de Dios todavía no se había apagado y Samuel estaba acostado en el Santuario del Señor donde estaba el arca de Dios."
+        },
+        {
+          "numero": "4",
+          "verso": "Entonces el Señor le llamó: —¡Samuel, Samuel! Él respondió: —Aquí estoy."
+        },
+        {
+          "numero": "5",
+          "verso": "Y corrió hasta Elí y le dijo: —Aquí estoy porque me has llamado. Pero Elí le respondió: —No te he llamado. Vuelve a acostarte. Y fue a acostarse."
+        },
+        {
+          "numero": "6",
+          "verso": "El Señor lo llamó de nuevo: —¡Samuel! Se levantó, fue hasta Elí y le dijo: —Aquí estoy porque me has llamado. Pero Elí contestó: —No te he llamado, hijo mío. Vuelve a acostarte"
+        },
+        {
+          "numero": "7",
+          "verso": "—Samuel todavía no reconocía al Señor, pues aún no se le había revelado la palabra del Señor."
+        },
+        {
+          "numero": "8",
+          "verso": "Volvió a llamar el Señor por tercera vez a Samuel. Él se levantó, fue hasta Elí y le dijo: —Aquí estoy porque me has llamado. Comprendió entonces Elí que era el Señor quien llamaba al joven,"
+        },
+        {
+          "numero": "9",
+          "verso": "y le dijo: —Vuelve a acostarte y si te llaman dirás: «Habla, Señor, que tu siervo escucha». Samuel se fue y se acostó en su aposento."
+        },
+        {
+          "numero": "10",
+          "verso": "Vino el Señor, se presentó y le llamó como otras veces: —¡Samuel, Samuel! Respondió Samuel: —Habla, que tu siervo escucha."
+        },
+        {
+          "numero": "19",
+          "verso": "Samuel crecía y el Señor estaba con él; ninguna de sus palabras cayó en vacío."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 40:2, 4, 7-10",
+      "lecturaNombreNormalizado": "Sal40,2,4,7-10",
+      "versos": [
+        {
+          "numero": "2",
+          "verso": "Esperaba confiadamente en el Señor; Él se inclinó a mí y escuchó mi clamor."
+        },
+        {
+          "numero": "4",
+          "verso": "Ha puesto en mi boca un cántico nuevo, una alabanza a nuestro Dios. Muchos, al verlo, temerán y esperarán en el Señor."
+        },
+        {
+          "numero": "7",
+          "verso": "No quisiste sacrificio ni ofrenda, pero me abriste el oído. No pediste holocausto ni sacrificio de expiación;"
+        },
+        {
+          "numero": "8",
+          "verso": "entonces dije: «Aquí estoy —como está escrito acerca de mí en el Libro—"
+        },
+        {
+          "numero": "9",
+          "verso": "para hacer tu voluntad, Dios mío». Ése es mi querer, pues llevo tu Ley dentro de mí."
+        },
+        {
+          "numero": "10",
+          "verso": "He anunciado la justicia en la gran asamblea; no he cerrado mis labios, Señor, Tú lo sabes bien."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "1 Corintios 6:13-15, 17-20",
+      "lecturaNombreNormalizado": "1Corintios6,13-15,17-20",
+      "versos": [
+        {
+          "numero": "13",
+          "verso": "«La comida para el vientre, y el vientre para la comida». Pero Dios destruirá lo uno y lo otro. Por otra parte, el cuerpo no es para la fornicación sino para el Señor, y el Señor para el cuerpo."
+        },
+        {
+          "numero": "14",
+          "verso": "Y Dios, que resucitó al Señor, también nos resucitará a nosotros por su poder."
+        },
+        {
+          "numero": "15",
+          "verso": "¿No sabéis que vuestros cuerpos son miembros de Cristo? ¿Voy, entonces, a tomar los miembros de Cristo para hacerlos miembros de una meretriz? ¡De ninguna manera!"
+        },
+        {
+          "numero": "17",
+          "verso": "En cambio, el que se une al Señor se hace un solo espíritu con él."
+        },
+        {
+          "numero": "18",
+          "verso": "Huid de la fornicación. Todo pecado que un hombre comete queda fuera de su cuerpo; pero el que fornica peca contra su propio cuerpo."
+        },
+        {
+          "numero": "19",
+          "verso": "¿O no sabéis que vuestro cuerpo es templo del Espíritu Santo, que está en vosotros y habéis recibido de Dios, y que no os pertenecéis?"
+        },
+        {
+          "numero": "20",
+          "verso": "Habéis sido comprados mediante un precio. Glorificad, por tanto, a Dios en vuestro cuerpo."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Juan 1:35-42",
+      "lecturaNombreNormalizado": "Jn1,35-42",
+      "versos": [
+        {
+          "numero": "35",
+          "verso": "Al día siguiente estaban allí de nuevo Juan y dos de sus discípulos"
+        },
+        {
+          "numero": "36",
+          "verso": "y, fijándose en Jesús que pasaba, dijo: —Éste es el Cordero de Dios."
+        },
+        {
+          "numero": "37",
+          "verso": "Los dos discípulos, al oírle hablar así, siguieron a Jesús."
+        },
+        {
+          "numero": "38",
+          "verso": "Se volvió Jesús y, viendo que le seguían, les preguntó: —¿Qué buscáis? Ellos le dijeron: —Rabbí —que significa: «Maestro»—, ¿dónde vives?"
+        },
+        {
+          "numero": "39",
+          "verso": "Les respondió: —Venid y veréis. Fueron y vieron dónde vivía, y se quedaron con él aquel día. Era más o menos la hora décima."
+        },
+        {
+          "numero": "40",
+          "verso": "Andrés, el hermano de Simón Pedro, era uno de los dos que habían oído a Juan y habían seguido a Jesús."
+        },
+        {
+          "numero": "41",
+          "verso": "Encontró primero a su hermano Simón y le dijo: —Hemos encontrado al Mesías —que significa: «Cristo»."
+        },
+        {
+          "numero": "42",
+          "verso": "Y lo llevó a Jesús. Jesús le miró y le dijo: —Tú eres Simón, el hijo de Juan; tú te llamarás Cefas —que significa: «Piedra»."
+        }
+      ]
+    }
+  ]
+}

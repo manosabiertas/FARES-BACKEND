@@ -1,0 +1,103 @@
+{
+  "fecha": "2026-11-06",
+  "color": "blanco",
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Filipenses 3:17--4:1",
+      "lecturaNombreNormalizado": "Flp3,17--4,1",
+      "versos": [
+        {
+          "numero": "17",
+          "verso": "Hermanos, sed imitadores míos y fijaos en los que caminan según el modelo que tenéis en nosotros."
+        },
+        {
+          "numero": "18",
+          "verso": "Porque muchos —esos de quienes con frecuencia os hablaba y os hablo ahora llorando— se comportan como enemigos de la cruz de Cristo:"
+        },
+        {
+          "numero": "19",
+          "verso": "su fin es la perdición, su dios el vientre, y su gloria la propia vergüenza, porque ponen el corazón en las cosas terrenas."
+        },
+        {
+          "numero": "20",
+          "verso": "Pero nosotros somos ciudadanos del cielo, de donde también esperamos al Salvador, al Señor Jesucristo,"
+        },
+        {
+          "numero": "21",
+          "verso": "el cual transformará nuestro cuerpo vil en un cuerpo glorioso como el suyo, en virtud del poder que tiene para someter a su dominio todas las cosas."
+        },
+        {
+          "numero": "1",
+          "verso": "Por tanto, hermanos míos muy queridos y añorados, mi gozo y mi corona, ¡permaneced así, queridísimos míos, firmes en el Señor!"
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo Responsorial",
+      "lecturaNombre": "Salmo 122:1-5",
+      "lecturaNombreNormalizado": "Sal122,1-5",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Canto de las subidas. De David. Qué alegría cuando me dijeron:\n«¡Vamos a la Casa del Señor!"
+        },
+        {
+          "numero": "2",
+          "verso": "Ya se han parado nuestros pies a tus puertas, Jerusalén»."
+        },
+        {
+          "numero": "3",
+          "verso": "Jerusalén, bien cimentada, ciudad sólida y unida."
+        },
+        {
+          "numero": "4",
+          "verso": "Allí suben las tribus, las tribus del Señor.\nEs un precepto de Israel,\npara alabar el Nombre del Señor."
+        },
+        {
+          "numero": "5",
+          "verso": "Pues allí está la sede de justicia, la sede de la casa de David."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Lucas 16:1-8",
+      "lecturaNombreNormalizado": "Lc16,1-8",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Decía también a los discípulos: —Había un hombre rico que tenía un administrador, al que acusaron ante el amo de malversar la hacienda."
+        },
+        {
+          "numero": "2",
+          "verso": "Le llamó y le dijo: «¿Qué es esto que oigo de ti? Dame cuentas de tu administración, porque ya no podrás seguir administrando»."
+        },
+        {
+          "numero": "3",
+          "verso": "Y dijo para sí el administrador: «¿Qué voy a hacer, ya que mi señor me quita la administración? Cavar no puedo; mendigar me da vergüenza."
+        },
+        {
+          "numero": "4",
+          "verso": "Ya sé lo que haré para que me reciban en sus casas cuando me despidan de la administración»."
+        },
+        {
+          "numero": "5",
+          "verso": "Y, convocando uno a uno a los deudores de su amo, le dijo al primero: «¿Cuánto debes a mi señor?»"
+        },
+        {
+          "numero": "6",
+          "verso": "Él respondió: «Cien medidas de aceite». Y le dijo: «Toma tu recibo; aprisa, siéntate y escribe cincuenta»."
+        },
+        {
+          "numero": "7",
+          "verso": "Después le dijo a otro: «¿Y tú cuánto debes?» Él respondió: «Cien cargas de trigo». Y le dijo: «Toma tu recibo y escribe ochenta»."
+        },
+        {
+          "numero": "8",
+          "verso": "El amo alabó al administrador infiel por haber actuado sagazmente; porque los hijos de este mundo son más sagaces en lo suyo que los hijos de la luz."
+        }
+      ]
+    }
+  ]
+}

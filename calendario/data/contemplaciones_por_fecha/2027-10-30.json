@@ -1,0 +1,111 @@
+{
+  "fecha": "2027-10-30",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Romanos 11:1-2, 11-12, 25-29",
+      "lecturaNombreNormalizado": "Rom11,1-2,11-12,25-29",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Entonces digo yo: ¿es que Dios rechazó a su pueblo? ¡De ninguna manera! Porque también yo soy israelita, del linaje de Abrahán, de la tribu de Benjamín."
+        },
+        {
+          "numero": "2",
+          "verso": "No ha rechazado Dios a su pueblo, al cual eligió de antemano. ¿Es que no sabéis lo que dice la Escritura en el episodio de Elías, cómo dirige a Dios sus quejas contra Israel:"
+        },
+        {
+          "numero": "11",
+          "verso": "Digo, pues: ¿es que tropezaron hasta caer definitivamente? ¡De ninguna manera! Al contrario, por su caída vino la salvación a los gentiles, para provocar su celo."
+        },
+        {
+          "numero": "12",
+          "verso": "Pues si su caída es riqueza del mundo, y su fracaso riqueza de los gentiles, ¡cuánto más lo será su plenitud!"
+        },
+        {
+          "numero": "25",
+          "verso": "Porque no quiero que ignoréis, hermanos, este misterio, para que no os consideréis sabios a vuestros ojos: que la ceguera de Israel fue parcial, hasta que entrara la plenitud de los gentiles,"
+        },
+        {
+          "numero": "26",
+          "verso": "y así todo Israel se salve, como está escrito: De Sión vendrá el libertador, apartará de Jacob las impiedades;"
+        },
+        {
+          "numero": "27",
+          "verso": "y ésta será mi alianza con ellos, cuando haya borrado yo sus pecados."
+        },
+        {
+          "numero": "28",
+          "verso": "Por lo que se refiere al Evangelio, han llegado a ser enemigos para vuestro bien; pero en cuanto a la elección, son amados por causa de sus padres."
+        },
+        {
+          "numero": "29",
+          "verso": "Porque los dones y la vocación de Dios son irrevocables."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 94:12-13, 14-15, 17-18",
+      "lecturaNombreNormalizado": "Sal94,12-13,14-15,17-18",
+      "versos": [
+        {
+          "numero": "12",
+          "verso": "Dichoso el hombre a quien Tú enseñas, Señor, al que le instruyes en tu Ley,"
+        },
+        {
+          "numero": "13",
+          "verso": "dándole descanso de los días aciagos, mientras para el impío se cava la fosa."
+        },
+        {
+          "numero": "14",
+          "verso": "Pues el Señor no rechaza a su pueblo, ni abandona su heredad;"
+        },
+        {
+          "numero": "15",
+          "verso": "hasta que la sentencia vuelva a ser justa, tras ella vayan todos los rectos de corazón."
+        },
+        {
+          "numero": "17",
+          "verso": "Si el Señor no fuese mi auxilio pronto en el silencio reposaría mi alma."
+        },
+        {
+          "numero": "18",
+          "verso": "Cuando pienso: «Mi pie vacila», tu misericordia, Señor, me sostiene."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Lucas 14:1, 7-11",
+      "lecturaNombreNormalizado": "Lc14,1,7-11",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Un sábado, entró él a comer en casa de uno de los principales fariseos y ellos le estaban observando."
+        },
+        {
+          "numero": "7",
+          "verso": "Les proponía a los invitados una parábola, al notar cómo iban eligiendo los primeros puestos:"
+        },
+        {
+          "numero": "8",
+          "verso": "—Cuando alguien te invite a una boda, no vayas a ponerte en el primer puesto, no sea que otro más distinguido que tú haya sido invitado por él"
+        },
+        {
+          "numero": "9",
+          "verso": "y, al llegar el que os invitó a ti y al otro, te diga: «Cédele el sitio a éste», y entonces empieces a buscar, lleno de vergüenza, el último lugar."
+        },
+        {
+          "numero": "10",
+          "verso": "Al contrario, cuando te inviten, ve a ocupar el último lugar, para que cuando llegue el que te invitó te diga: «Amigo, sube más arriba». Entonces quedarás muy honrado ante todos los comensales."
+        },
+        {
+          "numero": "11",
+          "verso": "Porque todo el que se ensalza será humillado, y el que se humilla será ensalzado."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "fecha": "2027-06-13",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Ezequiel 17:22-24",
+      "lecturaNombreNormalizado": "Ez17,22-24",
+      "versos": [
+        {
+          "numero": "22",
+          "verso": "»Esto dice el Señor Dios: «También Yo voy a llevarme la copa de un cedro elevado y la plantaré; arrancaré un renuevo del extremo de sus ramas y lo plantaré en un monte alto y eminente."
+        },
+        {
+          "numero": "23",
+          "verso": "Lo plantaré en el monte alto de Israel. Y echará ramas, dará fruto y llegará a ser un cedro magnífico. En él anidarán todas las aves, a la sombra de sus ramas pondrán sus nidos toda suerte de pájaros."
+        },
+        {
+          "numero": "24",
+          "verso": "Y todos los árboles del campo sabrán que Yo, el Señor, he humillado al árbol elevado y he enaltecido al humilde; he secado el leño verde y hecho florecer al seco. Yo, el Señor, lo digo y lo hago»."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 92:2-3, 13-16",
+      "lecturaNombreNormalizado": "Sal92,2-3,13-16",
+      "versos": [
+        {
+          "numero": "2",
+          "verso": "Es bueno dar gracias al Señor y entonar salmos a tu Nombre, ¡oh Altísimo!;"
+        },
+        {
+          "numero": "3",
+          "verso": "anunciar de mañana tu misericordia, y de noche tu fidelidad,"
+        },
+        {
+          "numero": "13",
+          "verso": "El justo florecerá como palmera, crecerá como cedro del Líbano."
+        },
+        {
+          "numero": "14",
+          "verso": "Plantados en la Casa del Señor, florecerán en los atrios de nuestro Dios."
+        },
+        {
+          "numero": "15",
+          "verso": "Aun en la vejez darán fruto, estarán exuberantes y lozanos,"
+        },
+        {
+          "numero": "16",
+          "verso": "anunciando que el Señor es recto. Él es mi Roca. En Él no hay injusticia."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "2 Corintios 5:6-10",
+      "lecturaNombreNormalizado": "2Corintios5,6-10",
+      "versos": [
+        {
+          "numero": "6",
+          "verso": "Por eso, siempre estamos llenos de buen ánimo, aun sabiendo que mientras moramos en el cuerpo, estamos en destierro lejos del Señor,"
+        },
+        {
+          "numero": "7",
+          "verso": "pues caminamos en la fe y no en la visión."
+        },
+        {
+          "numero": "8",
+          "verso": "Así pues, estamos llenos de buen ánimo y preferimos salirnos de este cuerpo y volver junto al Señor."
+        },
+        {
+          "numero": "9",
+          "verso": "Por eso, tanto ahora en el cuerpo como fuera de él, nos empeñamos en agradarle."
+        },
+        {
+          "numero": "10",
+          "verso": "Porque todos debemos comparecer ante el tribunal de Cristo, para que cada uno reciba conforme a lo bueno o malo que hizo durante su vida mortal."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Marcos 4:26-34",
+      "lecturaNombreNormalizado": "Mc4,26-34",
+      "versos": [
+        {
+          "numero": "26",
+          "verso": "Y decía: —El Reino de Dios es como un hombre que echa la semilla sobre la tierra,"
+        },
+        {
+          "numero": "27",
+          "verso": "y, duerma o vele, noche y día, la semilla brota y crece, sin que él sepa cómo."
+        },
+        {
+          "numero": "28",
+          "verso": "Porque la tierra produce fruto ella sola: primero hierba, después espiga y por fin trigo maduro en la espiga."
+        },
+        {
+          "numero": "29",
+          "verso": "Y en cuanto está a punto el fruto, enseguida mete la hoz, porque ha llegado la siega."
+        },
+        {
+          "numero": "30",
+          "verso": "Y decía: —¿A qué se parecerá el Reino de Dios?, o ¿con qué parábola lo compararemos?"
+        },
+        {
+          "numero": "31",
+          "verso": "Es como un grano de mostaza que, cuando se siembra en la tierra, es la más pequeña de todas las semillas que hay en la tierra;"
+        },
+        {
+          "numero": "32",
+          "verso": "pero, una vez sembrado, crece y llega a hacerse mayor que todas las hortalizas, y echa ramas grandes, hasta el punto de que los pájaros del cielo pueden anidar bajo su sombra."
+        },
+        {
+          "numero": "33",
+          "verso": "Y con muchas parábolas semejantes les anunciaba la palabra, conforme a lo que podían entender;"
+        },
+        {
+          "numero": "34",
+          "verso": "y no les solía hablar nada sin parábolas. Pero a solas, les explicaba todo a sus discípulos."
+        }
+      ]
+    }
+  ]
+}

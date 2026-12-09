@@ -1,0 +1,28 @@
+services:
+  # API FastAPI (docker compose up -d)
+  api:
+    build: .
+    image: fares-backend
+    # El .env se monta como archivo y lo carga python-dotenv (tiene valores
+    # multilínea, como el JSON de la service account, que compose no sabe leer).
+    volumes:
+      - ./.env:/app/.env:ro
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+
+  # Herramientas del calendario litúrgico (no se levanta con "up"):
+  #   docker compose run --rm calendario actualizar
+  calendario:
+    image: fares-backend
+    build: .
+    entrypoint: ["python", "-m", "calendario"]
+    command: ["estado"]
+    user: "${UID:-1000}:${GID:-1000}"
+    environment:
+      - TZ=America/Argentina/Buenos_Aires
+    volumes:
+      # Los datos descargados y el ids.json quedan en el proyecto (host)
+      - ./calendario/data:/app/calendario/data
+      - ./calendario/dist:/app/calendario/dist
+    profiles: ["herramientas"]

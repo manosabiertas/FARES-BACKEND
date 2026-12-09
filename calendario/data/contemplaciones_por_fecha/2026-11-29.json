@@ -1,0 +1,142 @@
+{
+  "fecha": "2026-11-29",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Isaías 63:16-17, 19; 64:2-7",
+      "lecturaNombreNormalizado": "Is63,16-17,19;64,2-7",
+      "versos": [
+        {
+          "numero": "16",
+          "verso": "¡Pero Tú eres nuestro Padre! Aunque Abrahán ya no nos conozca, e Israel nos ignore, ¡Tú, Señor, eres nuestro Padre, nuestro Redentor! Tu Nombre es eterno."
+        },
+        {
+          "numero": "17",
+          "verso": "¿Por qué, Señor, nos hiciste vagar fuera de tus caminos, y endureciste nuestro corazón para que no te temiésemos? ¡Vuélvete, por amor a tus siervos, a las tribus de tu heredad!"
+        },
+        {
+          "numero": "19",
+          "verso": "Somos como aquellos sobre los que nunca reinaste, como si tu Nombre no hubiera sido invocado sobre ellos. ¡Ojalá rasgaras los cielos y bajases! Ante ti se estremecerían las montañas."
+        },
+        {
+          "numero": "2",
+          "verso": "Cuando, haciendo prodigios que no aguardábamos, descendiste, los montes se estremecieron ante Ti."
+        },
+        {
+          "numero": "3",
+          "verso": "Nunca se oyó, ni oído escuchó, ni ojo vio a un Dios fuera de Ti, que haga tanto con quien espera en Él."
+        },
+        {
+          "numero": "4",
+          "verso": "Tú sales al encuentro de quien se goza en hacer justicia, de los que se acuerdan de tus caminos. Te airaste, y nosotros pecamos contra ellos por largo tiempo: ¿cómo podemos ser salvos?"
+        },
+        {
+          "numero": "5",
+          "verso": "Todos nosotros somos algo inmundo, todas nuestras justicias son como paños de menstruación. Todos estamos marchitos como hojarasca y nuestras iniquidades nos arrastran como el viento."
+        },
+        {
+          "numero": "6",
+          "verso": "No hay quien invoque tu Nombre, quien se levante para serte fiel, pues nos has escondido tu rostro y nos has dejado en mano de nuestras iniquidades."
+        },
+        {
+          "numero": "7",
+          "verso": "Pero ahora, Señor, Tú eres nuestro Padre; nosotros, el barro, Tú nuestro alfarero, y todos nosotros la obra de tus manos."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 80:2-3, 15-16, 18-19",
+      "lecturaNombreNormalizado": "Sal80,2-3,15-16,18-19",
+      "versos": [
+        {
+          "numero": "2",
+          "verso": "Pastor de Israel, inclina tu oído, Tú que guías a José como un rebaño, que estás sentado sobre los querubines, muestra tu esplendor"
+        },
+        {
+          "numero": "3",
+          "verso": "ante Efraím, Benjamín y Manasés, despierta tu fuerza y ven a salvarnos."
+        },
+        {
+          "numero": "15",
+          "verso": "¡Oh Dios de los ejércitos, vuélvete! Mira desde los cielos, fíjate, ven a visitar esta viña."
+        },
+        {
+          "numero": "16",
+          "verso": "Protégela, es la que tu diestra plantó, el hijo que te adoptaste:"
+        },
+        {
+          "numero": "18",
+          "verso": "Proteja tu mano al hombre de tu diestra, al hijo del hombre que adoptaste."
+        },
+        {
+          "numero": "19",
+          "verso": "No nos apartaremos más de Ti. Tú nos volverás a la vida, y nosotros invocaremos tu Nombre."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "1 Corintios 1:3-9",
+      "lecturaNombreNormalizado": "1Corintios1,3-9",
+      "versos": [
+        {
+          "numero": "3",
+          "verso": "gracia y paz a vosotros de parte de Dios, nuestro Padre, y del Señor Jesucristo."
+        },
+        {
+          "numero": "4",
+          "verso": "Doy continuamente gracias a mi Dios por vosotros, a causa de la gracia de Dios que os ha sido concedida en Cristo Jesús,"
+        },
+        {
+          "numero": "5",
+          "verso": "porque en él fuisteis enriquecidos en todo: en toda palabra y en toda ciencia,"
+        },
+        {
+          "numero": "6",
+          "verso": "de modo que el testimonio de Cristo se ha confirmado en vosotros,"
+        },
+        {
+          "numero": "7",
+          "verso": "y así no os falta ningún don, mientras esperáis la manifestación de nuestro Señor Jesucristo."
+        },
+        {
+          "numero": "8",
+          "verso": "Él os confirmará hasta el final, para que seáis hallados irreprochables el día de nuestro Señor Jesucristo."
+        },
+        {
+          "numero": "9",
+          "verso": "Fiel es Dios, por quien fuisteis llamados a la unión con su Hijo Jesucristo, Señor nuestro."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Marcos 13:33-37",
+      "lecturaNombreNormalizado": "Mc13,33-37",
+      "versos": [
+        {
+          "numero": "33",
+          "verso": "Estad atentos, velad: porque no sabéis cuándo será el momento."
+        },
+        {
+          "numero": "34",
+          "verso": "Es como un hombre que al marcharse de su tierra, y al dejar su casa y dar atribuciones a sus siervos, a cada uno su trabajo, ordenó también al portero que velase."
+        },
+        {
+          "numero": "35",
+          "verso": "Por eso: velad, porque no sabéis cuándo va a llegar el señor de la casa, si por la tarde, o a la medianoche, o al canto del gallo, o de madrugada;"
+        },
+        {
+          "numero": "36",
+          "verso": "no sea que, viniendo de repente, os encuentre dormidos."
+        },
+        {
+          "numero": "37",
+          "verso": "Lo que a vosotros os digo, a todos lo digo: ¡velad!"
+        }
+      ]
+    }
+  ]
+}

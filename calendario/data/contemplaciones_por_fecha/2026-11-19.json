@@ -1,0 +1,111 @@
+{
+  "fecha": "2026-11-19",
+  "color": "verde",
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Apocalipsis 5:1-10",
+      "lecturaNombreNormalizado": "Ap5,1-10",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "También vi en la mano derecha del que estaba sentado en el trono un libro escrito por dentro y por fuera, sellado con siete sellos."
+        },
+        {
+          "numero": "2",
+          "verso": "Y vi a un ángel poderoso proclamar con gran voz: —¿Quién es digno de abrir el libro y romper sus sellos?"
+        },
+        {
+          "numero": "3",
+          "verso": "Y nadie, ni en el cielo ni en la tierra, ni debajo de la tierra, podía abrir el libro ni mirarlo."
+        },
+        {
+          "numero": "4",
+          "verso": "Yo lloraba mucho, porque no se encontró a nadie digno de abrir el libro ni de mirarlo."
+        },
+        {
+          "numero": "5",
+          "verso": "Pero uno de los ancianos me dice: —No llores, porque el león de la tribu de Judá, la raíz de David, ha vencido y puede abrir el libro y sus siete sellos."
+        },
+        {
+          "numero": "6",
+          "verso": "Entonces vi en medio del trono y de los cuatro seres vivos y en medio de los ancianos un Cordero erguido, como sacrificado, con siete cuernos y siete ojos, que son los siete espíritus de Dios enviados a toda la tierra."
+        },
+        {
+          "numero": "7",
+          "verso": "Se acercó y tomó el libro de la mano derecha del que estaba sentado en el trono."
+        },
+        {
+          "numero": "8",
+          "verso": "Cuando recibió el libro, los cuatro seres vivos y los veinticuatro ancianos se postraron ante el Cordero, con una cítara cada uno y con copas de oro llenas de perfumes, que son las oraciones de los santos."
+        },
+        {
+          "numero": "9",
+          "verso": "Cantan un cántico nuevo: «Eres digno de recibir el libro\ny de abrir sus sellos,\nporque fuiste inmolado y con tu sangre\ncompraste para Dios\ngente de toda tribu, lengua, pueblo y nación."
+        },
+        {
+          "numero": "10",
+          "verso": "Y los hiciste un reino de sacerdotes para nuestro Dios,\ny reinarán sobre la tierra»."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo Responsorial",
+      "lecturaNombre": "Salmo 149:1-6, 9",
+      "lecturaNombreNormalizado": "Sal149,1-6,9",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "¡Aleluya! Cantad al Señor un cántico nuevo,\nesté su alabanza en la asamblea de los fieles."
+        },
+        {
+          "numero": "2",
+          "verso": "Alégrese Israel en su Hacedor; exulten en su Rey los hijos de Sión."
+        },
+        {
+          "numero": "3",
+          "verso": "Alaben su Nombre con danzas, que le entonen salmos con panderos y cítaras."
+        },
+        {
+          "numero": "4",
+          "verso": "Porque el Señor se deleita en su pueblo, y engalana a los humildes con la salvación."
+        },
+        {
+          "numero": "5",
+          "verso": "Regocíjense los fieles en la gloria, griten de alegría desde sus lechos,"
+        },
+        {
+          "numero": "6",
+          "verso": "con gritos de exaltación a Dios en sus gargantas, y espadas de dos filos en sus manos."
+        },
+        {
+          "numero": "9",
+          "verso": "para ejecutar en ellos la sentencia dictada: será un honor para todos sus fieles.\n¡Aleluya!"
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Lucas 19:41-44",
+      "lecturaNombreNormalizado": "Lc19,41-44",
+      "versos": [
+        {
+          "numero": "41",
+          "verso": "Y cuando se acercó, al ver la ciudad, lloró por ella,"
+        },
+        {
+          "numero": "42",
+          "verso": "diciendo: —¡Si conocieras también tú en este día lo que te lleva a la paz! Sin embargo, ahora está oculto a tus ojos."
+        },
+        {
+          "numero": "43",
+          "verso": "Porque vendrán días sobre ti en que no sólo te rodearán tus enemigos con vallas, y te cercarán y te estrecharán por todas partes,"
+        },
+        {
+          "numero": "44",
+          "verso": "sino que te aplastarán contra el suelo a ti y a tus hijos que están dentro de ti, y no dejarán en ti piedra sobre piedra, porque no has conocido el tiempo de la visita que se te ha hecho."
+        }
+      ]
+    }
+  ]
+}

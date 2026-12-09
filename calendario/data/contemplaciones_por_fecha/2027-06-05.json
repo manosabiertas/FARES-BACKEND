@@ -1,0 +1,135 @@
+{
+  "fecha": "2027-06-05",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "2 Corintios 5:14-21",
+      "lecturaNombreNormalizado": "2Corintios5,14-21",
+      "versos": [
+        {
+          "numero": "14",
+          "verso": "Porque el amor de Cristo nos urge, persuadidos de que si uno murió por todos, en consecuencia todos murieron."
+        },
+        {
+          "numero": "15",
+          "verso": "Y murió por todos a fin de que los que viven, ya no vivan para sí, sino para aquel que murió y resucitó por ellos."
+        },
+        {
+          "numero": "16",
+          "verso": "De manera que desde ahora no conocemos a nadie según la carne; y si conocimos a Cristo según la carne, ahora ya no le conocemos así."
+        },
+        {
+          "numero": "17",
+          "verso": "Por tanto, si alguno está en Cristo, es una nueva criatura: lo viejo pasó, ya ha llegado lo nuevo."
+        },
+        {
+          "numero": "18",
+          "verso": "Y todo proviene de Dios, que nos reconcilió con él por medio de Cristo y nos confirió el ministerio de la reconciliación."
+        },
+        {
+          "numero": "19",
+          "verso": "Porque en Cristo, Dios estaba reconciliando al mundo consigo, sin imputarle sus delitos, y puso en nosotros la palabra de reconciliación."
+        },
+        {
+          "numero": "20",
+          "verso": "Somos, pues, embajadores en nombre de Cristo, como si Dios os exhortase por medio de nosotros. En nombre de Cristo os rogamos: reconciliaos con Dios."
+        },
+        {
+          "numero": "21",
+          "verso": "A él, que no conoció pecado, lo hizo pecado por nosotros, para que llegásemos a ser en él justicia de Dios."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 103:1-4, 9-12",
+      "lecturaNombreNormalizado": "Sal103,1-4,9-12",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "De David. Bendice, alma mía, al Señor, y todo mi ser a su Nombre santo."
+        },
+        {
+          "numero": "2",
+          "verso": "Bendice, alma mía, al Señor, no olvides ninguno de sus beneficios."
+        },
+        {
+          "numero": "3",
+          "verso": "Él es quien perdona tus culpas, quien sana tus enfermedades."
+        },
+        {
+          "numero": "4",
+          "verso": "Quien rescata tu vida de la fosa, quien te corona de misericordia y compasión."
+        },
+        {
+          "numero": "9",
+          "verso": "No dura siempre su querella, ni guarda rencor perpetuamente."
+        },
+        {
+          "numero": "10",
+          "verso": "No nos trata según nuestros pecados, ni nos paga según nuestras culpas."
+        },
+        {
+          "numero": "11",
+          "verso": "Pues cuanto se elevan los cielos sobre la tierra, así prevalece su misericordia con los que le temen."
+        },
+        {
+          "numero": "12",
+          "verso": "Cuanto dista el oriente del occidente, así aleja de nosotros nuestras iniquidades."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Lucas 2:41-51",
+      "lecturaNombreNormalizado": "Lc2,41-51",
+      "versos": [
+        {
+          "numero": "41",
+          "verso": "Sus padres iban todos los años a Jerusalén para la fiesta de la Pascua."
+        },
+        {
+          "numero": "42",
+          "verso": "Y cuando tuvo doce años, subieron a la fiesta, como era costumbre."
+        },
+        {
+          "numero": "43",
+          "verso": "Pasados aquellos días, al regresar, el niño Jesús se quedó en Jerusalén sin que lo advirtiesen sus padres."
+        },
+        {
+          "numero": "44",
+          "verso": "Suponiendo que iba en la caravana, hicieron un día de camino buscándolo entre los parientes y conocidos,"
+        },
+        {
+          "numero": "45",
+          "verso": "y al no encontrarlo, volvieron a Jerusalén en su busca."
+        },
+        {
+          "numero": "46",
+          "verso": "Y al cabo de tres días lo encontraron en el Templo, sentado en medio de los doctores, escuchándoles y preguntándoles."
+        },
+        {
+          "numero": "47",
+          "verso": "Cuantos le oían quedaban admirados de su sabiduría y de sus respuestas."
+        },
+        {
+          "numero": "48",
+          "verso": "Al verlo se maravillaron, y le dijo su madre: —Hijo, ¿por qué nos has hecho esto? Mira que tu padre y yo, angustiados, te buscábamos."
+        },
+        {
+          "numero": "49",
+          "verso": "Y él les dijo: —¿Por qué me buscabais? ¿No sabíais que es necesario que yo esté en las cosas de mi Padre?"
+        },
+        {
+          "numero": "50",
+          "verso": "Pero ellos no comprendieron lo que les dijo."
+        },
+        {
+          "numero": "51",
+          "verso": "Bajó con ellos, vino a Nazaret y les estaba sujeto. Y su madre guardaba todas estas cosas en su corazón."
+        }
+      ]
+    }
+  ]
+}

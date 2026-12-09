@@ -1,0 +1,99 @@
+{
+  "fecha": "2026-11-25",
+  "color": "verde",
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Apocalipsis 15:1-4",
+      "lecturaNombreNormalizado": "Ap15,1-4",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Vi en el cielo otro signo grande y admirable: siete ángeles que tenían siete plagas, las últimas, porque en ellas culmina la ira de Dios."
+        },
+        {
+          "numero": "2",
+          "verso": "Vi también como un mar de cristal mezclado con fuego, y a los que vencieron a la bestia y a su imagen y al número de su nombre, que estaban de pie sobre el mar de cristal llevando las cítaras de Dios."
+        },
+        {
+          "numero": "3",
+          "verso": "Y cantaban el cántico de Moisés, siervo de Dios, y el cántico del Cordero: «¡Grandes y admirables son tus obras,\nSeñor, Dios omnipotente!\n¡Justos y verdaderos tus caminos,\nRey de las naciones!"
+        },
+        {
+          "numero": "4",
+          "verso": "¿Quién no temerá, Señor, y glorificará tu nombre?\nPorque sólo Tú eres Santo,\nporque todas las naciones vendrán\ny se postrarán en tu presencia,\nporque tus juicios se han manifestado»."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo Responsorial",
+      "lecturaNombre": "Salmo 98:1-3, 7-9",
+      "lecturaNombreNormalizado": "Sal98,1-3,7-9",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Salmo. Cantad al Señor un cántico nuevo\nporque ha hecho maravillas.\nSu diestra le ha salvado,\nsu santo brazo."
+        },
+        {
+          "numero": "2",
+          "verso": "El Señor ha dado a conocer su salvación; ha revelado su justicia a los ojos de las naciones."
+        },
+        {
+          "numero": "3",
+          "verso": "Se acordó de su misericordia y fidelidad con la casa de Israel.\nTodos los confines de la tierra han visto\nla salvación de nuestro Dios."
+        },
+        {
+          "numero": "7",
+          "verso": "Brame el mar y cuanto lo llena, el orbe y sus habitantes."
+        },
+        {
+          "numero": "8",
+          "verso": "Aplaudan los ríos, festejen a una las montañas"
+        },
+        {
+          "numero": "9",
+          "verso": "ante el Señor, que ya viene a juzgar la tierra: juzgará al orbe con justicia,\ny a los pueblos con rectitud."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Lucas 21:12-19",
+      "lecturaNombreNormalizado": "Lc21,12-19",
+      "versos": [
+        {
+          "numero": "12",
+          "verso": "Pero antes de todas estas cosas os echarán mano y os perseguirán, entregándoos a las sinagogas y a las cárceles, llevándoos ante reyes y gobernadores por causa de mi nombre:"
+        },
+        {
+          "numero": "13",
+          "verso": "esto os sucederá para dar testimonio."
+        },
+        {
+          "numero": "14",
+          "verso": "Así pues, convenceos de que no debéis tener preparado de antemano cómo os vais a defender;"
+        },
+        {
+          "numero": "15",
+          "verso": "porque yo os daré palabras y sabiduría que no podrán resistir ni contradecir todos vuestros adversarios."
+        },
+        {
+          "numero": "16",
+          "verso": "Seréis entregados incluso por padres y hermanos, parientes y amigos, y matarán a algunos de vosotros,"
+        },
+        {
+          "numero": "17",
+          "verso": "y seréis odiados por todos a causa de mi nombre."
+        },
+        {
+          "numero": "18",
+          "verso": "Pero ni un cabello de vuestra cabeza perecerá."
+        },
+        {
+          "numero": "19",
+          "verso": "Con vuestra perseverancia salvaréis vuestras almas."
+        }
+      ]
+    }
+  ]
+}

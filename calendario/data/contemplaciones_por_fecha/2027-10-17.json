@@ -1,0 +1,138 @@
+{
+  "fecha": "2027-10-17",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Isaías 53:10-11",
+      "lecturaNombreNormalizado": "Is53,10-11",
+      "versos": [
+        {
+          "numero": "10",
+          "verso": "Dispuso el Señor quebrantarlo con dolencias. Puesto que dio su vida en expiación, verá descendencia, alargará los días, y, por su mano, el designio del Señor prosperará."
+        },
+        {
+          "numero": "11",
+          "verso": "Por el esfuerzo de su alma verá la luz, se saciará de su conocimiento. El justo, mi siervo, justificará a muchos y cargará con sus culpas."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 33:4-5, 18-20, 22",
+      "lecturaNombreNormalizado": "Sal33,4-5,18-20,22",
+      "versos": [
+        {
+          "numero": "4",
+          "verso": "La palabra del Señor es recta, y hace con fidelidad todas sus obras."
+        },
+        {
+          "numero": "5",
+          "verso": "Él ama la justicia y el derecho: la tierra está llena de su misericordia."
+        },
+        {
+          "numero": "18",
+          "verso": "Los ojos del Señor velan por quienes le temen, por los que esperan en su misericordia,"
+        },
+        {
+          "numero": "19",
+          "verso": "para librar sus almas de la muerte, y hacerlos subsistir en la penuria."
+        },
+        {
+          "numero": "20",
+          "verso": "Nuestra alma espera en el Señor, Él es nuestro socorro y nuestro escudo;"
+        },
+        {
+          "numero": "22",
+          "verso": "Que tu misericordia, Señor, esté sobre nosotros, que hemos puesto en Ti nuestra esperanza."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "Hebreos 4:14-16",
+      "lecturaNombreNormalizado": "Heb4,14-16",
+      "versos": [
+        {
+          "numero": "14",
+          "verso": "Ya que tenemos un Sumo Sacerdote que ha entrado en los cielos —Jesús, el Hijo de Dios—, mantengamos firme nuestra confesión de fe."
+        },
+        {
+          "numero": "15",
+          "verso": "Porque no tenemos un sumo sacerdote que no pueda compadecerse de nuestras debilidades, sino que, de manera semejante a nosotros, ha sido probado en todo, excepto en el pecado."
+        },
+        {
+          "numero": "16",
+          "verso": "Por lo tanto, acerquémonos confiadamente al trono de la gracia, para que alcancemos misericordia y encontremos la gracia que nos ayude en el momento oportuno."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Marcos 10:35-45",
+      "lecturaNombreNormalizado": "Mc10,35-45",
+      "versos": [
+        {
+          "numero": "35",
+          "verso": "Entonces se acercan a él Santiago y Juan, los hijos de Zebedeo, diciéndole: —Maestro, queremos que nos concedas lo que te vamos a pedir."
+        },
+        {
+          "numero": "36",
+          "verso": "Él les dijo: —¿Qué queréis que os haga?"
+        },
+        {
+          "numero": "37",
+          "verso": "Y ellos le contestaron: —Concédenos sentarnos uno a tu derecha y otro a tu izquierda en tu gloria."
+        },
+        {
+          "numero": "38",
+          "verso": "Y Jesús les dijo: —No sabéis lo que pedís. ¿Podéis beber el cáliz que yo bebo, o ser bautizados con el bautismo con que yo soy bautizado?"
+        },
+        {
+          "numero": "39",
+          "verso": "—Podemos —le dijeron ellos. Jesús les dijo: —Beberéis el cáliz que yo bebo y seréis bautizados con el bautismo con que yo soy bautizado;"
+        },
+        {
+          "numero": "40",
+          "verso": "pero sentarse a mi derecha o a mi izquierda no me corresponde concederlo, sino que es para quienes está dispuesto."
+        },
+        {
+          "numero": "41",
+          "verso": "Al oír esto los diez comenzaron a indignarse contra Santiago y Juan."
+        },
+        {
+          "numero": "42",
+          "verso": "Entonces Jesús les llamó y les dijo: —Sabéis que los que figuran como jefes de las naciones las oprimen, y los poderosos las avasallan."
+        },
+        {
+          "numero": "43",
+          "verso": "No tiene que ser así entre vosotros; al contrario: quien quiera llegar a ser grande entre vosotros, que sea vuestro servidor;"
+        },
+        {
+          "numero": "44",
+          "verso": "y quien entre vosotros quiera ser el primero, que sea esclavo de todos:"
+        },
+        {
+          "numero": "45",
+          "verso": "porque el Hijo del Hombre no ha venido a ser servido, sino a servir y a dar su vida en redención de muchos."
+        },
+        {
+          "numero": "42",
+          "verso": "Entonces Jesús les llamó y les dijo: —Sabéis que los que figuran como jefes de las naciones las oprimen, y los poderosos las avasallan."
+        },
+        {
+          "numero": "43",
+          "verso": "No tiene que ser así entre vosotros; al contrario: quien quiera llegar a ser grande entre vosotros, que sea vuestro servidor;"
+        },
+        {
+          "numero": "44",
+          "verso": "y quien entre vosotros quiera ser el primero, que sea esclavo de todos:"
+        },
+        {
+          "numero": "45",
+          "verso": "porque el Hijo del Hombre no ha venido a ser servido, sino a servir y a dar su vida en redención de muchos."
+        }
+      ]
+    }
+  ]
+}

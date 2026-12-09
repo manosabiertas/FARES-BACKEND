@@ -1,0 +1,139 @@
+{
+  "fecha": "2027-07-31",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Levítico 25:1, 8-17",
+      "lecturaNombreNormalizado": "Lv25,1,8-17",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Habló el Señor a Moisés en el monte Sinaí y dijo:"
+        },
+        {
+          "numero": "8",
+          "verso": "»Contarás siete semanas de años, es decir, siete veces siete años, de modo que resulte un periodo de cuarenta y nueve años."
+        },
+        {
+          "numero": "9",
+          "verso": "El día diez del mes séptimo, el Día de la Expiación, harás sonar la trompeta: resonará la trompeta por toda vuestra tierra."
+        },
+        {
+          "numero": "10",
+          "verso": "Declararéis santo el año quincuagésimo, promulgando en la tierra un decreto de liberación para todos sus habitantes. Será un año jubilar: cada uno volverá a su propiedad y regresará a su familia de origen."
+        },
+        {
+          "numero": "11",
+          "verso": "El año quincuagésimo será para vosotros jubilar: no sembraréis ni recogeréis lo que renazca en el barbecho, ni vendimiaréis la viña no podada,"
+        },
+        {
+          "numero": "12",
+          "verso": "porque será año jubilar y será santo para vosotros. Os alimentaréis de lo que el campo produzca de por sí."
+        },
+        {
+          "numero": "13",
+          "verso": "»El año jubilar cada uno recobrará su propiedad."
+        },
+        {
+          "numero": "14",
+          "verso": "Cuando compréis o vendáis algo a un compatriota, que nadie perjudique a su hermano."
+        },
+        {
+          "numero": "15",
+          "verso": "Habrás de comprar teniendo presente el número de años transcurridos desde el año jubilar, y tu compatriota ha de venderte atendiendo al número de años de cosecha restantes."
+        },
+        {
+          "numero": "16",
+          "verso": "Cuantos más años queden mayor será el precio, cuantos menos queden, menor será el precio: lo que se vende es el número de cosechas."
+        },
+        {
+          "numero": "17",
+          "verso": "Que nadie perjudique a su compatriota. Teme a tu Dios, pues yo soy el Señor, vuestro Dios."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 67:2-3, 5, 7-8",
+      "lecturaNombreNormalizado": "Sal67,2-3,5,7-8",
+      "versos": [
+        {
+          "numero": "2",
+          "verso": "Tenga Dios piedad de nosotros y nos bendiga, haga brillar su rostro sobre nosotros."
+        },
+        {
+          "numero": "3",
+          "verso": "Para que se conozca en la tierra tu camino, tu salvación en todas las naciones."
+        },
+        {
+          "numero": "5",
+          "verso": "Que se alegren y te aclamen las naciones, porque juzgas los pueblos con rectitud y diriges las naciones de la tierra."
+        },
+        {
+          "numero": "7",
+          "verso": "La tierra ha dado su fruto: Dios, nuestro Dios, nos bendice."
+        },
+        {
+          "numero": "8",
+          "verso": "Que Dios nos bendiga y que le teman todos los confines de la tierra."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Mateo 14:1-12",
+      "lecturaNombreNormalizado": "Mt14,1-12",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "En aquel entonces oyó el tetrarca Herodes la fama de Jesús,"
+        },
+        {
+          "numero": "2",
+          "verso": "y les dijo a sus cortesanos: —Éste es Juan el Bautista, que ha resucitado de entre los muertos, y por eso actúan en él esos poderes."
+        },
+        {
+          "numero": "3",
+          "verso": "Herodes, en efecto, había apresado a Juan, lo había encadenado y lo había metido en la cárcel a causa de Herodías, la mujer de su hermano Filipo,"
+        },
+        {
+          "numero": "4",
+          "verso": "porque Juan le decía: «No te es lícito tenerla»."
+        },
+        {
+          "numero": "5",
+          "verso": "Y aunque quería matarlo, tenía miedo del pueblo porque lo consideraban un profeta."
+        },
+        {
+          "numero": "6",
+          "verso": "El día del cumpleaños de Herodes salió a bailar la hija de Herodías y le gustó tanto a Herodes,"
+        },
+        {
+          "numero": "7",
+          "verso": "que juró darle cualquier cosa que pidiese."
+        },
+        {
+          "numero": "8",
+          "verso": "Ella, instigada por su madre, dijo: —Dame aquí, en una bandeja, la cabeza de Juan el Bautista."
+        },
+        {
+          "numero": "9",
+          "verso": "El rey se entristeció, pero por el juramento y por los comensales ordenó dársela."
+        },
+        {
+          "numero": "10",
+          "verso": "Y mandó decapitar a Juan en la cárcel."
+        },
+        {
+          "numero": "11",
+          "verso": "Trajeron su cabeza en una bandeja y se la dieron a la muchacha, que la entregó a su madre."
+        },
+        {
+          "numero": "12",
+          "verso": "Acudieron luego sus discípulos, tomaron el cuerpo muerto, lo enterraron y fueron a dar la noticia a Jesús."
+        }
+      ]
+    }
+  ]
+}

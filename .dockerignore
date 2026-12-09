@@ -1,0 +1,15 @@
+.env
+.env.*
+.git
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*.log
+.vscode/
+.idea/
+token.json
+credentials.json
+service-account.json
+calendario/data/log_404.txt

@@ -1,0 +1,99 @@
+{
+  "fecha": "2027-09-06",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Colosenses 1:24--2:3",
+      "lecturaNombreNormalizado": "Col1,24--2,3",
+      "versos": [
+        {
+          "numero": "24",
+          "verso": "Ahora me alegro de mis padecimientos por vosotros, y completo en mi carne lo que falta a los sufrimientos de Cristo en beneficio de su cuerpo, que es la Iglesia."
+        },
+        {
+          "numero": "25",
+          "verso": "De ella he sido yo constituido servidor por disposición divina, dada en favor vuestro: para cumplir el encargo de anunciar la palabra de Dios, es decir,"
+        },
+        {
+          "numero": "26",
+          "verso": "el misterio que estuvo escondido durante siglos y generaciones y que ahora ha sido manifestado a sus santos."
+        },
+        {
+          "numero": "27",
+          "verso": "En efecto, Dios quiso dar a conocer a los suyos las riquezas de gloria que contiene este misterio para los gentiles: es decir, que Cristo está en vosotros y es la esperanza de la gloria."
+        },
+        {
+          "numero": "28",
+          "verso": "Nosotros lo anunciamos exhortando a todo hombre y enseñando a cada uno con la verdadera sabiduría, para hacer a todos perfectos en Cristo."
+        },
+        {
+          "numero": "29",
+          "verso": "Con este fin trabajo afanosamente con su fuerza que actúa poderosamente en mí."
+        },
+        {
+          "numero": "1",
+          "verso": "Así pues, quiero que sepáis qué dura lucha sostengo por vosotros, y por los de Laodicea, y por cuantos no me han visto personalmente,"
+        },
+        {
+          "numero": "2",
+          "verso": "para que sean consolados sus corazones, unidos en la caridad, y alcancen en toda su riqueza la perfecta inteligencia y conocimiento del misterio de Dios, de Cristo,"
+        },
+        {
+          "numero": "3",
+          "verso": "en quien están escondidos todos los tesoros de la sabiduría y de la ciencia."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 62:6-7, 9",
+      "lecturaNombreNormalizado": "Sal62,6-7,9",
+      "versos": [
+        {
+          "numero": "6",
+          "verso": "Sólo en Dios está el descanso, alma mía, porque de Él viene mi esperanza."
+        },
+        {
+          "numero": "7",
+          "verso": "Sólo Él es mi roca y mi salvación mi alcázar: no podré vacilar."
+        },
+        {
+          "numero": "9",
+          "verso": "Confiad en Él, comunidad entera del pueblo, desahogad vuestro corazón en su presencia: Dios es nuestro refugio."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Lucas 6:6-11",
+      "lecturaNombreNormalizado": "Lc6,6-11",
+      "versos": [
+        {
+          "numero": "6",
+          "verso": "Otro sábado entró en la sinagoga y se puso a enseñar. Y había allí un hombre que tenía seca la mano derecha."
+        },
+        {
+          "numero": "7",
+          "verso": "Los escribas y los fariseos le observaban a ver si curaba en sábado, para encontrar de qué acusarle."
+        },
+        {
+          "numero": "8",
+          "verso": "Pero él conocía sus pensamientos y le dijo al hombre que tenía la mano seca: —Levántate y ponte en medio. Y se levantó y se puso en medio."
+        },
+        {
+          "numero": "9",
+          "verso": "Entonces Jesús les dijo: —Yo os pregunto: ¿es lícito en sábado hacer el bien o hacer el mal, salvar la vida de un hombre o perderla?"
+        },
+        {
+          "numero": "10",
+          "verso": "Entonces, mirando a todos los que estaban a su alrededor, le dijo al que tenía la mano seca: —Extiende tu mano. Él lo hizo, y su mano quedó curada."
+        },
+        {
+          "numero": "11",
+          "verso": "Ellos se llenaron de rabia y comenzaron a discutir entre sí qué harían contra Jesús."
+        }
+      ]
+    }
+  ]
+}

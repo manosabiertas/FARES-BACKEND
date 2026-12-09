@@ -1,0 +1,115 @@
+{
+  "fecha": "2026-11-11",
+  "color": "blanco",
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Tito 3:1-7",
+      "lecturaNombreNormalizado": "Tit3,1-7",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Recuérdales que estén sujetos a los gobernantes y a las autoridades: que les obedezcan, que estén dispuestos a hacer el bien,"
+        },
+        {
+          "numero": "2",
+          "verso": "sin injuriar a nadie ni darse a las discordias, sino que sean modestos, dando muestras de comprensión con todos los hombres."
+        },
+        {
+          "numero": "3",
+          "verso": "Pues también nosotros éramos en otro tiempo insensatos, desobedientes, extraviados, esclavos de las concupiscencias y diversos placeres, viviendo inmersos en la malicia y en la envidia, aborrecibles y odiándonos unos a otros."
+        },
+        {
+          "numero": "4",
+          "verso": "Pero cuando se manifestó la bondad de Dios, nuestro Salvador, y su amor a los hombres,"
+        },
+        {
+          "numero": "5",
+          "verso": "nos salvó, no por las obras justas que hubiéramos hecho nosotros, sino por su misericordia, mediante el baño de la regeneración y de la renovación en el Espíritu Santo,"
+        },
+        {
+          "numero": "6",
+          "verso": "que derramó copiosamente sobre nosotros por medio de Jesucristo nuestro Salvador,"
+        },
+        {
+          "numero": "7",
+          "verso": "para que, justificados por su gracia, fuéramos herederos de la vida eterna que esperamos."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo Responsorial",
+      "lecturaNombre": "Salmo 23:1-6",
+      "lecturaNombreNormalizado": "Sal23,1-6",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Salmo. De David. El Señor es mi pastor, nada me falta."
+        },
+        {
+          "numero": "2",
+          "verso": "En verdes prados me hace reposar; hacia aguas tranquilas me guía;"
+        },
+        {
+          "numero": "3",
+          "verso": "reconforta mi alma, me conduce por sendas rectas\npor honor de su Nombre."
+        },
+        {
+          "numero": "4",
+          "verso": "Aunque camine por valles oscuros, no temo ningún mal, porque Tú estás conmigo;\ntu vara y tu cayado me sosiegan."
+        },
+        {
+          "numero": "5",
+          "verso": "Preparas una mesa para mí frente a mis adversarios.\nUnges con óleo mi cabeza,\nmi copa rebosa."
+        },
+        {
+          "numero": "6",
+          "verso": "Tu bondad y misericordia me acompañan todos los días de mi vida;\ny habitaré en la Casa del Señor\npor dilatados días."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Lucas 17:11-19",
+      "lecturaNombreNormalizado": "Lc17,11-19",
+      "versos": [
+        {
+          "numero": "11",
+          "verso": "Al ir de camino a Jerusalén, atravesaba los confines de Samaría y Galilea;"
+        },
+        {
+          "numero": "12",
+          "verso": "y, cuando iba a entrar en un pueblo, le salieron al paso diez leprosos, que se detuvieron a distancia"
+        },
+        {
+          "numero": "13",
+          "verso": "y le dijeron gritando: —¡Jesús, Maestro, ten piedad de nosotros!"
+        },
+        {
+          "numero": "14",
+          "verso": "Al verlos, les dijo: —Id y presentaos a los sacerdotes.\nY mientras iban quedaron limpios."
+        },
+        {
+          "numero": "15",
+          "verso": "Uno de ellos, al verse curado, se volvió glorificando a Dios a gritos,"
+        },
+        {
+          "numero": "16",
+          "verso": "y fue a postrarse a sus pies dándole gracias. Y éste era samaritano."
+        },
+        {
+          "numero": "17",
+          "verso": "Ante lo cual dijo Jesús: —¿No son diez los que han quedado limpios? Los otros nueve, ¿dónde están?"
+        },
+        {
+          "numero": "18",
+          "verso": "¿No ha habido quien volviera a dar gloria a Dios más que este extranjero?"
+        },
+        {
+          "numero": "19",
+          "verso": "Y le dijo: —Levántate y vete; tu fe te ha salvado."
+        }
+      ]
+    }
+  ]
+}

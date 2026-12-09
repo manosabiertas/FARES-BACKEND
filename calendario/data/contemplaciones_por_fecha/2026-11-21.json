@@ -1,0 +1,135 @@
+{
+  "fecha": "2026-11-21",
+  "color": "blanco",
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Apocalipsis 11:4-12",
+      "lecturaNombreNormalizado": "Ap11,4-12",
+      "versos": [
+        {
+          "numero": "4",
+          "verso": "Ellos son los dos olivos y los dos candelabros que están en presencia del Señor de la tierra."
+        },
+        {
+          "numero": "5",
+          "verso": "Y si alguno quisiera hacerles daño, les saldrá fuego de la boca y devorará a sus enemigos; y si alguno quisiera hacerles daño, de la misma forma deberá morir."
+        },
+        {
+          "numero": "6",
+          "verso": "Ellos tienen el poder de cerrar el cielo para que no llueva durante los días de su profecía, y tienen poder sobre las aguas para convertirlas en sangre, y para afligir la tierra con toda suerte de plagas, cuantas veces quieran."
+        },
+        {
+          "numero": "7",
+          "verso": "Cuando concluyan su testimonio, la bestia que surge del abismo entablará combate contra ellos, los derrotará y los matará."
+        },
+        {
+          "numero": "8",
+          "verso": "Sus cadáveres quedarán en la plaza de la gran ciudad, la que simbólicamente se llama Sodoma o Egipto, donde también su Señor fue crucificado."
+        },
+        {
+          "numero": "9",
+          "verso": "Las gentes de los pueblos, tribus, lenguas y naciones verán sus cadáveres durante tres días y medio, y no permitirán colocar sus cadáveres en el sepulcro."
+        },
+        {
+          "numero": "10",
+          "verso": "Los habitantes de la tierra se alegrarán de ello, se regocijarán y se intercambiarán regalos, porque estos dos profetas habían atormentado a los habitantes de la tierra."
+        },
+        {
+          "numero": "11",
+          "verso": "Después de tres días y medio un soplo de vida procedente de Dios entró en ellos, y se pusieron de pie, y un gran temor sobrecogió a quienes los miraban."
+        },
+        {
+          "numero": "12",
+          "verso": "Entonces oyeron una voz fuerte desde el cielo que les decía: —Subid aquí.\nY subieron al cielo en una nube y sus enemigos los vieron."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo Responsorial",
+      "lecturaNombre": "Salmo 144:1-2, 9-10",
+      "lecturaNombreNormalizado": "Sal144,1-2,9-10",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "De David. Bendito sea el Señor, mi Roca,\nque adiestra mis manos para la batalla,\nmis dedos, para la guerra."
+        },
+        {
+          "numero": "2",
+          "verso": "Misericordia mía, fortaleza mía, mi alcázar y mi libertador;\nmi escudo con el que me protejo,\nel que me somete los pueblos."
+        },
+        {
+          "numero": "9",
+          "verso": "Oh Dios, te cantaré un cántico nuevo; con el arpa de diez cuerdas\nentonaré salmos para Ti."
+        },
+        {
+          "numero": "10",
+          "verso": "Tú, que das la victoria a los reyes, que libras a David, tu siervo,\nde la espada cruel."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Lucas 20:27-40",
+      "lecturaNombreNormalizado": "Lc20,27-40",
+      "versos": [
+        {
+          "numero": "27",
+          "verso": "Se le acercaron algunos de los saduceos —que niegan la resurrección— y le preguntaron:"
+        },
+        {
+          "numero": "28",
+          "verso": "—Maestro, Moisés nos dejó escrito: Si muere el hermano de alguien dejando mujer, sin haber tenido hijos, su hermano la tomará por mujer y dará descendencia a su hermano."
+        },
+        {
+          "numero": "29",
+          "verso": "Pues bien, eran siete hermanos. El primero tomó mujer y murió sin hijos."
+        },
+        {
+          "numero": "30",
+          "verso": "Lo mismo el segundo."
+        },
+        {
+          "numero": "31",
+          "verso": "También el tercero la tomó por mujer. Los siete, de igual manera, murieron sin dejar hijos."
+        },
+        {
+          "numero": "32",
+          "verso": "Después murió también la mujer."
+        },
+        {
+          "numero": "33",
+          "verso": "Entonces, en la resurrección, la mujer ¿de cuál de ellos será esposa?, porque los siete la tuvieron como esposa."
+        },
+        {
+          "numero": "34",
+          "verso": "Jesús les dijo: —Los hijos de este mundo se casan y ellas son dadas en matrimonio;"
+        },
+        {
+          "numero": "35",
+          "verso": "sin embargo, los que hayan sido dignos de alcanzar el otro mundo y la resurrección de los muertos, no se casarán, ni ellas serán dadas en matrimonio."
+        },
+        {
+          "numero": "36",
+          "verso": "Porque ya no pueden morir otra vez, pues al ser hijos de la resurrección son iguales a los ángeles e hijos de Dios."
+        },
+        {
+          "numero": "37",
+          "verso": "Que los muertos resucitarán lo mostró Moisés en el pasaje de la zarza, cuando llama al Señor Dios de Abrahán y Dios de Isaac y Dios de Jacob."
+        },
+        {
+          "numero": "38",
+          "verso": "Pero no es Dios de muertos, sino de vivos; todos viven para Él."
+        },
+        {
+          "numero": "39",
+          "verso": "Tomando la palabra, algunos escribas dijeron: —Maestro, has respondido muy bien."
+        },
+        {
+          "numero": "40",
+          "verso": "Y ya no se atrevían a hacerle más preguntas."
+        }
+      ]
+    }
+  ]
+}

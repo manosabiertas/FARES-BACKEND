@@ -1,0 +1,135 @@
+{
+  "fecha": "2027-06-07",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "2 Corintios 1:1-7",
+      "lecturaNombreNormalizado": "2Corintios1,1-7",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Pablo, apóstol de Cristo Jesús por voluntad de Dios, y Timoteo, nuestro hermano, a la iglesia de Dios que está en Corinto y a todos los santos que están por toda Acaya:"
+        },
+        {
+          "numero": "2",
+          "verso": "a vosotros la gracia y la paz de parte de Dios, nuestro Padre, y del Señor Jesucristo."
+        },
+        {
+          "numero": "3",
+          "verso": "Bendito sea el Dios y Padre de nuestro Señor Jesucristo, el Padre de las misericordias y Dios de toda consolación,"
+        },
+        {
+          "numero": "4",
+          "verso": "que nos consuela en todas nuestras tribulaciones, para que también nosotros seamos capaces de consolar a los que se encuentran en cualquier tribulación, mediante el consuelo con que nosotros mismos somos consolados por Dios."
+        },
+        {
+          "numero": "5",
+          "verso": "Porque, así como abundan en nosotros los padecimientos de Cristo, así abunda también nuestra consolación por medio de Cristo."
+        },
+        {
+          "numero": "6",
+          "verso": "Pues, si somos atribulados, es para consuelo y salvación vuestra; si somos consolados, es para vuestro consuelo, que muestra su eficacia en la paciencia con que soportáis los mismos sufrimientos que nosotros."
+        },
+        {
+          "numero": "7",
+          "verso": "Y es firme nuestra esperanza acerca de vosotros, porque sabemos que así como sois solidarios en los padecimientos, también lo seréis en la consolación."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 34:2-9",
+      "lecturaNombreNormalizado": "Sal34,2-9",
+      "versos": [
+        {
+          "numero": "2",
+          "verso": "(Alef) Bendigo al Señor en todo tiempo; su alabanza está en mi boca de continuo."
+        },
+        {
+          "numero": "3",
+          "verso": "(Bet) Mi alma se gloría en el Señor; que lo escuchen los humildes y se alegren."
+        },
+        {
+          "numero": "4",
+          "verso": "(Guímel) Engrandeced conmigo al Señor; ensalcemos juntos su Nombre."
+        },
+        {
+          "numero": "5",
+          "verso": "(Dálet) Busqué al Señor y me ha escuchado, me ha librado de todos mis temores."
+        },
+        {
+          "numero": "6",
+          "verso": "(He) Miradle y brillaréis de gozo, vuestros rostros no se avergonzarán."
+        },
+        {
+          "numero": "7",
+          "verso": "(Záin) Cuando el pobre invoca, el Señor le escucha, y lo salva de todas sus angustias."
+        },
+        {
+          "numero": "8",
+          "verso": "(Het) El ángel del Señor se sitúa alrededor de los que le temen para librarlos."
+        },
+        {
+          "numero": "9",
+          "verso": "(Tet) Gustad y ved qué bueno es el Señor, dichoso el hombre que se refugia en Él."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Mateo 5:1-12",
+      "lecturaNombreNormalizado": "Mt5,1-12",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Al ver Jesús a las multitudes, subió al monte; se sentó y se le acercaron sus discípulos;"
+        },
+        {
+          "numero": "2",
+          "verso": "y abriendo su boca les enseñaba diciendo:"
+        },
+        {
+          "numero": "3",
+          "verso": "—Bienaventurados los pobres de espíritu, porque suyo es el Reino de los Cielos."
+        },
+        {
+          "numero": "4",
+          "verso": "»Bienaventurados los que lloran, porque serán consolados."
+        },
+        {
+          "numero": "5",
+          "verso": "»Bienaventurados los mansos, porque heredarán la tierra."
+        },
+        {
+          "numero": "6",
+          "verso": "»Bienaventurados los que tienen hambre y sed de justicia, porque quedarán saciados."
+        },
+        {
+          "numero": "7",
+          "verso": "»Bienaventurados los misericordiosos, porque alcanzarán misericordia."
+        },
+        {
+          "numero": "8",
+          "verso": "»Bienaventurados los limpios de corazón, porque verán a Dios."
+        },
+        {
+          "numero": "9",
+          "verso": "»Bienaventurados los pacíficos, porque serán llamados hijos de Dios."
+        },
+        {
+          "numero": "10",
+          "verso": "»Bienaventurados los que padecen persecución por causa de la justicia, porque suyo es el Reino de los Cielos."
+        },
+        {
+          "numero": "11",
+          "verso": "»Bienaventurados cuando os injurien, os persigan y, mintiendo, digan contra vosotros todo tipo de maldad por mi causa."
+        },
+        {
+          "numero": "12",
+          "verso": "Alegraos y regocijaos, porque vuestra recompensa será grande en el cielo: de la misma manera persiguieron a los profetas de antes de vosotros."
+        }
+      ]
+    }
+  ]
+}

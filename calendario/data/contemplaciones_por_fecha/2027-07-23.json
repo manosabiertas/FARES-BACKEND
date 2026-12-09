@@ -1,0 +1,135 @@
+{
+  "fecha": "2027-07-23",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Éxodo 20:1-17",
+      "lecturaNombreNormalizado": "Ex20,1-17",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Entonces Dios pronunció todas estas palabras, diciendo:"
+        },
+        {
+          "numero": "2",
+          "verso": "—Yo soy el Señor, tu Dios, que te ha sacado del país de Egipto, de la casa de la esclavitud."
+        },
+        {
+          "numero": "3",
+          "verso": "»No tendrás otro dios fuera de mí."
+        },
+        {
+          "numero": "4",
+          "verso": "»No te harás escultura ni imagen, ni de lo que hay arriba en el cielo, ni de lo que hay abajo en la tierra, ni de lo que hay en las aguas por debajo de la tierra."
+        },
+        {
+          "numero": "5",
+          "verso": "No te postrarás ante ellos ni les darás culto, porque yo, el Señor, tu Dios, soy un Dios celoso que castigo la culpa de los padres en los hijos hasta la tercera y la cuarta generación de aquellos que me odian;"
+        },
+        {
+          "numero": "6",
+          "verso": "pero tengo misericordia por mil generaciones con los que me aman y guardan mis mandamientos."
+        },
+        {
+          "numero": "7",
+          "verso": "»No tomarás el nombre del Señor, tu Dios, en vano, pues el Señor no dejará impune al que tome su nombre en vano."
+        },
+        {
+          "numero": "8",
+          "verso": "»Recuerda el día del sábado, para santificarlo."
+        },
+        {
+          "numero": "9",
+          "verso": "Durante seis días trabajarás y harás tus tareas."
+        },
+        {
+          "numero": "10",
+          "verso": "Pero el día séptimo es sábado, en honor del Señor, tu Dios. No harás en él trabajo alguno, ni tú ni tu hijo, ni tu hija, ni tu siervo, ni tu sierva, ni tu ganado, ni el extranjero que habita junto a ti."
+        },
+        {
+          "numero": "11",
+          "verso": "Pues el Señor en seis días hizo el cielo y la tierra, el mar y todo lo que contiene, pero el día séptimo descansó. Por eso el Señor bendijo el día del sábado y lo santificó."
+        },
+        {
+          "numero": "12",
+          "verso": "»Honra a tu padre y a tu madre para que se prolonguen tus días sobre la tierra que el Señor, tu Dios, te da."
+        },
+        {
+          "numero": "13",
+          "verso": "»No matarás."
+        },
+        {
+          "numero": "14",
+          "verso": "»No cometerás adulterio."
+        },
+        {
+          "numero": "15",
+          "verso": "»No robarás."
+        },
+        {
+          "numero": "16",
+          "verso": "»No darás falso testimonio contra tu prójimo."
+        },
+        {
+          "numero": "17",
+          "verso": "»No codiciarás los bienes de tu prójimo; ni codiciarás la mujer de tu prójimo, ni su esclavo ni su esclava, ni su buey, ni su asno ni nada de lo que pertenezca a tu prójimo."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 19:8-11",
+      "lecturaNombreNormalizado": "Sal19,8-11",
+      "versos": [
+        {
+          "numero": "8",
+          "verso": "La Ley del Señor es perfecta; reconforta el alma. El mandato del Señor es firme, instruye al sencillo."
+        },
+        {
+          "numero": "9",
+          "verso": "Los preceptos del Señor son rectos, alegran el corazón. Los mandamientos del Señor son puros, dan luz a los ojos."
+        },
+        {
+          "numero": "10",
+          "verso": "El temor del Señor es limpio, dura por siempre. Los juicios del Señor son veraces, son enteramente justos,"
+        },
+        {
+          "numero": "11",
+          "verso": "más preciosos que el oro, que el oro más fino, más dulces que la miel que destila el panal."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Mateo 13:18-23",
+      "lecturaNombreNormalizado": "Mt13,18-23",
+      "versos": [
+        {
+          "numero": "18",
+          "verso": "»Escuchad, pues, vosotros la parábola del sembrador."
+        },
+        {
+          "numero": "19",
+          "verso": "A todo el que oye la palabra del Reino y no entiende, viene el Maligno y arrebata lo sembrado en su corazón: esto es lo sembrado junto al camino."
+        },
+        {
+          "numero": "20",
+          "verso": "Lo sembrado sobre terreno pedregoso es el que oye la palabra, y al momento la recibe con alegría;"
+        },
+        {
+          "numero": "21",
+          "verso": "pero no tiene en sí raíz, sino que es inconstante y, al venir una tribulación o persecución por causa de la palabra, enseguida tropieza y cae."
+        },
+        {
+          "numero": "22",
+          "verso": "Lo sembrado entre espinos es el que oye la palabra, pero las preocupaciones de este mundo y la seducción de las riquezas ahogan la palabra y queda estéril."
+        },
+        {
+          "numero": "23",
+          "verso": "Y lo sembrado en buena tierra es el que oye la palabra y la entiende, y fructifica y produce el ciento, o el sesenta, o el treinta."
+        }
+      ]
+    }
+  ]
+}

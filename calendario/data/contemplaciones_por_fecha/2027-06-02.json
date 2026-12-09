@@ -1,0 +1,151 @@
+{
+  "fecha": "2027-06-02",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Tobías 3:1-11, 16-17",
+      "lecturaNombreNormalizado": "Tb3,1-11,16-17",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Yo me puse triste, supliqué con lágrimas y comencé a orar con pena:"
+        },
+        {
+          "numero": "2",
+          "verso": "—Tú eres justo, Señor, y justas son todas tus obras. Misericordia y verdad son todos tus caminos; y juzgas el universo."
+        },
+        {
+          "numero": "3",
+          "verso": "Ahora, Señor, acuérdate de mí y mírame. No me castigues por mis pecados y negligencias, ni tampoco por los de mis padres, los que cometieron en tu presencia."
+        },
+        {
+          "numero": "4",
+          "verso": "Yo también desobedecí tus mandamientos, y nos has entregado al saqueo, a la cautividad, a la muerte, a la burla, a la crítica y al escarnio entre todas las naciones en las que nos has dispersado."
+        },
+        {
+          "numero": "5",
+          "verso": "Ahora tus muchos juicios resultan verdaderos al tratarme como merecen mis pecados y los de mis padres, porque no hemos cumplido tus preceptos ni hemos caminado con sinceridad en tu presencia."
+        },
+        {
+          "numero": "6",
+          "verso": "Haz ahora conmigo lo que quieras y ordena que me sea retirado mi espíritu, de manera que yo desaparezca de la faz de la tierra y me convierta en polvo; porque prefiero la muerte antes que la vida, puesto que he oído reproches injustos y se ha apoderado de mí una enorme tristeza. Manda, Señor, que me libre de este sufrimiento y envíame al lugar eterno, pero no apartes de mí tu rostro, Señor, porque prefiero morir a ver tanto sufrimiento en mi vida y escuchar tales improperios."
+        },
+        {
+          "numero": "7",
+          "verso": "Aquel mismo día sucedió que Sara, hija de Ragüel, el de Ecbatana de Media, escuchó injurias por parte de una criada de su padre,"
+        },
+        {
+          "numero": "8",
+          "verso": "porque había sido dada en matrimonio a siete maridos y Asmodeo, el perverso demonio, los había matado antes de que se hubieran unido a ella como se suele hacer con una esposa. La criada le dijo: —¡Eres tú la que matas a tus maridos! Has sido entregada a siete maridos, pero de ninguno de ellos has tomado nombre."
+        },
+        {
+          "numero": "9",
+          "verso": "¿Por qué nos castigas por culpa de que hayan muerto tus maridos? ¡Vete tras ellos, y que no veamos nunca un hijo o una hija tuyos!"
+        },
+        {
+          "numero": "10",
+          "verso": "Aquel día su alma se entristeció y, llorando, subió al aposento de su padre con la intención de ahorcarse. Pero lo pensó de nuevo, y se dijo: «Puede que injurien a mi padre y le digan: “La única hija que has tenido, para ti muy querida, se ha ahorcado por los disgustos”. Entonces arrastraré la ancianidad de mi padre hasta el sepulcro a causa de la tristeza. Es preferible que no me ahorque, sino que suplique al Señor que me conceda la muerte; así, ya no volveré a escuchar injurias en mi vida»."
+        },
+        {
+          "numero": "11",
+          "verso": "En ese momento, extendió las manos ante la ventana y rezó de esta manera: —Bendito seas, Dios misericordioso, y bendito sea tu nombre por siempre. Que te bendigan todas tus obras por los siglos."
+        },
+        {
+          "numero": "16",
+          "verso": "La oración de ambos fue escuchada en ese preciso momento delante de la gloria de Dios,"
+        },
+        {
+          "numero": "17",
+          "verso": "y fue enviado Rafael para curar a los dos: a Tobit, para quitarle las manchas blancas de sus ojos, y que viera con sus ojos la luz de Dios; y a Sara, la hija de Ragüel, para darla en matrimonio a Tobías, hijo de Tobit, y liberarla del perverso demonio Asmodeo, puesto que a Tobías le correspondía recibirla más que a todos los otros pretendientes. En ese mismo momento Tobit entró desde el patio a su casa, y Sara, la hija de Ragüel, bajó del piso superior."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 25:2-9",
+      "lecturaNombreNormalizado": "Sal25,2-9",
+      "versos": [
+        {
+          "numero": "2",
+          "verso": "(Bet) Dios mío, en Ti confío. No quede yo avergonzado, no se alegren mis enemigos a mi costa."
+        },
+        {
+          "numero": "3",
+          "verso": "(Guímel) Nadie que espera en Ti queda avergonzado; queden avergonzados los traidores sin motivo."
+        },
+        {
+          "numero": "4",
+          "verso": "(Dálet) Muéstrame, Señor, tus caminos, enséñame tus sendas."
+        },
+        {
+          "numero": "5",
+          "verso": "(He) Hazme caminar en tu fidelidad, instrúyeme, pues Tú eres mi Dios salvador, (Vav) y en Ti espero todo el día."
+        },
+        {
+          "numero": "6",
+          "verso": "(Záin) Acuérdate, Señor, de tu misericordia y de tu amor, que son eternos."
+        },
+        {
+          "numero": "7",
+          "verso": "(Het) No recuerdes los pecados y delitos de mi juventud. Acuérdate de mí según tu misericordia, por tu bondad, ¡Señor!"
+        },
+        {
+          "numero": "8",
+          "verso": "(Tet) El Señor es bueno y recto; por eso muestra el camino a los pecadores,"
+        },
+        {
+          "numero": "9",
+          "verso": "(Yod) guía a los mansos en la justicia, enseña su camino a los humildes."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Marcos 12:18-27",
+      "lecturaNombreNormalizado": "Mc12,18-27",
+      "versos": [
+        {
+          "numero": "18",
+          "verso": "Después se le acercan unos saduceos —que niegan la resurrección— y comenzaron a preguntarle:"
+        },
+        {
+          "numero": "19",
+          "verso": "—Maestro, Moisés nos dejó escrito: Si muere el hermano de alguien y deja mujer pero no deja hijos, su hermano la tomará por mujer y dará descendencia a su hermano."
+        },
+        {
+          "numero": "20",
+          "verso": "Eran siete hermanos. El primero tomó mujer y murió sin dejar descendencia."
+        },
+        {
+          "numero": "21",
+          "verso": "Lo mismo el segundo: la tomó por mujer y murió sin dejar descendencia. De igual manera el tercero."
+        },
+        {
+          "numero": "22",
+          "verso": "Los siete no dejaron descendencia. Después de todos murió también la mujer."
+        },
+        {
+          "numero": "23",
+          "verso": "En la resurrección, cuando resuciten, ¿de cuál de ellos será esposa?, porque los siete la tuvieron por esposa."
+        },
+        {
+          "numero": "24",
+          "verso": "Y Jesús les contestó: —¿No estáis equivocados precisamente por no entender las Escrituras ni el poder de Dios?"
+        },
+        {
+          "numero": "25",
+          "verso": "Cuando resuciten de entre los muertos, ni ellos se casarán ni ellas serán dadas en matrimonio, sino que serán como los ángeles en el cielo."
+        },
+        {
+          "numero": "26",
+          "verso": "Y sobre que los muertos resucitan, ¿no habéis leído en el libro de Moisés, en el pasaje de la zarza, cómo le habló Dios diciendo: Yo soy el Dios de Abrahán, el Dios de Isaac y el Dios de Jacob?"
+        },
+        {
+          "numero": "27",
+          "verso": "No es Dios de muertos, sino de vivos. Estáis muy equivocados."
+        }
+      ]
+    }
+  ]
+}

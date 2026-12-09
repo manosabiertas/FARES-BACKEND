@@ -1,0 +1,151 @@
+{
+  "fecha": "2027-07-08",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Génesis 44:18-21, 23-29; 45:1-5",
+      "lecturaNombreNormalizado": "Gn44,18-21,23-29;45,1-5",
+      "versos": [
+        {
+          "numero": "18",
+          "verso": "Judá se le acercó y le dijo: —Te suplico, mi señor, que permitas a tu siervo decir una palabra a oídos de mi señor; y no se excite tu ira contra tu siervo, pues eres como el faraón."
+        },
+        {
+          "numero": "19",
+          "verso": "Mi señor preguntó a sus siervos: «¿Tenéis padre o algún hermano?»"
+        },
+        {
+          "numero": "20",
+          "verso": "Respondimos a mi señor: «Tenemos al padre anciano, y un hijo nacido en su ancianidad, el pequeño, cuyo hermano murió quedando él solo de su madre, y su padre le ama»."
+        },
+        {
+          "numero": "21",
+          "verso": "Entonces dijiste a tus siervos: «Traédmelo, para verlo con mis ojos»."
+        },
+        {
+          "numero": "23",
+          "verso": "Tú insististe a tus siervos: «Si no baja con vosotros vuestro hermano pequeño, no volváis a verme»."
+        },
+        {
+          "numero": "24",
+          "verso": "Cuando subimos a donde estaba mi padre, tu siervo, le contamos lo que había dicho mi señor."
+        },
+        {
+          "numero": "25",
+          "verso": "Luego dijo nuestro padre: «Volved a comprarnos algunos víveres»."
+        },
+        {
+          "numero": "26",
+          "verso": "Respondimos: «No podemos bajar. Bajaremos si viene con nosotros nuestro hermano pequeño, pues no podemos presentarnos ante aquel hombre si nuestro hermano pequeño no viene con nosotros»."
+        },
+        {
+          "numero": "27",
+          "verso": "Pero mi padre, tu siervo, nos replicó: «Vosotros sabéis que mi esposa me dio dos hijos;"
+        },
+        {
+          "numero": "28",
+          "verso": "el uno se alejó de mí y tuve que decir: “Seguramente ha sido despedazado”. Y yo no le he vuelto a ver."
+        },
+        {
+          "numero": "29",
+          "verso": "Si os lleváis también a éste de mi lado y le ocurre alguna desgracia, haríais bajar, de aflicción, mis canas al sheol»."
+        },
+        {
+          "numero": "1",
+          "verso": "José ya no podía contenerse ante todos sus asistentes y ordenó: —Salid todos de mi presencia. Y no quedó nadie con él cuando José se dio a conocer a sus hermanos."
+        },
+        {
+          "numero": "2",
+          "verso": "Al llorar levantó la voz, y lo oyeron los egipcios y la casa del faraón."
+        },
+        {
+          "numero": "3",
+          "verso": "José dijo a sus hermanos: —Yo soy José; ¿vive aún mi padre? Sus hermanos no podían responderle, porque quedaron aterrados ante él."
+        },
+        {
+          "numero": "4",
+          "verso": "Entonces José dijo a sus hermanos: —Acercaos a mí. Se acercaron y les dijo: —Yo soy José, vuestro hermano, el que vendisteis a los egipcios;"
+        },
+        {
+          "numero": "5",
+          "verso": "pero ahora no os preocupéis, ni os parezca odioso el haberme vendido aquí, pues Dios me envió por delante para vuestra salvación."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 105:16-21",
+      "lecturaNombreNormalizado": "Sal105,16-21",
+      "versos": [
+        {
+          "numero": "16",
+          "verso": "Y trajo el hambre sobre aquella tierra, y cortó todo sustento de pan."
+        },
+        {
+          "numero": "17",
+          "verso": "Delante de ellos había enviado a un hombre, José, vendido antes como esclavo."
+        },
+        {
+          "numero": "18",
+          "verso": "Le habían trabado sus pies con cadenas, y aplicado la argolla a su cuello,"
+        },
+        {
+          "numero": "19",
+          "verso": "hasta el tiempo de que se cumpliera su oráculo, y de que la palabra del Señor le acreditara."
+        },
+        {
+          "numero": "20",
+          "verso": "Entonces el rey mandó soltarle, el soberano de pueblos le dejó libre;"
+        },
+        {
+          "numero": "21",
+          "verso": "le constituyó señor de su casa y gobernador de toda su hacienda,"
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Mateo 10:7-15",
+      "lecturaNombreNormalizado": "Mt10,7-15",
+      "versos": [
+        {
+          "numero": "7",
+          "verso": "Id y predicad: «El Reino de los Cielos está al llegar»."
+        },
+        {
+          "numero": "8",
+          "verso": "Curad a los enfermos, resucitad a los muertos, sanad a los leprosos, expulsad los demonios. Gratuitamente lo recibisteis, dadlo gratuitamente."
+        },
+        {
+          "numero": "9",
+          "verso": "No llevéis oro, ni plata, ni dinero en vuestras bolsas,"
+        },
+        {
+          "numero": "10",
+          "verso": "ni alforja para el camino, ni dos túnicas, ni sandalias, ni bastón, porque el que trabaja merece su sustento."
+        },
+        {
+          "numero": "11",
+          "verso": "»En cualquier ciudad o aldea en que entréis, informaos sobre quién hay en ella que sea digno; y quedaos allí hasta que os vayáis."
+        },
+        {
+          "numero": "12",
+          "verso": "Al entrar en una casa dadle vuestro saludo."
+        },
+        {
+          "numero": "13",
+          "verso": "Si la casa fuera digna, venga vuestra paz sobre ella; pero si no fuera digna, que vuestra paz vuelva a vosotros."
+        },
+        {
+          "numero": "14",
+          "verso": "Si alguien no os acoge ni escucha vuestras palabras, al salir de aquella casa o ciudad, sacudíos el polvo de los pies."
+        },
+        {
+          "numero": "15",
+          "verso": "En verdad os digo que en el día del Juicio la tierra de Sodoma y Gomorra será tratada con menos rigor que esa ciudad."
+        }
+      ]
+    }
+  ]
+}

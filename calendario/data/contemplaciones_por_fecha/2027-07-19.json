@@ -1,0 +1,127 @@
+{
+  "fecha": "2027-07-19",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Éxodo 14:5-18",
+      "lecturaNombreNormalizado": "Ex14,5-18",
+      "versos": [
+        {
+          "numero": "5",
+          "verso": "Cuando anunciaron al rey de Egipto que el pueblo había huido, se mudó el corazón del Faraón y el de sus servidores en contra del pueblo, y dijeron: —¿Qué hemos hecho dejando salir a Israel de nuestra servidumbre?"
+        },
+        {
+          "numero": "6",
+          "verso": "Entonces hizo uncir sus carros y reunió consigo a su pueblo;"
+        },
+        {
+          "numero": "7",
+          "verso": "tomó seiscientos carros escogidos y todos los carros de Egipto, con sus correspondientes guerreros."
+        },
+        {
+          "numero": "8",
+          "verso": "El Señor endureció el corazón del Faraón, rey de Egipto, el cual persiguió a los hijos de Israel. Pero los hijos de Israel salían con aire de triunfo."
+        },
+        {
+          "numero": "9",
+          "verso": "Los egipcios los persiguieron, todos los caballos, los carros del Faraón, los jinetes y el ejército; y les dieron alcance cuando acampaban junto a Pi–Hajirot frente a Baal–Safón."
+        },
+        {
+          "numero": "10",
+          "verso": "El Faraón estaba cerca cuando los hijos de Israel alzaron la vista y vieron que los egipcios seguían tras ellos. Entonces los hijos de Israel temieron mucho y clamaron al Señor."
+        },
+        {
+          "numero": "11",
+          "verso": "Y dijeron a Moisés: —¿Acaso no había sepulcros en Egipto, para que nos hayas traído a morir en el desierto? ¿Qué has hecho con nosotros sacándonos de Egipto?"
+        },
+        {
+          "numero": "12",
+          "verso": "¿No es esto lo que te decíamos en Egipto: «Déjanos; continuaremos sirviendo a los egipcios; es preferible servir a los egipcios que morir en el desierto»?"
+        },
+        {
+          "numero": "13",
+          "verso": "Moisés respondió al pueblo: —No temáis, manteneos firmes y veréis la salvación que el Señor os concede hoy, porque los egipcios que ahora veis, no volveréis a verlos jamás."
+        },
+        {
+          "numero": "14",
+          "verso": "El Señor peleará por vosotros y vosotros podréis estar tranquilos."
+        },
+        {
+          "numero": "15",
+          "verso": "El Señor dijo a Moisés: —¿Por qué clamas hacia mí? Di a los hijos de Israel que se pongan en camino."
+        },
+        {
+          "numero": "16",
+          "verso": "Y tú, alza tu bastón y extiende tu mano hacia el mar y divídelo para que los hijos de Israel pasen por medio del mar como por tierra seca."
+        },
+        {
+          "numero": "17",
+          "verso": "Yo, por mi parte, voy a endurecer el corazón de los egipcios para que entren tras ellos; así manifestaré mi gloria a costa del Faraón y de todo su ejército, de sus carros y de sus guerreros."
+        },
+        {
+          "numero": "18",
+          "verso": "Y sabrán los egipcios que yo soy el Señor, cuando yo muestre mi gloria a costa del Faraón, de sus carros y de sus guerreros."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Éxodo 15:1-6",
+      "lecturaNombreNormalizado": "Ex15,1-6",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Entonces Moisés y los hijos de Israel entonaron este cántico al Señor. Y decían: —Quiero cantar al Señor, vencedor excelso: caballos y caballeros al mar ha precipitado."
+        },
+        {
+          "numero": "2",
+          "verso": "El Señor es mi fuerza y mi vigor, Él me ha salvado. Él es mi Dios, quiero alabarlo; el Dios de mi padre, quiero ensalzarlo."
+        },
+        {
+          "numero": "3",
+          "verso": "El Señor es un fuerte guerrero, su nombre es el Señor."
+        },
+        {
+          "numero": "4",
+          "verso": "Los carros del Faraón, todo su ejército, los ha precipitado en el mar; los mejores guerreros bajo el Mar Rojo han sucumbido."
+        },
+        {
+          "numero": "5",
+          "verso": "Los ha sepultado el abismo, como piedras llegaron hasta el fondo."
+        },
+        {
+          "numero": "6",
+          "verso": "Tu diestra, Señor, reverbera en su poder; tu diestra, Señor, doblega al enemigo."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Mateo 12:38-42",
+      "lecturaNombreNormalizado": "Mt12,38-42",
+      "versos": [
+        {
+          "numero": "38",
+          "verso": "Entonces algunos escribas y fariseos se dirigieron a él: —Maestro, queremos ver de ti una señal."
+        },
+        {
+          "numero": "39",
+          "verso": "Él les respondió: —Esta generación perversa y adúltera pide una señal, pero no se le dará otra señal que la del profeta Jonás."
+        },
+        {
+          "numero": "40",
+          "verso": "Igual que estuvo Jonás en el vientre de la ballena tres días y tres noches, así estará el Hijo del Hombre en las entrañas de la tierra tres días y tres noches."
+        },
+        {
+          "numero": "41",
+          "verso": "Los hombres de Nínive se levantarán contra esta generación en el Juicio y la condenarán: porque se convirtieron ante la predicación de Jonás, y daos cuenta de que aquí hay algo más que Jonás."
+        },
+        {
+          "numero": "42",
+          "verso": "La reina del Sur se levantará contra esta generación en el Juicio y la condenará: porque vino de los confines de la tierra para oír la sabiduría de Salomón, y daos cuenta de que aquí hay algo más que Salomón."
+        }
+      ]
+    }
+  ]
+}

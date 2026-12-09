@@ -1,0 +1,123 @@
+{
+  "fecha": "2026-11-12",
+  "color": "rojo",
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Filemón 7-20",
+      "lecturaNombreNormalizado": "Flm7-20",
+      "versos": [
+        {
+          "numero": "7",
+          "verso": "Pues, en verdad, he tenido gran alegría y consuelo por tu caridad, porque, gracias a ti, hermano, los corazones de los santos han encontrado alivio."
+        },
+        {
+          "numero": "8",
+          "verso": "Por ello, aun teniendo plena libertad en Cristo para mandarte lo que conviene,"
+        },
+        {
+          "numero": "9",
+          "verso": "prefiero rogar en nombre de la caridad —y eso que soy Pablo, ya anciano y ahora además prisionero de Cristo Jesús—."
+        },
+        {
+          "numero": "10",
+          "verso": "Te ruego en favor de mi hijo Onésimo, a quien engendré entre cadenas,"
+        },
+        {
+          "numero": "11",
+          "verso": "en otro tiempo inútil para ti pero ahora útil para ti y para mí:"
+        },
+        {
+          "numero": "12",
+          "verso": "a éste te lo devuelvo como si fuera mi corazón."
+        },
+        {
+          "numero": "13",
+          "verso": "Yo hubiera querido retenerlo para que me sirviera en tu lugar, mientras estoy entre cadenas por el Evangelio."
+        },
+        {
+          "numero": "14",
+          "verso": "Pero no he querido hacer nada sin tu consentimiento, para que tu buena acción no sea forzada, sino voluntaria."
+        },
+        {
+          "numero": "15",
+          "verso": "Quizá por eso se alejó algún tiempo, para que ahora lo recuperes para siempre,"
+        },
+        {
+          "numero": "16",
+          "verso": "no ya como siervo, sino más que siervo, como hermano muy amado, en primer lugar para mí, pero ¡cuánto más para ti!, no sólo en lo humano, sino también en el Señor."
+        },
+        {
+          "numero": "17",
+          "verso": "Por tanto, si me consideras hermano en la fe, acógelo como si fuera yo mismo."
+        },
+        {
+          "numero": "18",
+          "verso": "Si te perjudicó o te debe algo, cárgalo a mi cuenta."
+        },
+        {
+          "numero": "19",
+          "verso": "Yo, Pablo, lo he escrito de mi puño y letra; yo te pagaré, por no decirte que tú mismo te me debes."
+        },
+        {
+          "numero": "20",
+          "verso": "Sí, hermano, que yo reciba de ti este gozo en el Señor. Consuela en Cristo mi corazón."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo Responsorial",
+      "lecturaNombre": "Salmo 146:7-10",
+      "lecturaNombreNormalizado": "Sal146,7-10",
+      "versos": [
+        {
+          "numero": "7",
+          "verso": "que hace justicia a los oprimidos, da pan a los hambrientos.\nEl Señor libera a los cautivos;"
+        },
+        {
+          "numero": "8",
+          "verso": "el Señor abre los ojos a los ciegos; el Señor endereza a los que se encorvan;\nel Señor ama a los justos."
+        },
+        {
+          "numero": "9",
+          "verso": "El Señor guarda a los extranjeros, sustenta al huérfano y a la viuda,\npero tuerce el camino de los impíos."
+        },
+        {
+          "numero": "10",
+          "verso": "El Señor reina eternamente, tu Dios, Sión, de generación en generación."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Lucas 17:20-25",
+      "lecturaNombreNormalizado": "Lc17,20-25",
+      "versos": [
+        {
+          "numero": "20",
+          "verso": "Interrogado por los fariseos sobre cuándo llegaría el Reino de Dios, él les respondió: —El Reino de Dios no viene con espectáculo;"
+        },
+        {
+          "numero": "21",
+          "verso": "ni se podrá decir: «Mirad, está aquí», o «está allí»; porque daos cuenta de que el Reino de Dios está ya en medio de vosotros."
+        },
+        {
+          "numero": "22",
+          "verso": "Y les dijo a los discípulos: —Vendrá un tiempo en que desearéis ver uno solo de los días del Hijo del Hombre, y no lo veréis."
+        },
+        {
+          "numero": "23",
+          "verso": "Entonces os dirán: «Mirad, está aquí», o «mirad, está allí». No vayáis ni corráis detrás."
+        },
+        {
+          "numero": "24",
+          "verso": "Porque, como el relámpago fulgurante brilla de un extremo a otro del cielo, así será en su día el Hijo del Hombre."
+        },
+        {
+          "numero": "25",
+          "verso": "Pero es necesario que antes padezca mucho y sea reprobado por esta generación."
+        }
+      ]
+    }
+  ]
+}

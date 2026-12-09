@@ -1,0 +1,99 @@
+{
+  "fecha": "2026-10-31",
+  "color": "blanco",
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Filipenses 1:18-26",
+      "lecturaNombreNormalizado": "Flp1,18-26",
+      "versos": [
+        {
+          "numero": "18",
+          "verso": "Pero ¡qué importa! Con tal de que en cualquier caso —por hipocresía o sinceramente— se anuncie a Cristo, yo con eso me alegro; aún más, me seguiré alegrando,"
+        },
+        {
+          "numero": "19",
+          "verso": "pues sé que me aprovecha para la salvación, gracias a vuestras oraciones y al auxilio del Espíritu de Jesucristo."
+        },
+        {
+          "numero": "20",
+          "verso": "Así es mi expectación y esperanza, de que en nada seré defraudado, sino que con toda seguridad, ahora como siempre, Cristo será glorificado en mi cuerpo, tanto en mi vida como en mi muerte."
+        },
+        {
+          "numero": "21",
+          "verso": "Porque para mí, el vivir es Cristo, y el morir una ganancia."
+        },
+        {
+          "numero": "22",
+          "verso": "Pero si vivir en la carne me supone trabajar con fruto, entonces no sé qué escoger."
+        },
+        {
+          "numero": "23",
+          "verso": "Me siento apremiado por los dos extremos: el deseo que tengo de morir para estar con Cristo, lo cual es muchísimo mejor,"
+        },
+        {
+          "numero": "24",
+          "verso": "o permanecer en la carne, que es más necesario para vosotros."
+        },
+        {
+          "numero": "25",
+          "verso": "A la vista de esto último, estoy persuadido de que me quedaré y permaneceré con todos vosotros para vuestro provecho y gozo de la fe;"
+        },
+        {
+          "numero": "26",
+          "verso": "para que conmigo, con ocasión de mi presencia de nuevo entre vosotros, aumente vuestro orgullo de ser de Cristo Jesús."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo Responsorial",
+      "lecturaNombre": "Salmo 42:2-3, 5",
+      "lecturaNombreNormalizado": "Sal42,2-3,5",
+      "versos": [
+        {
+          "numero": "2",
+          "verso": "Como ansía la cierva las corrientes de agua, así te ansía mi alma, Dios mío."
+        },
+        {
+          "numero": "3",
+          "verso": "Mi alma está sedienta de Dios, del Dios vivo. ¿Cuándo podré ir a ver el rostro de Dios?"
+        },
+        {
+          "numero": "5",
+          "verso": "Recordando estas cosas me lleno de nostalgia: ¡cómo marchaba en el cortejo\ny desfilaba hacia la Casa de Dios,\nentre clamores de júbilo y de alabanza,\nen medio de la multitud en fiesta!"
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Lucas 14:1, 7-11",
+      "lecturaNombreNormalizado": "Lc14,1,7-11",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Un sábado, entró él a comer en casa de uno de los principales fariseos y ellos le estaban observando."
+        },
+        {
+          "numero": "7",
+          "verso": "Les proponía a los invitados una parábola, al notar cómo iban eligiendo los primeros puestos:"
+        },
+        {
+          "numero": "8",
+          "verso": "—Cuando alguien te invite a una boda, no vayas a ponerte en el primer puesto, no sea que otro más distinguido que tú haya sido invitado por él"
+        },
+        {
+          "numero": "9",
+          "verso": "y, al llegar el que os invitó a ti y al otro, te diga: «Cédele el sitio a éste», y entonces empieces a buscar, lleno de vergüenza, el último lugar."
+        },
+        {
+          "numero": "10",
+          "verso": "Al contrario, cuando te inviten, ve a ocupar el último lugar, para que cuando llegue el que te invitó te diga: «Amigo, sube más arriba». Entonces quedarás muy honrado ante todos los comensales."
+        },
+        {
+          "numero": "11",
+          "verso": "Porque todo el que se ensalza será humillado, y el que se humilla será ensalzado."
+        }
+      ]
+    }
+  ]
+}

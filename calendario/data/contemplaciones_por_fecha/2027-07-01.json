@@ -1,0 +1,167 @@
+{
+  "fecha": "2027-07-01",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Génesis 22:1-19",
+      "lecturaNombreNormalizado": "Gn22,1-19",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Después de estos sucesos, Dios puso a prueba a Abrahán. Y le llamó: —¡Abrahán! Éste respondió: —Aquí estoy."
+        },
+        {
+          "numero": "2",
+          "verso": "Entonces le dijo: —Toma a tu hijo, a tu único hijo, al que tú amas, a Isaac, y vete a la región de Moria. Allí lo ofrecerás en sacrificio, sobre un monte que yo te indicaré."
+        },
+        {
+          "numero": "3",
+          "verso": "Muy de mañana Abrahán se levantó, aparejó su asno, se llevó consigo a dos siervos y a su hijo Isaac, cortó la leña del sacrificio, se puso en camino y se dirigió al lugar que le había dicho Dios."
+        },
+        {
+          "numero": "4",
+          "verso": "Al tercer día, Abrahán alzó la vista y divisó el lugar a lo lejos."
+        },
+        {
+          "numero": "5",
+          "verso": "Entonces dijo Abrahán a sus siervos: —Quedaos aquí con el asno mientras el muchacho y yo vamos hasta allí para adorar a Dios; luego volveremos con vosotros."
+        },
+        {
+          "numero": "6",
+          "verso": "Tomó Abrahán la leña del sacrificio y se la cargó a su hijo Isaac, mientras él llevaba en la mano el fuego y el cuchillo; y se pusieron en marcha los dos juntos."
+        },
+        {
+          "numero": "7",
+          "verso": "Isaac dijo a su padre Abrahán: —¡Padre! Él respondió: —Sí, hijo mío. Y el muchacho preguntó: —Aquí está el fuego y la leña, pero ¿dónde está el cordero para el sacrificio?"
+        },
+        {
+          "numero": "8",
+          "verso": "Respondió Abrahán: —Dios proveerá el cordero para el sacrificio, hijo mío. Caminando juntos"
+        },
+        {
+          "numero": "9",
+          "verso": "llegaron al lugar que Dios le había dicho; construyó allí Abrahán el altar y colocó la leña; luego ató a su hijo Isaac y lo puso sobre el altar encima de la leña."
+        },
+        {
+          "numero": "10",
+          "verso": "Abrahán alargó la mano y empuñó el cuchillo para inmolar a su hijo."
+        },
+        {
+          "numero": "11",
+          "verso": "Pero entonces el ángel del Señor le llamó desde el cielo: —¡Abrahán, Abrahán! Él contestó: —Aquí estoy."
+        },
+        {
+          "numero": "12",
+          "verso": "Y Dios le dijo: —No extiendas tu mano hacia el muchacho ni le hagas nada, pues ahora he comprobado que temes a Dios y no me has negado a tu hijo, a tu único hijo."
+        },
+        {
+          "numero": "13",
+          "verso": "Abrahán levantó la vista y vio detrás un carnero enredado en la maleza por los cuernos. Fue Abrahán, tomó el carnero y lo ofreció en sacrificio en vez de su hijo."
+        },
+        {
+          "numero": "14",
+          "verso": "Abrahán llamó a aquel lugar «El Señor provee», tal como se dice hoy: «en la montaña del Señor provee»."
+        },
+        {
+          "numero": "15",
+          "verso": "El ángel del Señor llamó por segunda vez a Abrahán desde el cielo"
+        },
+        {
+          "numero": "16",
+          "verso": "y le dijo: —Juro por mí mismo, oráculo del Señor, que por haber hecho una cosa así, y no haberme negado a tu hijo, a tu único hijo,"
+        },
+        {
+          "numero": "17",
+          "verso": "te colmaré de bendiciones y multiplicaré tu descendencia como las estrellas del cielo y como la arena de las playas; y tu descendencia se adueñará de las ciudades de sus enemigos."
+        },
+        {
+          "numero": "18",
+          "verso": "En tu descendencia serán bendecidos todos los pueblos de la tierra porque has obedecido mi voz."
+        },
+        {
+          "numero": "19",
+          "verso": "Abrahán volvió al lado de sus criados; emprendieron la marcha y fueron todos juntos a Berseba; y Abrahán residió en Berseba."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 115:1-6, 8-9",
+      "lecturaNombreNormalizado": "Sal115,1-6,8-9",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "No a nosotros, Señor, no a nosotros, sino a tu Nombre da la gloria, por tu misericordia, por tu fidelidad."
+        },
+        {
+          "numero": "2",
+          "verso": "¿Por qué han de decir las naciones: «Dónde está su Dios»?"
+        },
+        {
+          "numero": "3",
+          "verso": "Nuestro Dios está en los cielos. Cuanto le agrada, lo hace."
+        },
+        {
+          "numero": "4",
+          "verso": "Los ídolos de las naciones son plata y oro, hechura de manos humanas."
+        },
+        {
+          "numero": "5",
+          "verso": "Tienen boca y no hablan, tienen ojos y no ven;"
+        },
+        {
+          "numero": "6",
+          "verso": "tienen oídos y no oyen, tienen nariz y no huelen;"
+        },
+        {
+          "numero": "8",
+          "verso": "Sean como ellos quienes los hacen, todos los que en ellos confían."
+        },
+        {
+          "numero": "9",
+          "verso": "Casa de Israel, confía en el Señor: Él es su auxilio y su escudo."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Mateo 9:1-8",
+      "lecturaNombreNormalizado": "Mt9,1-8",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Subió a una barca, cruzó de nuevo el mar y llegó a su ciudad."
+        },
+        {
+          "numero": "2",
+          "verso": "Entonces, le presentaron a un paralítico tendido en una camilla. Al ver Jesús la fe de ellos, le dijo al paralítico: —Ten confianza, hijo, tus pecados te son perdonados."
+        },
+        {
+          "numero": "3",
+          "verso": "Entonces algunos escribas dijeron para sus adentros: «Éste blasfema»."
+        },
+        {
+          "numero": "4",
+          "verso": "Conociendo Jesús sus pensamientos, dijo: —¿Por qué pensáis mal en vuestros corazones?"
+        },
+        {
+          "numero": "5",
+          "verso": "¿Qué es más fácil, decir: «Tus pecados te son perdonados», o decir: «Levántate, y anda»?"
+        },
+        {
+          "numero": "6",
+          "verso": "Pues para que sepáis que el Hijo del Hombre tiene potestad en la tierra para perdonar los pecados —se dirigió entonces al paralítico—, levántate, toma tu camilla y vete a tu casa."
+        },
+        {
+          "numero": "7",
+          "verso": "Él se levantó y se fue a su casa."
+        },
+        {
+          "numero": "8",
+          "verso": "Al ver esto, la gente se atemorizó y glorificó a Dios por haber dado tal potestad a los hombres."
+        }
+      ]
+    }
+  ]
+}

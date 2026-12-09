@@ -1,0 +1,119 @@
+{
+  "fecha": "2027-06-22",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Génesis 13:2, 5-18",
+      "lecturaNombreNormalizado": "Gn13,2,5-18",
+      "versos": [
+        {
+          "numero": "2",
+          "verso": "Abrán era muy rico en ganado, plata y oro."
+        },
+        {
+          "numero": "5",
+          "verso": "También Lot que iba con Abrán tenía ovejas, vacas, y tiendas;"
+        },
+        {
+          "numero": "6",
+          "verso": "pero la región no les permitía habitar juntos, porque tenían mucha hacienda y no había lugar para ambos."
+        },
+        {
+          "numero": "7",
+          "verso": "Por eso surgieron disputas entre los pastores del ganado de Abrán y los pastores del ganado de Lot. Además, los cananeos y los perezeos habitaban entonces en el país."
+        },
+        {
+          "numero": "8",
+          "verso": "Entonces Abrán dijo a Lot: —Por favor, no haya discordias entre tú y yo, entre mis pastores y los tuyos, ya que somos hermanos."
+        },
+        {
+          "numero": "9",
+          "verso": "¿No tienes todo el país ante ti? Sepárate de mí, te lo ruego; si vas a la izquierda, yo iré a la derecha; y si a la derecha, yo iré a la izquierda."
+        },
+        {
+          "numero": "10",
+          "verso": "Lot alzó la vista y vio la vega entera del Jordán; toda ella hasta Soar era de regadío antes de que el Señor destruyera Sodoma y Gomorra, como el jardín del Señor, como el país de Egipto."
+        },
+        {
+          "numero": "11",
+          "verso": "Lot eligió para sí toda la vega del Jordán, y se dirigió al Oriente. Así se separaron el uno del otro."
+        },
+        {
+          "numero": "12",
+          "verso": "Abrán se estableció en tierra de Canaán, y Lot en las ciudades de la vega, ocupando las tierras hasta Sodoma."
+        },
+        {
+          "numero": "13",
+          "verso": "Pero los habitantes de Sodoma eran perversos y pecadores empedernidos contra el Señor."
+        },
+        {
+          "numero": "14",
+          "verso": "El Señor dijo a Abrán después de que Lot se separara de su lado: —Alza la vista desde el lugar en que estás y mira al norte, al sur, al este y al oeste."
+        },
+        {
+          "numero": "15",
+          "verso": "Toda la tierra que ves te la daré a ti y a tu descendencia para siempre."
+        },
+        {
+          "numero": "16",
+          "verso": "Haré a tu descendencia como el polvo de la tierra; si alguien puede contar el polvo de la tierra, también podrá contar tu descendencia."
+        },
+        {
+          "numero": "17",
+          "verso": "Levántate y recorre el país a lo largo y a lo ancho, porque a ti te lo voy a dar."
+        },
+        {
+          "numero": "18",
+          "verso": "Entonces Abrán levantó la tienda y fue a establecerse junto a la encina de Mambré que está en Hebrón, y allí construyó un altar al Señor."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 15:2-5",
+      "lecturaNombreNormalizado": "Sal15,2-5",
+      "versos": [
+        {
+          "numero": "2",
+          "verso": "El que camina con integridad, el que practica la justicia, el que habla con corazón sincero,"
+        },
+        {
+          "numero": "3",
+          "verso": "no calumnia con su lengua, no hace mal a su hermano, ni levanta infamia contra su prójimo;"
+        },
+        {
+          "numero": "4",
+          "verso": "el que tiene por vil al réprobo y honra a los que temen al Señor; el que no se desdice aunque jure en propio daño,"
+        },
+        {
+          "numero": "5",
+          "verso": "el que no presta a usura su dinero, ni acepta soborno contra el inocente. El que obra así no vacilará jamás."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Mateo 7:6, 12-14",
+      "lecturaNombreNormalizado": "Mt7,6,12-14",
+      "versos": [
+        {
+          "numero": "6",
+          "verso": "»No deis las cosas santas a los perros, ni echéis vuestras perlas a los cerdos, no sea que las pisoteen con sus patas y al revolverse os despedacen."
+        },
+        {
+          "numero": "12",
+          "verso": "»Todo lo que queráis que hagan los hombres con vosotros, hacedlo también vosotros con ellos: ésta es la Ley y los Profetas."
+        },
+        {
+          "numero": "13",
+          "verso": "»Entrad por la puerta angosta, porque amplia es la puerta y ancho el camino que conduce a la perdición, y son muchos los que entran por ella."
+        },
+        {
+          "numero": "14",
+          "verso": "¡Qué angosta es la puerta y estrecho el camino que conduce a la Vida, y qué pocos son los que la encuentran!"
+        }
+      ]
+    }
+  ]
+}

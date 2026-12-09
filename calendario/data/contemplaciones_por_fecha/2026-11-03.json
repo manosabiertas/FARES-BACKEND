@@ -1,0 +1,123 @@
+{
+  "fecha": "2026-11-03",
+  "color": "blanco",
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Filipenses 2:5-11",
+      "lecturaNombreNormalizado": "Flp2,5-11",
+      "versos": [
+        {
+          "numero": "5",
+          "verso": "Tened entre vosotros los mismos sentimientos que tuvo Cristo Jesús,"
+        },
+        {
+          "numero": "6",
+          "verso": "el cual, siendo de condición divina, no consideró como presa codiciable\nel ser igual a Dios,"
+        },
+        {
+          "numero": "7",
+          "verso": "sino que se anonadó a sí mismo tomando la forma de siervo,\nhecho semejante a los hombres;\ny, mostrándose igual que los demás hombres,"
+        },
+        {
+          "numero": "8",
+          "verso": "se humilló a sí mismo haciéndose obediente hasta la muerte,\ny muerte de cruz."
+        },
+        {
+          "numero": "9",
+          "verso": "Y por eso Dios lo exaltó y le otorgó el nombre\nque está sobre todo nombre;"
+        },
+        {
+          "numero": "10",
+          "verso": "para que al nombre de Jesús toda rodilla se doble en los cielos, en la tierra y en los abismos,"
+        },
+        {
+          "numero": "11",
+          "verso": "y toda lengua confiese: «¡Jesucristo es el Señor!»,\npara gloria de Dios Padre."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo Responsorial",
+      "lecturaNombre": "Salmo 22:26-32",
+      "lecturaNombreNormalizado": "Sal22,26-32",
+      "versos": [
+        {
+          "numero": "26",
+          "verso": "Te alabaré ante la gran asamblea. Cumpliré mis votos delante de quienes le temen."
+        },
+        {
+          "numero": "27",
+          "verso": "Los pobres comerán hasta saciarse, alabarán al Señor los que le buscan.\n¡Que vuestro corazón viva por siempre!"
+        },
+        {
+          "numero": "28",
+          "verso": "Se acordarán y se convertirán al Señor los enteros confines de la tierra;\nse postrarán en su presencia\ntodas las familias de las naciones,"
+        },
+        {
+          "numero": "29",
+          "verso": "porque del Señor es el Reino, Él domina a las naciones."
+        },
+        {
+          "numero": "30",
+          "verso": "Ante Él solo se postrarán los que duermen en la tierra, ante Él doblarán la rodilla cuantos bajan al polvo.\nPero mi alma vivirá para Él."
+        },
+        {
+          "numero": "31",
+          "verso": "Mi descendencia le servirá, hablará del Señor a la generación venidera,"
+        },
+        {
+          "numero": "32",
+          "verso": "y proclamarán su justicia al pueblo que ha de nacer: «Así lo hará el Señor»."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Lucas 14:15-24",
+      "lecturaNombreNormalizado": "Lc14,15-24",
+      "versos": [
+        {
+          "numero": "15",
+          "verso": "Cuando oyó esto uno de los comensales, le dijo: —Bienaventurado el que coma el pan en el Reino de Dios."
+        },
+        {
+          "numero": "16",
+          "verso": "Pero él le dijo: —Un hombre daba una gran cena e invitó a muchos."
+        },
+        {
+          "numero": "17",
+          "verso": "Y envió a su siervo a la hora de la cena para decir a los invitados: «Venid, que ya está todo preparado»."
+        },
+        {
+          "numero": "18",
+          "verso": "Y todos a una comenzaron a excusarse. El primero le dijo: «He comprado un campo y tengo necesidad de ir a verlo; te ruego que me des por excusado»."
+        },
+        {
+          "numero": "19",
+          "verso": "Y otro dijo: «Compré cinco yuntas de bueyes, y voy a probarlas; te ruego que me des por excusado»."
+        },
+        {
+          "numero": "20",
+          "verso": "Otro dijo: «Acabo de casarme, y por eso no puedo ir»."
+        },
+        {
+          "numero": "21",
+          "verso": "Regresó el siervo y contó esto a su señor. Entonces, irritado el amo de la casa, le dijo a su siervo: «Sal ahora mismo a las plazas y calles de la ciudad y trae aquí a los pobres, a los tullidos, a los ciegos y a los cojos»."
+        },
+        {
+          "numero": "22",
+          "verso": "Y el siervo dijo: «Señor, se ha hecho lo que mandaste, y todavía hay sitio»."
+        },
+        {
+          "numero": "23",
+          "verso": "Entonces dijo el señor a su siervo: «Sal a los caminos y a los cercados y obliga a entrar, para que se llene mi casa."
+        },
+        {
+          "numero": "24",
+          "verso": "Porque os aseguro que ninguno de aquellos hombres invitados gustará mi cena»."
+        }
+      ]
+    }
+  ]
+}

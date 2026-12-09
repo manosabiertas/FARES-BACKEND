@@ -1,0 +1,138 @@
+{
+  "fecha": "2027-05-02",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Hechos 10:25-26, 34-35, 44-48",
+      "lecturaNombreNormalizado": "Hch10,25-26,34-35,44-48",
+      "versos": [
+        {
+          "numero": "25",
+          "verso": "En el momento en que entraba Pedro, salió Cornelio a su encuentro y, postrándose, le adoró."
+        },
+        {
+          "numero": "26",
+          "verso": "Pero Pedro le incorporó diciendo: —Levántate, que también yo soy un simple hombre."
+        },
+        {
+          "numero": "34",
+          "verso": "Pedro comenzó a hablar: —En verdad comprendo que Dios no hace acepción de personas,"
+        },
+        {
+          "numero": "35",
+          "verso": "sino que en cualquier pueblo le es agradable todo el que le teme y obra la justicia."
+        },
+        {
+          "numero": "44",
+          "verso": "Todavía estaba diciendo Pedro estas cosas cuando descendió el Espíritu Santo sobre todos los que escuchaban la palabra;"
+        },
+        {
+          "numero": "45",
+          "verso": "y los fieles que procedían de la circuncisión y que habían acompañado a Pedro quedaron atónitos, porque también sobre los gentiles se derramaba el don del Espíritu Santo;"
+        },
+        {
+          "numero": "46",
+          "verso": "pues les oían hablar lenguas y glorificar a Dios. Entonces habló Pedro:"
+        },
+        {
+          "numero": "47",
+          "verso": "—¿Podrá alguien negar el agua del bautismo a estos que han recibido el Espíritu Santo igual que nosotros?"
+        },
+        {
+          "numero": "48",
+          "verso": "Y mandó bautizarlos en el nombre de Jesucristo. Entonces le rogaron que se quedase algunos días."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 98:1-4",
+      "lecturaNombreNormalizado": "Sal98,1-4",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Salmo. Cantad al Señor un cántico nuevo porque ha hecho maravillas. Su diestra le ha salvado, su santo brazo."
+        },
+        {
+          "numero": "2",
+          "verso": "El Señor ha dado a conocer su salvación; ha revelado su justicia a los ojos de las naciones."
+        },
+        {
+          "numero": "3",
+          "verso": "Se acordó de su misericordia y fidelidad con la casa de Israel. Todos los confines de la tierra han visto la salvación de nuestro Dios."
+        },
+        {
+          "numero": "4",
+          "verso": "Aclamad al Señor, la tierra entera; gritad, cantad, entonad salmos."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "1 Juan 4:7-10",
+      "lecturaNombreNormalizado": "1Juan4,7-10",
+      "versos": [
+        {
+          "numero": "7",
+          "verso": "Queridísimos: amémonos unos a otros, porque el amor procede de Dios, y todo el que ama ha nacido de Dios, y conoce a Dios."
+        },
+        {
+          "numero": "8",
+          "verso": "El que no ama no ha llegado a conocer a Dios, porque Dios es amor."
+        },
+        {
+          "numero": "9",
+          "verso": "En esto se manifestó entre nosotros el amor de Dios: en que Dios envió a su Hijo Unigénito al mundo para que recibiéramos por él la vida."
+        },
+        {
+          "numero": "10",
+          "verso": "En esto consiste el amor: no en que nosotros hayamos amado a Dios, sino en que Él nos amó y envió a su Hijo como víctima propiciatoria por nuestros pecados."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Juan 15:9-17",
+      "lecturaNombreNormalizado": "Jn15,9-17",
+      "versos": [
+        {
+          "numero": "9",
+          "verso": "»Como el Padre me amó, así os he amado yo. Permaneced en mi amor."
+        },
+        {
+          "numero": "10",
+          "verso": "Si guardáis mis mandamientos, permaneceréis en mi amor, como yo he guardado los mandamientos de mi Padre y permanezco en su amor."
+        },
+        {
+          "numero": "11",
+          "verso": "Os he dicho esto para que mi alegría esté en vosotros y vuestra alegría sea completa."
+        },
+        {
+          "numero": "12",
+          "verso": "Éste es mi mandamiento: que os améis los unos a los otros como yo os he amado."
+        },
+        {
+          "numero": "13",
+          "verso": "Nadie tiene amor más grande que el de dar uno la vida por sus amigos."
+        },
+        {
+          "numero": "14",
+          "verso": "Vosotros sois mis amigos si hacéis lo que os mando."
+        },
+        {
+          "numero": "15",
+          "verso": "Ya no os llamo siervos, porque el siervo no sabe lo que hace su señor; a vosotros, en cambio, os he llamado amigos, porque todo lo que oí de mi Padre os lo he hecho conocer."
+        },
+        {
+          "numero": "16",
+          "verso": "No me habéis elegido vosotros a mí, sino que yo os he elegido a vosotros, y os he destinado para que vayáis y deis fruto, y vuestro fruto permanezca, para que todo lo que pidáis al Padre en mi nombre os lo conceda."
+        },
+        {
+          "numero": "17",
+          "verso": "Esto os mando: que os améis los unos a los otros."
+        }
+      ]
+    }
+  ]
+}

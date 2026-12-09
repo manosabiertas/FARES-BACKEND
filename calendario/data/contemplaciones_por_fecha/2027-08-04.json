@@ -1,0 +1,159 @@
+{
+  "fecha": "2027-08-04",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Números 13:1-2, 25--14:1, 26-29, 34-35",
+      "lecturaNombreNormalizado": "Nm13,1-2,25--14,1,26-29,34-35",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "El Señor habló a Moisés diciendo:"
+        },
+        {
+          "numero": "2",
+          "verso": "—Envía a unos hombres para que exploren la tierra de Canaán que yo doy a los hijos de Israel. Por cada tribu patriarcal enviarás a un solo hombre, y que todos ellos sean príncipes."
+        },
+        {
+          "numero": "25",
+          "verso": "Al cabo de cuarenta días regresaron de explorar la tierra."
+        },
+        {
+          "numero": "26",
+          "verso": "Se pusieron en marcha y fueron a donde estaban Moisés, Aarón y toda la comunidad de los hijos de Israel, al desierto de Parán, en Cadés. Informaron de palabra a ellos y a toda la comunidad, y les mostraron los frutos de la tierra."
+        },
+        {
+          "numero": "27",
+          "verso": "Le dijeron: —Llegamos a la tierra donde nos enviaste, que, ciertamente, mana leche y miel, y éstos son sus frutos."
+        },
+        {
+          "numero": "28",
+          "verso": "Pero el pueblo que habita en ella es poderoso, y las ciudades están muy fortificadas y son muy grandes; y también vimos allí a los descendientes de Anac."
+        },
+        {
+          "numero": "29",
+          "verso": "Amalec habita en la región del Négueb; el hitita, el jebuseo y el amorreo habitan en el monte, y el cananeo habita junto al mar y a la orilla del Jordán."
+        },
+        {
+          "numero": "30",
+          "verso": "Entonces Caleb cortó la murmuración del pueblo contra Moisés y dijo: —Subamos con decisión y apoderémonos de ella, pues sin duda lo conseguiremos."
+        },
+        {
+          "numero": "31",
+          "verso": "Pero los hombres que habían subido con él replicaron: —No podemos atacar a este pueblo, porque es más fuerte que nosotros."
+        },
+        {
+          "numero": "32",
+          "verso": "Y denigraron ante los hijos de Israel la tierra que habían explorado, diciendo: —La tierra que hemos atravesado en nuestra exploración es una tierra que devora a sus habitantes. Todo el pueblo que vimos en ella son gente de gran estatura:"
+        },
+        {
+          "numero": "33",
+          "verso": "allí vimos a los gigantes descendientes de Anac, el gigante; nosotros nos veíamos como unos saltamontes, y lo mismo les parecíamos a ellos."
+        },
+        {
+          "numero": "1",
+          "verso": "Toda la comunidad se puso a gritar y el pueblo se pasó llorando aquella noche."
+        },
+        {
+          "numero": "26",
+          "verso": "El Señor habló a Moisés y a Aarón diciendo:"
+        },
+        {
+          "numero": "27",
+          "verso": "—¿Hasta cuándo soportaré a esta comunidad malvada que murmura contra mí? He oído las quejas con las que los hijos de Israel protestan contra mí."
+        },
+        {
+          "numero": "28",
+          "verso": "Diles: «¡Vivo Yo!, oráculo del Señor: según habéis hablado a mis oídos, así os he de hacer."
+        },
+        {
+          "numero": "29",
+          "verso": "En este desierto quedarán vuestros cadáveres, todos los que fuisteis censados, todos y cada uno, de veinte años para arriba, los que habéis murmurado contra mí."
+        },
+        {
+          "numero": "34",
+          "verso": "Según el número de días que explorasteis la tierra, cuarenta días, se contará un año cada día; esto es, cargaréis con vuestras culpas cuarenta años, y así sabréis qué es rebelarse contra mí."
+        },
+        {
+          "numero": "35",
+          "verso": "Yo, el Señor, he hablado y ¿no voy a hacer esto a toda esta comunidad malvada que se ha confabulado contra mí? En este desierto se consumirán y ahí morirán."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 106:6-7, 13-14, 21-23",
+      "lecturaNombreNormalizado": "Sal106,6-7,13-14,21-23",
+      "versos": [
+        {
+          "numero": "6",
+          "verso": "Hemos pecado como nuestros padres, hemos cometido iniquidades, hemos sido impíos."
+        },
+        {
+          "numero": "7",
+          "verso": "Nuestros padres en Egipto no entendieron tus maravillas, ni se acordaron de tu inmensa misericordia, y se rebelaron junto al mar, junto al Mar Rojo."
+        },
+        {
+          "numero": "13",
+          "verso": "Pero pronto se olvidaron de sus obras, no tuvieron confianza en sus designios."
+        },
+        {
+          "numero": "14",
+          "verso": "Ardieron de codicia en el desierto, y tentaron a Dios en la estepa."
+        },
+        {
+          "numero": "21",
+          "verso": "Olvidaron a Dios, su Salvador, el que había hecho cosas grandes en Egipto,"
+        },
+        {
+          "numero": "22",
+          "verso": "maravillas en la tierra de Cam, obras terribles en el Mar Rojo."
+        },
+        {
+          "numero": "23",
+          "verso": "Habría mandado aniquilarlos, si Moisés, su elegido, no se hubiera puesto en la brecha ante Él para apartar su cólera destructora."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Mateo 15:21-28",
+      "lecturaNombreNormalizado": "Mt15,21-28",
+      "versos": [
+        {
+          "numero": "21",
+          "verso": "Después que Jesús salió de allí, se retiró a la región de Tiro y Sidón."
+        },
+        {
+          "numero": "22",
+          "verso": "En esto una mujer cananea, venida de aquellos contornos, se puso a gritar: —¡Señor, Hijo de David, apiádate de mí! Mi hija está poseída cruelmente por el demonio."
+        },
+        {
+          "numero": "23",
+          "verso": "Pero él no le respondió palabra. Entonces, se le acercaron sus discípulos para rogarle: —Atiéndela y que se vaya, porque viene gritando detrás de nosotros."
+        },
+        {
+          "numero": "24",
+          "verso": "Él respondió: —No he sido enviado sino a las ovejas perdidas de la casa de Israel."
+        },
+        {
+          "numero": "25",
+          "verso": "Ella, no obstante, se acercó y se postró ante él diciendo: —¡Señor, ayúdame!"
+        },
+        {
+          "numero": "26",
+          "verso": "Él le respondió: —No está bien tomar el pan de los hijos y echárselo a los perrillos."
+        },
+        {
+          "numero": "27",
+          "verso": "Pero ella dijo: —Sí, Señor, pero también los perrillos comen las migajas que caen de la mesa de sus amos."
+        },
+        {
+          "numero": "28",
+          "verso": "Entonces Jesús le respondió: —¡Mujer, qué grande es tu fe! Que sea como tú quieres. Y su hija quedó sana en aquel instante."
+        }
+      ]
+    }
+  ]
+}

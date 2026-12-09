@@ -1,0 +1,166 @@
+{
+  "fecha": "2026-11-08",
+  "color": "verde",
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Sabiduría 6:12-16",
+      "lecturaNombreNormalizado": "Sab6,12-16",
+      "versos": [
+        {
+          "numero": "12",
+          "verso": "La sabiduría es resplandeciente e imperecedera; los que la aman la contemplan con facilidad,\nlos que la buscan, la encuentran."
+        },
+        {
+          "numero": "13",
+          "verso": "Se adelanta a darse a conocer a quienes la anhelan."
+        },
+        {
+          "numero": "14",
+          "verso": "Quien madruga por ella no pasará fatigas, la encontrará sentada a la puerta."
+        },
+        {
+          "numero": "15",
+          "verso": "Pensar en ella es sensatez perfecta; quien vela por ella pronto estará libre de preocupaciones."
+        },
+        {
+          "numero": "16",
+          "verso": "Que ella misma anda buscando a los que le son dignos, se les muestra en los caminos con actitud benigna\ny les sale al encuentro llena de solicitud."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo Responsorial",
+      "lecturaNombre": "Salmo 63:2-8",
+      "lecturaNombreNormalizado": "Sal63,2-8",
+      "versos": [
+        {
+          "numero": "2",
+          "verso": "Oh Dios, Tú eres mi Dios, al alba te busco, mi alma tiene sed de Ti,\npor Ti mi carne desfallece,\nen tierra desierta y seca, sin agua."
+        },
+        {
+          "numero": "3",
+          "verso": "Por eso te contemplo en el Santuario, para ver tu poder y tu gloria"
+        },
+        {
+          "numero": "4",
+          "verso": "Tu misericordia vale más que la vida, mis labios te alabarán."
+        },
+        {
+          "numero": "5",
+          "verso": "Así, te bendeciré toda mi vida, a tu Nombre alzaré mis manos."
+        },
+        {
+          "numero": "6",
+          "verso": "Como de enjundia y de grosura se saciará mi alma,\ny con labios jubilosos te alabará mi boca."
+        },
+        {
+          "numero": "7",
+          "verso": "En el lecho me acuerdo de Ti, en las vigilias de la noche medito en Ti;"
+        },
+        {
+          "numero": "8",
+          "verso": "porque Tú eres mi socorro, canto gozoso a la sombra de tus alas."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "1 Tesalonicenses 4:13-18",
+      "lecturaNombreNormalizado": "1Tesalonicenses4,13-18",
+      "versos": [
+        {
+          "numero": "13",
+          "verso": "No queremos, hermanos, que ignoréis lo que se refiere a los que han muerto, para que no os entristezcáis como esos otros que no tienen esperanza."
+        },
+        {
+          "numero": "14",
+          "verso": "Porque si creemos que Jesús murió y resucitó, de igual manera también Dios, por medio de Jesús, reunirá con Él a los que murieron."
+        },
+        {
+          "numero": "15",
+          "verso": "Así pues, como palabra del Señor, os transmitimos lo siguiente: nosotros, los que vivamos, los que quedemos hasta la venida del Señor, no nos anticiparemos a los que hayan muerto;"
+        },
+        {
+          "numero": "16",
+          "verso": "porque, cuando la voz del arcángel y la trompeta de Dios den la señal, el Señor mismo descenderá del cielo, y resucitarán en primer lugar los que murieron en Cristo;"
+        },
+        {
+          "numero": "17",
+          "verso": "después, nosotros, los que vivamos, los que quedemos, seremos arrebatados a las nubes junto con ellos al encuentro del Señor en los aires, de modo que, en adelante estemos siempre con el Señor."
+        },
+        {
+          "numero": "18",
+          "verso": "Por tanto, animaos mutuamente con estas palabras."
+        },
+        {
+          "numero": "13",
+          "verso": "No queremos, hermanos, que ignoréis lo que se refiere a los que han muerto, para que no os entristezcáis como esos otros que no tienen esperanza."
+        },
+        {
+          "numero": "14",
+          "verso": "Porque si creemos que Jesús murió y resucitó, de igual manera también Dios, por medio de Jesús, reunirá con Él a los que murieron."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Mateo 25:1-13",
+      "lecturaNombreNormalizado": "Mt25,1-13",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "»Entonces el Reino de los Cielos será como diez vírgenes, que tomaron sus lámparas y salieron a recibir al esposo."
+        },
+        {
+          "numero": "2",
+          "verso": "Cinco de ellas eran necias y cinco prudentes;"
+        },
+        {
+          "numero": "3",
+          "verso": "pero las necias, al tomar sus lámparas, no llevaron consigo aceite;"
+        },
+        {
+          "numero": "4",
+          "verso": "las prudentes, en cambio, junto con las lámparas llevaron aceite en sus alcuzas."
+        },
+        {
+          "numero": "5",
+          "verso": "Como tardaba en venir el esposo, les entró sueño a todas y se durmieron."
+        },
+        {
+          "numero": "6",
+          "verso": "A medianoche se oyó una voz: «¡Ya está aquí el esposo! ¡Salid a su encuentro!»"
+        },
+        {
+          "numero": "7",
+          "verso": "Entonces se levantaron todas aquellas vírgenes y aderezaron sus lámparas."
+        },
+        {
+          "numero": "8",
+          "verso": "Y las necias les dijeron a las prudentes: «Dadnos aceite del vuestro porque nuestras lámparas se apagan»."
+        },
+        {
+          "numero": "9",
+          "verso": "Pero las prudentes les respondieron: «No, no sea que no alcance para nosotras y vosotras. Mejor es que vayáis a quienes lo venden y compréis para vosotras»."
+        },
+        {
+          "numero": "10",
+          "verso": "Mientras fueron a comprarlo vino el esposo, y las que estaban preparadas entraron con él a las bodas y se cerró la puerta."
+        },
+        {
+          "numero": "11",
+          "verso": "Luego llegaron las otras vírgenes diciendo: «¡Señor, señor, ábrenos!»"
+        },
+        {
+          "numero": "12",
+          "verso": "Pero él les respondió: «En verdad os digo que no os conozco»."
+        },
+        {
+          "numero": "13",
+          "verso": "Por eso: velad, porque no sabéis el día ni la hora."
+        }
+      ]
+    }
+  ]
+}

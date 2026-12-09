@@ -1,0 +1,119 @@
+{
+  "fecha": "2027-05-29",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Eclesiástico 51:12-20",
+      "lecturaNombreNormalizado": "Eclo51,12-20",
+      "versos": [
+        {
+          "numero": "17",
+          "verso": "Por eso te daré gracias y te alabaré, bendeciré el Nombre del Señor."
+        },
+        {
+          "numero": "18",
+          "verso": "Cuando aún era joven, antes de andar errante, busqué con sinceridad la sabiduría en mi oración."
+        },
+        {
+          "numero": "19",
+          "verso": "Ante el Templo la pedía y hasta el final la buscaré. Ella floreció, como uva temprana."
+        },
+        {
+          "numero": "20",
+          "verso": "Mi corazón se alegró con ella; mis pies anduvieron por el camino recto; desde mi juventud he seguido sus huellas."
+        },
+        {
+          "numero": "21",
+          "verso": "Incliné un poco mi oído y la recibí,"
+        },
+        {
+          "numero": "22",
+          "verso": "me encontré con una gran enseñanza. En ella hice progresos:"
+        },
+        {
+          "numero": "23",
+          "verso": "Al que me dio sabiduría yo daré gloria."
+        },
+        {
+          "numero": "24",
+          "verso": "Pues decidí ponerla en práctica, intentaré hacer el bien y no me avergonzaré."
+        },
+        {
+          "numero": "25",
+          "verso": "Por ella luchó mi alma, y fui diligente en practicar la Ley."
+        },
+        {
+          "numero": "26",
+          "verso": "Extendí mis manos a lo alto y reconocí mis ignorancias acerca de ella."
+        },
+        {
+          "numero": "27",
+          "verso": "A ella dirigí mi alma y la hallé en la purificación."
+        },
+        {
+          "numero": "28",
+          "verso": "Con ella adquirí cordura desde el principio; por eso no la abandonaré."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 19:8-11",
+      "lecturaNombreNormalizado": "Sal19,8-11",
+      "versos": [
+        {
+          "numero": "8",
+          "verso": "La Ley del Señor es perfecta; reconforta el alma. El mandato del Señor es firme, instruye al sencillo."
+        },
+        {
+          "numero": "9",
+          "verso": "Los preceptos del Señor son rectos, alegran el corazón. Los mandamientos del Señor son puros, dan luz a los ojos."
+        },
+        {
+          "numero": "10",
+          "verso": "El temor del Señor es limpio, dura por siempre. Los juicios del Señor son veraces, son enteramente justos,"
+        },
+        {
+          "numero": "11",
+          "verso": "más preciosos que el oro, que el oro más fino, más dulces que la miel que destila el panal."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Marcos 11:27-33",
+      "lecturaNombreNormalizado": "Mc11,27-33",
+      "versos": [
+        {
+          "numero": "27",
+          "verso": "Llegaron de nuevo a Jerusalén. Y mientras paseaba por el Templo, se le acercaron los príncipes de los sacerdotes, los escribas y los ancianos,"
+        },
+        {
+          "numero": "28",
+          "verso": "y le dijeron: —¿Con qué potestad haces estas cosas? ¿O quién te ha dado tal potestad para hacerlas?"
+        },
+        {
+          "numero": "29",
+          "verso": "Jesús les contestó: —Os voy a hacer una pregunta. Respondedme, y os diré con qué potestad hago estas cosas:"
+        },
+        {
+          "numero": "30",
+          "verso": "el bautismo de Juan ¿era del cielo o de los hombres? Respondedme."
+        },
+        {
+          "numero": "31",
+          "verso": "Y deliberaban entre sí: «Si decimos que del cielo, replicará: “¿Por qué, pues, no le creísteis?”"
+        },
+        {
+          "numero": "32",
+          "verso": "Pero ¿vamos a decir que de los hombres?» Temían a la gente; pues todos tenían a Juan como a un verdadero profeta."
+        },
+        {
+          "numero": "33",
+          "verso": "Y respondieron a Jesús: —No lo sabemos. Entonces Jesús les dijo: —Pues tampoco yo os digo con qué potestad hago estas cosas."
+        }
+      ]
+    }
+  ]
+}

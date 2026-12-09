@@ -1,0 +1,150 @@
+{
+  "fecha": "2026-12-06",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Isaías 40:1-5, 9-11",
+      "lecturaNombreNormalizado": "Is40,1-5,9-11",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Consolad, consolad a mi pueblo, —dice vuestro Dios—."
+        },
+        {
+          "numero": "2",
+          "verso": "Hablad al corazón de Jerusalén y gritadle que se ha cumplido su servidumbre, y ha sido expiada su culpa; que ha recibido de la mano del Señor el doble por todos sus pecados."
+        },
+        {
+          "numero": "3",
+          "verso": "Una voz grita: «En el desierto preparad el camino del Señor, en la estepa haced una calzada recta para nuestro Dios."
+        },
+        {
+          "numero": "4",
+          "verso": "Todo valle será rellenado, y todo monte y colina allanados; lo torcido será recto, y lo escarpado, llano."
+        },
+        {
+          "numero": "5",
+          "verso": "Entonces se revelará la gloria del Señor, y toda carne a una la verá, pues ha hablado la boca del Señor»."
+        },
+        {
+          "numero": "9",
+          "verso": "Súbete a un monte bien alto, tú, la que traes buenas noticias a Sión; alza con fuerza tu voz, la que traes buenas noticias a Jerusalén; grita sin temor. Di a las ciudades de Judá: «Aquí está vuestro Dios»."
+        },
+        {
+          "numero": "10",
+          "verso": "Mirad, el Señor Dios viene con poder, y su brazo le somete todo. Mirad que trae su recompensa, y su premio va por delante."
+        },
+        {
+          "numero": "11",
+          "verso": "Apacienta su rebaño como un pastor, lo congrega con su brazo, lleva los corderillos en su regazo, y conduce con cuidado a las que están criando."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 85:9-14",
+      "lecturaNombreNormalizado": "Sal85,9-14",
+      "versos": [
+        {
+          "numero": "9",
+          "verso": "Escucharé lo que dice Dios: el Señor anuncia la paz a su pueblo y a sus fieles, con tal de que no retornen a la necedad."
+        },
+        {
+          "numero": "10",
+          "verso": "En verdad, ya está cerca la salvación para los que le temen, para que en nuestra tierra habite la Gloria."
+        },
+        {
+          "numero": "11",
+          "verso": "Misericordia y fidelidad se encontrarán, justicia y paz se besarán."
+        },
+        {
+          "numero": "12",
+          "verso": "De la tierra germinará la fidelidad, desde los cielos despuntará la justicia."
+        },
+        {
+          "numero": "13",
+          "verso": "Porque el Señor otorgará bienes, y nuestra tierra producirá sus frutos."
+        },
+        {
+          "numero": "14",
+          "verso": "Ante Él marchará la justicia, y sus pasos abrirán camino."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "2 Pedro 3:8-14",
+      "lecturaNombreNormalizado": "2Pedro3,8-14",
+      "versos": [
+        {
+          "numero": "8",
+          "verso": "Pero hay algo, queridísimos, que no debéis olvidar: que para el Señor un día es como mil años, y mil años como un día."
+        },
+        {
+          "numero": "9",
+          "verso": "No tarda el Señor en cumplir su promesa, como algunos piensan; más bien tiene paciencia con vosotros, porque no quiere que nadie se pierda, sino que todos se conviertan."
+        },
+        {
+          "numero": "10",
+          "verso": "Pero como un ladrón llegará el día del Señor. Entonces los cielos se desharán con estrépito, los elementos se disolverán abrasados, y lo mismo la tierra con lo que hay en ella."
+        },
+        {
+          "numero": "11",
+          "verso": "Si todas estas cosas se van a destruir de ese modo, ¡cuánto más debéis llevar vosotros una conducta santa y piadosa,"
+        },
+        {
+          "numero": "12",
+          "verso": "mientras aguardáis y apresuráis la venida del día de Dios, cuando los cielos se disuelvan ardiendo y los elementos se derritan abrasados!"
+        },
+        {
+          "numero": "13",
+          "verso": "Nosotros, según su promesa, esperamos unos cielos nuevos y una tierra nueva, en los que habita la justicia."
+        },
+        {
+          "numero": "14",
+          "verso": "Por lo tanto, queridísimos, a la espera de estos acontecimientos, esmeraos para que él os encuentre en paz, inmaculados e intachables,"
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Marcos 1:1-8",
+      "lecturaNombreNormalizado": "Mc1,1-8",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Comienzo del Evangelio de Jesucristo, Hijo de Dios."
+        },
+        {
+          "numero": "2",
+          "verso": "Como está escrito en el profeta Isaías: Mira que envío a mi mensajero delante de ti, para que vaya preparando tu camino."
+        },
+        {
+          "numero": "3",
+          "verso": "Voz del que clama en el desierto: «Preparad el camino del Señor, haced rectas sus sendas»."
+        },
+        {
+          "numero": "4",
+          "verso": "Apareció Juan Bautista en el desierto predicando un bautismo de penitencia para remisión de los pecados."
+        },
+        {
+          "numero": "5",
+          "verso": "Y toda la región de Judea y todos los habitantes de Jerusalén acudían a él y eran bautizados por él en el río Jordán, confesando sus pecados."
+        },
+        {
+          "numero": "6",
+          "verso": "Juan llevaba un vestido de pelo de camello con un ceñidor de cuero a la cintura y comía langostas y miel silvestre."
+        },
+        {
+          "numero": "7",
+          "verso": "Y predicaba: —Después de mí viene el que es más poderoso que yo, ante quien yo no soy digno de inclinarme para desatarle la correa de las sandalias."
+        },
+        {
+          "numero": "8",
+          "verso": "Yo os he bautizado en agua, pero él os bautizará en el Espíritu Santo."
+        }
+      ]
+    }
+  ]
+}

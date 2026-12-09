@@ -1,0 +1,142 @@
+{
+  "fecha": "2027-03-14",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Jeremías 31:31-34",
+      "lecturaNombreNormalizado": "Jer31,31-34",
+      "versos": [
+        {
+          "numero": "31",
+          "verso": "»Mirad que vienen días —oráculo del Señor— en que pactaré una nueva alianza con la casa de Israel y la casa de Judá."
+        },
+        {
+          "numero": "32",
+          "verso": "No será como la alianza que pacté con sus padres el día en que los tomé de la mano para sacarlos de la tierra de Egipto, porque ellos rompieron mi alianza, aunque Yo fuera su señor —oráculo del Señor—."
+        },
+        {
+          "numero": "33",
+          "verso": "Sino que ésta será la alianza que pactaré con la casa de Israel después de aquellos días —oráculo del Señor—: pondré mi Ley en su pecho y la escribiré en su corazón, y Yo seré su Dios y ellos serán mi pueblo."
+        },
+        {
+          "numero": "34",
+          "verso": "Ya no tendrán que enseñar el uno a su prójimo y el otro a su hermano, diciendo: “Conoced al Señor”, pues todos ellos me conocerán, desde el menor al mayor —oráculo del Señor—, porque habré perdonado su culpa y no me acordaré más de su pecado»."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 51:3-4, 12-15",
+      "lecturaNombreNormalizado": "Sal51,3-4,12-15",
+      "versos": [
+        {
+          "numero": "3",
+          "verso": "Ten misericordia de mí, Dios mío, según tu bondad; según tu inmensa compasión borra mi delito."
+        },
+        {
+          "numero": "4",
+          "verso": "Lávame por completo de mi culpa, y purifícame de mi pecado."
+        },
+        {
+          "numero": "12",
+          "verso": "Crea en mí, Dios mío, un corazón puro, y renueva en mi interior un espíritu firme."
+        },
+        {
+          "numero": "13",
+          "verso": "No me arrojes de tu presencia, ni me retires tu santo Espíritu."
+        },
+        {
+          "numero": "14",
+          "verso": "Devuélveme el gozo de tu salvación y afírmame con un espíritu noble."
+        },
+        {
+          "numero": "15",
+          "verso": "Enseñaré a los malvados tus caminos, y se convertirán a Ti los pecadores."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "Hebreos 5:7-9",
+      "lecturaNombreNormalizado": "Heb5,7-9",
+      "versos": [
+        {
+          "numero": "7",
+          "verso": "Él, en los días de su vida en la tierra, ofreció con gran clamor y lágrimas oraciones y súplicas al que podía salvarle de la muerte, y fue escuchado por su piedad filial,"
+        },
+        {
+          "numero": "8",
+          "verso": "y, aun siendo Hijo, aprendió por los padecimientos la obediencia."
+        },
+        {
+          "numero": "9",
+          "verso": "Y, llegado a la perfección, se ha hecho causa de salvación eterna para todos los que le obedecen,"
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Juan 12:20-33",
+      "lecturaNombreNormalizado": "Jn12,20-33",
+      "versos": [
+        {
+          "numero": "20",
+          "verso": "Entre los que subieron a adorar a Dios en la fiesta había algunos griegos."
+        },
+        {
+          "numero": "21",
+          "verso": "Así que éstos se acercaron a Felipe, el de Betsaida de Galilea, y comenzaron a rogarle: —Señor, queremos ver a Jesús."
+        },
+        {
+          "numero": "22",
+          "verso": "Vino Felipe y se lo dijo a Andrés, y Andrés y Felipe fueron y se lo dijeron a Jesús."
+        },
+        {
+          "numero": "23",
+          "verso": "Jesús les contestó: —Ha llegado la hora de que sea glorificado el Hijo del Hombre."
+        },
+        {
+          "numero": "24",
+          "verso": "En verdad, en verdad os digo que si el grano de trigo no muere al caer en tierra, queda infecundo; pero si muere, produce mucho fruto."
+        },
+        {
+          "numero": "25",
+          "verso": "El que ama su vida la perderá, y el que aborrece su vida en este mundo, la guardará para la vida eterna."
+        },
+        {
+          "numero": "26",
+          "verso": "Si alguien me sirve, que me siga, y donde yo estoy allí estará también mi servidor. Si alguien me sirve, el Padre le honrará."
+        },
+        {
+          "numero": "27",
+          "verso": "»Ahora mi alma está turbada; y ¿qué voy a decir?: «¿Padre, líbrame de esta hora?» ¡Pero si para esto he venido a esta hora!"
+        },
+        {
+          "numero": "28",
+          "verso": "¡Padre, glorifica tu nombre! Entonces vino una voz del cielo: —Lo he glorificado y de nuevo lo glorificaré."
+        },
+        {
+          "numero": "29",
+          "verso": "La multitud que estaba presente y la oyó decía que había sido un trueno. Otros decían: —Le ha hablado un ángel."
+        },
+        {
+          "numero": "30",
+          "verso": "Jesús respondió: —Esta voz no ha venido por mí, sino por vosotros."
+        },
+        {
+          "numero": "31",
+          "verso": "Ahora es el juicio de este mundo, ahora el príncipe de este mundo va a ser arrojado fuera."
+        },
+        {
+          "numero": "32",
+          "verso": "Y yo, cuando sea levantado de la tierra, atraeré a todos hacia mí."
+        },
+        {
+          "numero": "33",
+          "verso": "Decía esto señalando de qué muerte iba a morir."
+        }
+      ]
+    }
+  ]
+}

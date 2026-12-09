@@ -1,0 +1,158 @@
+{
+  "fecha": "2027-08-01",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Éxodo 16:2-4, 12-15",
+      "lecturaNombreNormalizado": "Ex16,2-4,12-15",
+      "versos": [
+        {
+          "numero": "2",
+          "verso": "La comunidad de los hijos de Israel murmuraba contra Moisés y contra Aarón en el desierto."
+        },
+        {
+          "numero": "3",
+          "verso": "Los hijos de Israel les decían: —¿Quién nos hubiera dado morir a manos del Señor en el país de Egipto, cuando nos sentábamos junto a la olla de carne y comíamos pan hasta saciarnos? Porque vosotros nos habéis sacado a este desierto para matar de hambre a toda esta asamblea."
+        },
+        {
+          "numero": "4",
+          "verso": "El Señor dijo a Moisés: —He aquí que voy a hacer llover para vosotros pan desde el cielo; el pueblo saldrá a recoger cada día la porción cotidiana; así les pondré a prueba y veré si se comporta según mi ley o no."
+        },
+        {
+          "numero": "12",
+          "verso": "—He escuchado las murmuraciones de los hijos de Israel. Diles: «Al atardecer comeréis carne y por la mañana os saciaréis de pan. Así conoceréis que yo soy el Señor, vuestro Dios»."
+        },
+        {
+          "numero": "13",
+          "verso": "Aquella tarde, en efecto, subieron las codornices y cubrieron el campamento; y por la mañana, hubo una capa de rocío alrededor del campamento."
+        },
+        {
+          "numero": "14",
+          "verso": "Al evaporarse la capa de rocío quedó sobre la superficie del desierto una cosa blanca delgada, como escarcha sobre la tierra."
+        },
+        {
+          "numero": "15",
+          "verso": "Al verlo los hijos de Israel se dijeron entre sí: —¿Man–hu? (que significa: «¿Qué es esto?») Pues no sabían lo que era. Moisés les dijo: —Esto es el pan que el Señor os da como alimento."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 78:3-4, 23-25, 54",
+      "lecturaNombreNormalizado": "Sal78,3-4,23-25,54",
+      "versos": [
+        {
+          "numero": "3",
+          "verso": "Cuanto oímos y aprendimos, lo que nuestros padres nos contaron,"
+        },
+        {
+          "numero": "4",
+          "verso": "no lo ocultaremos a sus hijos; sino que contaremos a la generación venidera las alabanzas del Señor, su poder, y las maravillas que ha obrado."
+        },
+        {
+          "numero": "23",
+          "verso": "Entonces dio órdenes a las nubes de lo alto, y abrió las compuertas de los cielos;"
+        },
+        {
+          "numero": "24",
+          "verso": "hizo que les lloviese maná para comer, y les dio trigo del cielo:"
+        },
+        {
+          "numero": "25",
+          "verso": "pan de ángeles comió el hombre, les envió alimento hasta saciarse."
+        },
+        {
+          "numero": "54",
+          "verso": "Los hizo entrar en confines sagrados, en este monte que adquirió su diestra."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "Efesios 4:17, 20-24",
+      "lecturaNombreNormalizado": "Ef4,17,20-24",
+      "versos": [
+        {
+          "numero": "17",
+          "verso": "Por lo tanto, digo y testifico esto en el Señor: que ya no viváis como viven los gentiles, en sus vanos pensamientos,"
+        },
+        {
+          "numero": "20",
+          "verso": "No es esto, en cambio, lo que vosotros aprendisteis de Cristo"
+        },
+        {
+          "numero": "21",
+          "verso": "—si es que en efecto le habéis escuchado y habéis sido enseñados conforme a la verdad de Jesús—"
+        },
+        {
+          "numero": "22",
+          "verso": "para abandonar la antigua conducta del hombre viejo, que se corrompe conforme a su concupiscencia seductora,"
+        },
+        {
+          "numero": "23",
+          "verso": "para renovaros en el espíritu de vuestra mente"
+        },
+        {
+          "numero": "24",
+          "verso": "y revestiros del hombre nuevo, que ha sido creado conforme a Dios en justicia y santidad verdaderas."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Juan 6:24-35",
+      "lecturaNombreNormalizado": "Jn6,24-35",
+      "versos": [
+        {
+          "numero": "24",
+          "verso": "Cuando la multitud vio que ni Jesús ni sus discípulos estaban allí, subieron a las barcas y fueron a Cafarnaún buscando a Jesús."
+        },
+        {
+          "numero": "25",
+          "verso": "Y al encontrarle en la otra orilla del mar, le preguntaron: —Maestro, ¿cuándo has llegado aquí?"
+        },
+        {
+          "numero": "26",
+          "verso": "Jesús les respondió: —En verdad, en verdad os digo que vosotros me buscáis no por haber visto los signos, sino porque habéis comido los panes y os habéis saciado."
+        },
+        {
+          "numero": "27",
+          "verso": "Obrad no por el alimento que se consume sino por el que perdura hasta la vida eterna, el que os dará el Hijo del Hombre, pues a éste lo confirmó Dios Padre con su sello."
+        },
+        {
+          "numero": "28",
+          "verso": "Ellos le preguntaron: —¿Qué debemos hacer para realizar las obras de Dios?"
+        },
+        {
+          "numero": "29",
+          "verso": "Jesús les respondió: —Ésta es la obra de Dios: que creáis en quien Él ha enviado."
+        },
+        {
+          "numero": "30",
+          "verso": "Le dijeron: —¿Y qué signo haces tú, para que lo veamos y te creamos? ¿Qué obras realizas tú?"
+        },
+        {
+          "numero": "31",
+          "verso": "Nuestros padres comieron en el desierto el maná, como está escrito: Les dio a comer pan del cielo."
+        },
+        {
+          "numero": "32",
+          "verso": "Les respondió Jesús: —En verdad, en verdad os digo que Moisés no os dio el pan del cielo, sino que mi Padre os da el verdadero pan del cielo."
+        },
+        {
+          "numero": "33",
+          "verso": "Porque el pan de Dios es el que ha bajado del cielo y da la vida al mundo."
+        },
+        {
+          "numero": "34",
+          "verso": "—Señor, danos siempre de este pan —le dijeron ellos."
+        },
+        {
+          "numero": "35",
+          "verso": "Jesús les respondió: —Yo soy el pan de vida; el que viene a mí no tendrá hambre, y el que cree en mí no tendrá nunca sed."
+        }
+      ]
+    }
+  ]
+}

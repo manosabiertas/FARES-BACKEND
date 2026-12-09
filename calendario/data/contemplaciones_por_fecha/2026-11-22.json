@@ -1,0 +1,170 @@
+{
+  "fecha": "2026-11-22",
+  "color": "blanco",
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Ezequiel 34:11-12, 15-17",
+      "lecturaNombreNormalizado": "Ez34,11-12,15-17",
+      "versos": [
+        {
+          "numero": "11",
+          "verso": "»Porque esto dice el Señor Dios: «Yo mismo buscaré mi rebaño y lo apacentaré."
+        },
+        {
+          "numero": "12",
+          "verso": "Como recuenta un pastor su rebaño cuando está en medio de sus ovejas que se han dispersado, así recontaré mis ovejas y las recogeré de todos los lugares en que se dispersaron en día de niebla y oscuridad."
+        },
+        {
+          "numero": "15",
+          "verso": "Yo mismo pastorearé mis ovejas y las haré descansar, dice el Señor Dios."
+        },
+        {
+          "numero": "16",
+          "verso": "Buscaré a la perdida, haré volver a la descarriada, a la que esté herida la vendaré, y curaré a la enferma. Tendré cuidado de la bien nutrida y de la fuerte. Las pastorearé con rectitud»."
+        },
+        {
+          "numero": "17",
+          "verso": "»A vosotros, rebaño mío, esto dice el Señor Dios: «Yo juzgo entre oveja y oveja, entre carneros y machos cabríos."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo Responsorial",
+      "lecturaNombre": "Salmo 23:1-3, 5-6",
+      "lecturaNombreNormalizado": "Sal23,1-3,5-6",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Salmo. De David. El Señor es mi pastor, nada me falta."
+        },
+        {
+          "numero": "2",
+          "verso": "En verdes prados me hace reposar; hacia aguas tranquilas me guía;"
+        },
+        {
+          "numero": "3",
+          "verso": "reconforta mi alma, me conduce por sendas rectas\npor honor de su Nombre."
+        },
+        {
+          "numero": "5",
+          "verso": "Preparas una mesa para mí frente a mis adversarios.\nUnges con óleo mi cabeza,\nmi copa rebosa."
+        },
+        {
+          "numero": "6",
+          "verso": "Tu bondad y misericordia me acompañan todos los días de mi vida;\ny habitaré en la Casa del Señor\npor dilatados días."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "1 Corintios 15:20-26, 28",
+      "lecturaNombreNormalizado": "1Corintios15,20-26,28",
+      "versos": [
+        {
+          "numero": "20",
+          "verso": "Ahora bien, Cristo ha resucitado de entre los muertos, como primer fruto de los que mueren."
+        },
+        {
+          "numero": "21",
+          "verso": "Porque como por un hombre vino la muerte, también por un hombre la resurrección de los muertos."
+        },
+        {
+          "numero": "22",
+          "verso": "Y así como en Adán todos mueren, así también en Cristo todos serán vivificados."
+        },
+        {
+          "numero": "23",
+          "verso": "Pero cada uno en su orden debido: como primer fruto, Cristo; luego, con su venida, los que son de Cristo."
+        },
+        {
+          "numero": "24",
+          "verso": "Después llegará el fin, cuando entregue el Reino a Dios Padre, cuando haya aniquilado todo principado, toda potestad y poder."
+        },
+        {
+          "numero": "25",
+          "verso": "Pues es necesario que él reine, hasta que ponga a todos los enemigos bajo sus pies."
+        },
+        {
+          "numero": "26",
+          "verso": "Como último enemigo será destruida la muerte;"
+        },
+        {
+          "numero": "28",
+          "verso": "Y cuando le hayan sido sometidas todas las cosas, entonces también el mismo Hijo se someterá a quien a él sometió todo, para que Dios sea todo en todas las cosas."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Mateo 25:31-46",
+      "lecturaNombreNormalizado": "Mt25,31-46",
+      "versos": [
+        {
+          "numero": "31",
+          "verso": "»Cuando venga el Hijo del Hombre en su gloria y acompañado de todos los ángeles, se sentará entonces en el trono de su gloria,"
+        },
+        {
+          "numero": "32",
+          "verso": "y serán reunidas ante él todas las gentes; y separará a los unos de los otros, como el pastor separa las ovejas de los cabritos,"
+        },
+        {
+          "numero": "33",
+          "verso": "y pondrá las ovejas a su derecha, los cabritos en cambio a su izquierda."
+        },
+        {
+          "numero": "34",
+          "verso": "Entonces dirá el Rey a los que estén a su derecha: «Venid, benditos de mi Padre, tomad posesión del Reino preparado para vosotros desde la creación del mundo:"
+        },
+        {
+          "numero": "35",
+          "verso": "porque tuve hambre y me disteis de comer; tuve sed y me disteis de beber; era peregrino y me acogisteis;"
+        },
+        {
+          "numero": "36",
+          "verso": "estaba desnudo y me vestisteis, enfermo y me visitasteis, en la cárcel y vinisteis a verme»."
+        },
+        {
+          "numero": "37",
+          "verso": "Entonces le responderán los justos: «Señor, ¿cuándo te vimos hambriento y te dimos de comer, o sediento y te dimos de beber?;"
+        },
+        {
+          "numero": "38",
+          "verso": "¿cuándo te vimos peregrino y te acogimos, o desnudo y te vestimos?,"
+        },
+        {
+          "numero": "39",
+          "verso": "o ¿cuándo te vimos enfermo o en la cárcel y vinimos a verte?»"
+        },
+        {
+          "numero": "40",
+          "verso": "Y el Rey, en respuesta, les dirá: «En verdad os digo que cuanto hicisteis a uno de estos mis hermanos más pequeños, a mí me lo hicisteis»."
+        },
+        {
+          "numero": "41",
+          "verso": "Entonces dirá a los que estén a la izquierda: «Apartaos de mí, malditos, al fuego eterno preparado para el diablo y sus ángeles:"
+        },
+        {
+          "numero": "42",
+          "verso": "porque tuve hambre y no me disteis de comer; tuve sed y no me disteis de beber;"
+        },
+        {
+          "numero": "43",
+          "verso": "era peregrino y no me acogisteis; estaba desnudo y no me vestisteis, enfermo y en la cárcel y no me visitasteis»."
+        },
+        {
+          "numero": "44",
+          "verso": "Entonces le replicarán también ellos: «Señor, ¿cuándo te vimos hambriento o sediento, peregrino o desnudo, enfermo o en la cárcel y no te asistimos?»"
+        },
+        {
+          "numero": "45",
+          "verso": "Entonces les responderá: «En verdad os digo que cuanto dejasteis de hacer con uno de estos más pequeños, también dejasteis de hacerlo conmigo."
+        },
+        {
+          "numero": "46",
+          "verso": "Y éstos irán al suplicio eterno; los justos, en cambio, a la vida eterna»."
+        }
+      ]
+    }
+  ]
+}

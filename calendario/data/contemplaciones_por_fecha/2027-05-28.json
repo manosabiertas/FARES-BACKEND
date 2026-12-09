@@ -1,0 +1,139 @@
+{
+  "fecha": "2027-05-28",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Eclesiástico 44:1, 9-13",
+      "lecturaNombreNormalizado": "Eclo44,1,9-13",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Hagamos el elogio de los hombres ilustres, de nuestros padres según su generación."
+        },
+        {
+          "numero": "9",
+          "verso": "De otros no ha quedado memoria, desaparecieron como si no hubiesen vivido, nacieron como si no hubiesen nacido, igual que los hijos que les sucedieron."
+        },
+        {
+          "numero": "10",
+          "verso": "En cambio, hubo hombres virtuosos, cuyos méritos no se han olvidado."
+        },
+        {
+          "numero": "11",
+          "verso": "En su linaje se transmite una preciosa herencia, sus descendientes."
+        },
+        {
+          "numero": "12",
+          "verso": "Su estirpe permanece fiel a la alianza,"
+        },
+        {
+          "numero": "13",
+          "verso": "y sus hijos gracias a ellos. Su descendencia dura por siempre y su gloria no será borrada."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 149:1-6, 9",
+      "lecturaNombreNormalizado": "Sal149,1-6,9",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "¡Aleluya! Cantad al Señor un cántico nuevo, esté su alabanza en la asamblea de los fieles."
+        },
+        {
+          "numero": "2",
+          "verso": "Alégrese Israel en su Hacedor; exulten en su Rey los hijos de Sión."
+        },
+        {
+          "numero": "3",
+          "verso": "Alaben su Nombre con danzas, que le entonen salmos con panderos y cítaras."
+        },
+        {
+          "numero": "4",
+          "verso": "Porque el Señor se deleita en su pueblo, y engalana a los humildes con la salvación."
+        },
+        {
+          "numero": "5",
+          "verso": "Regocíjense los fieles en la gloria, griten de alegría desde sus lechos,"
+        },
+        {
+          "numero": "6",
+          "verso": "con gritos de exaltación a Dios en sus gargantas, y espadas de dos filos en sus manos."
+        },
+        {
+          "numero": "9",
+          "verso": "para ejecutar en ellos la sentencia dictada: será un honor para todos sus fieles. ¡Aleluya!"
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Marcos 11:11-26",
+      "lecturaNombreNormalizado": "Mc11,11-26",
+      "versos": [
+        {
+          "numero": "11",
+          "verso": "Y entró en Jerusalén en el Templo; y después de observar todo atentamente, como ya era hora tardía, salió para Betania con los doce."
+        },
+        {
+          "numero": "12",
+          "verso": "Al día siguiente, cuando salían de Betania, sintió hambre."
+        },
+        {
+          "numero": "13",
+          "verso": "Viendo de lejos una higuera que tenía hojas, se acercó por si encontraba algo en ella, pero cuando llegó no encontró más que hojas, porque no era tiempo de higos."
+        },
+        {
+          "numero": "14",
+          "verso": "Y la increpó: —Que nunca jamás coma nadie fruto de ti. Y sus discípulos lo estaban escuchando."
+        },
+        {
+          "numero": "15",
+          "verso": "Llegaron a Jerusalén. Y, entrando en el Templo, comenzó a expulsar a los que vendían y a los que compraban en el Templo, y volcó las mesas de los cambistas y los puestos de los que vendían palomas."
+        },
+        {
+          "numero": "16",
+          "verso": "Y no permitía que nadie transportase cosas por el Templo."
+        },
+        {
+          "numero": "17",
+          "verso": "Y les enseñaba diciendo: —¿No está escrito: Mi casa será llamada casa de oración para todas las naciones? Vosotros, en cambio, la habéis convertido en una cueva de ladrones."
+        },
+        {
+          "numero": "18",
+          "verso": "Lo oyeron los príncipes de los sacerdotes y los escribas, y buscaban el modo de acabar con él; pues le temían, ya que toda la muchedumbre quedaba admirada de su enseñanza."
+        },
+        {
+          "numero": "19",
+          "verso": "Y al atardecer salieron de la ciudad."
+        },
+        {
+          "numero": "20",
+          "verso": "Por la mañana, al pasar, vieron que la higuera se había secado de raíz."
+        },
+        {
+          "numero": "21",
+          "verso": "Y acordándose Pedro, le dijo: —Rabbí, mira, la higuera que maldijiste se ha secado."
+        },
+        {
+          "numero": "22",
+          "verso": "Jesús les contestó: —Tened fe en Dios."
+        },
+        {
+          "numero": "23",
+          "verso": "En verdad os digo que cualquiera que diga a este monte: «Arráncate y échate al mar», sin dudar en su corazón, sino creyendo que se hará lo que dice, le será concedido."
+        },
+        {
+          "numero": "24",
+          "verso": "Por tanto os digo: todo cuanto pidáis en la oración, creed que ya lo recibisteis y se os concederá."
+        },
+        {
+          "numero": "25",
+          "verso": "Y cuando os pongáis de pie para orar, perdonad si tenéis algo contra alguno, a fin de que también vuestro Padre que está en los cielos os perdone vuestros pecados."
+        }
+      ]
+    }
+  ]
+}

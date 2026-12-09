@@ -1,0 +1,111 @@
+{
+  "fecha": "2026-12-16",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Isaías 45:6-8, 18, 21-25",
+      "lecturaNombreNormalizado": "Is45,6-8,18,21-25",
+      "versos": [
+        {
+          "numero": "6",
+          "verso": "para que sepan, desde la salida del sol hasta el ocaso, que no hay otro fuera de mí: Yo soy el Señor, y no hay ningún otro,"
+        },
+        {
+          "numero": "7",
+          "verso": "el que produce la luz y crea las tinieblas, el que hace la paz y crea la desdicha. Yo, el Señor, hago todas estas cosas."
+        },
+        {
+          "numero": "8",
+          "verso": "Destilad, cielos, el rocío de lo alto, derramad, nubes, la justicia, que se abra la tierra y germine la salvación, y que, a la vez, brote la justicia. Yo, el Señor, lo he creado»."
+        },
+        {
+          "numero": "18",
+          "verso": "Porque así dice el Señor, el creador de los cielos, el mismo Dios, el que formó la tierra y la hizo, el que la afianzó —no la creó para estar vacía, la formó para ser habitada—: «Yo soy el Señor, y no hay otro."
+        },
+        {
+          "numero": "21",
+          "verso": "Declarad, presentad vuestra causa, tomad juntos vuestras decisiones. ¿Quién hizo oír estas cosas desde el principio, las anunció desde antiguo? ¿No fui acaso Yo, el Señor? Pues no hay otro dios fuera de Mí, no existe un dios justo y salvador excepto Yo."
+        },
+        {
+          "numero": "22",
+          "verso": "Volveos a Mí y seréis salvos, confines todos de la tierra. Pues Yo soy Dios y nadie más."
+        },
+        {
+          "numero": "23",
+          "verso": "Lo juré por Mí mismo, de mi boca salió la justicia, la palabra que no será revocada. Ante Mí se doblará toda rodilla, y jurará toda lengua»."
+        },
+        {
+          "numero": "24",
+          "verso": "«Sólo en el Señor —dirán— están la justicia y la fuerza». Vendrán hasta Él, llenos de vergüenza, todos los que se irritaron contra Él."
+        },
+        {
+          "numero": "25",
+          "verso": "En el Señor será justificada y glorificada toda la estirpe de Israel."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 85:9-14",
+      "lecturaNombreNormalizado": "Sal85,9-14",
+      "versos": [
+        {
+          "numero": "9",
+          "verso": "Escucharé lo que dice Dios: el Señor anuncia la paz a su pueblo y a sus fieles, con tal de que no retornen a la necedad."
+        },
+        {
+          "numero": "10",
+          "verso": "En verdad, ya está cerca la salvación para los que le temen, para que en nuestra tierra habite la Gloria."
+        },
+        {
+          "numero": "11",
+          "verso": "Misericordia y fidelidad se encontrarán, justicia y paz se besarán."
+        },
+        {
+          "numero": "12",
+          "verso": "De la tierra germinará la fidelidad, desde los cielos despuntará la justicia."
+        },
+        {
+          "numero": "13",
+          "verso": "Porque el Señor otorgará bienes, y nuestra tierra producirá sus frutos."
+        },
+        {
+          "numero": "14",
+          "verso": "Ante Él marchará la justicia, y sus pasos abrirán camino."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Lucas 7:18-23",
+      "lecturaNombreNormalizado": "Lc7,18-23",
+      "versos": [
+        {
+          "numero": "18",
+          "verso": "Informaron a Juan sus discípulos de todas estas cosas."
+        },
+        {
+          "numero": "19",
+          "verso": "Y Juan llamó a dos de ellos, y los envió al Señor a preguntarle: —¿Eres tú el que va a venir o esperamos a otro?"
+        },
+        {
+          "numero": "20",
+          "verso": "Cuando aquellos hombres se presentaron ante él le dijeron: —Juan el Bautista nos ha enviado a ti a preguntarte: «¿Eres tú el que va a venir o esperamos a otro?»."
+        },
+        {
+          "numero": "21",
+          "verso": "En aquel momento curó a muchos de sus enfermedades, de dolencias y de malos espíritus y dio la vista a muchos ciegos."
+        },
+        {
+          "numero": "22",
+          "verso": "Y les respondió: —Id y anunciadle a Juan lo que habéis visto y oído: los ciegos ven, los cojos andan, los leprosos quedan limpios y los sordos oyen, los muertos resucitan y a los pobres se les anuncia el Evangelio."
+        },
+        {
+          "numero": "23",
+          "verso": "Y bienaventurado el que no se escandalice de mí."
+        }
+      ]
+    }
+  ]
+}

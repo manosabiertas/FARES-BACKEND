@@ -1,0 +1,186 @@
+{
+  "fecha": "2027-06-06",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Génesis 3:9-15",
+      "lecturaNombreNormalizado": "Gn3,9-15",
+      "versos": [
+        {
+          "numero": "9",
+          "verso": "El Señor Dios llamó al hombre y le dijo: —¿Dónde estás?"
+        },
+        {
+          "numero": "10",
+          "verso": "Éste contestó: —Oí tu voz en el jardín y tuve miedo porque estaba desnudo; por eso me oculté."
+        },
+        {
+          "numero": "11",
+          "verso": "Dios le preguntó: —¿Quién te ha indicado que estabas desnudo? ¿Acaso has comido del árbol del que te prohibí comer?"
+        },
+        {
+          "numero": "12",
+          "verso": "El hombre contestó: —La mujer que me diste por compañera me dio del árbol y comí."
+        },
+        {
+          "numero": "13",
+          "verso": "Entonces el Señor Dios dijo a la mujer: —¿Qué es lo que has hecho? La mujer respondió: —La serpiente me engañó y comí."
+        },
+        {
+          "numero": "14",
+          "verso": "El Señor Dios dijo a la serpiente: —Por haber hecho eso, maldita seas entre todos los animales y todas las bestias del campo. Te arrastrarás sobre el vientre, y polvo comerás todos los días de tu vida."
+        },
+        {
+          "numero": "15",
+          "verso": "Pondré enemistad entre ti y la mujer, entre tu linaje y el suyo; él te herirá en la cabeza, mientras tú le herirás en el talón."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 130:1-8",
+      "lecturaNombreNormalizado": "Sal130,1-8",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Canto de las subidas. Desde lo más profundo, Te invoco, Señor."
+        },
+        {
+          "numero": "2",
+          "verso": "Señor, escucha mi clamor; estén atentos tus oídos a la voz de mi súplica."
+        },
+        {
+          "numero": "3",
+          "verso": "Si llevas cuenta de las culpas, Señor, Señor mío, ¿quién podrá quedar en pie?"
+        },
+        {
+          "numero": "4",
+          "verso": "Pero en Ti está el perdón, y así mantenemos tu temor."
+        },
+        {
+          "numero": "5",
+          "verso": "Espero en Ti, Señor. Mi alma espera en su palabra;"
+        },
+        {
+          "numero": "6",
+          "verso": "mi alma espera en el Señor más que los centinelas la aurora."
+        },
+        {
+          "numero": "7",
+          "verso": "Los centinelas esperan la aurora, pero tú, Israel, espera en el Señor; pues en el Señor está la misericordia, en Él, la redención abundante."
+        },
+        {
+          "numero": "8",
+          "verso": "Él redimirá a Israel de todas sus culpas."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "2 Corintios 4:13--5:1",
+      "lecturaNombreNormalizado": "2Corintios4,13--5,1",
+      "versos": [
+        {
+          "numero": "13",
+          "verso": "Pero teniendo el mismo espíritu de fe —según lo que está escrito: Creí, por eso hablé—, también nosotros creemos, y por eso hablamos,"
+        },
+        {
+          "numero": "14",
+          "verso": "sabiendo que quien resucitó al Señor Jesús también nos resucitará con Jesús y nos pondrá a su lado con vosotros."
+        },
+        {
+          "numero": "15",
+          "verso": "Porque todo es para vuestro bien, a fin de que la gracia, multiplicada a través de muchos, haga abundar la acción de gracias para la gloria de Dios."
+        },
+        {
+          "numero": "16",
+          "verso": "Por eso no desfallecemos; al contrario, aunque nuestro hombre exterior se vaya desmoronando, nuestro hombre interior se va renovando día a día."
+        },
+        {
+          "numero": "17",
+          "verso": "Porque la leve tribulación de un instante se convierte para nosotros, incomparablemente, en una gloria eterna y consistente,"
+        },
+        {
+          "numero": "18",
+          "verso": "ya que nosotros no ponemos nuestros ojos en las cosas visibles, sino en las invisibles; pues las visibles son pasajeras, y en cambio las invisibles, eternas."
+        },
+        {
+          "numero": "1",
+          "verso": "Porque sabemos que, si la tienda de nuestra mansión terrena se deshace, tenemos un edificio que es de Dios, una casa no hecha por mano de hombre, sino eterna, en los cielos."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Marcos 3:20-35",
+      "lecturaNombreNormalizado": "Mc3,20-35",
+      "versos": [
+        {
+          "numero": "20",
+          "verso": "Entonces llegó a casa; y se volvió a juntar la muchedumbre, de manera que no podían ni siquiera comer."
+        },
+        {
+          "numero": "21",
+          "verso": "Se enteraron sus parientes y fueron a llevárselo porque decían que había perdido el juicio."
+        },
+        {
+          "numero": "22",
+          "verso": "Y los escribas que habían bajado de Jerusalén decían: —Tiene a Beelzebul, y expulsa los demonios por el príncipe de los demonios."
+        },
+        {
+          "numero": "23",
+          "verso": "Y convocándolos les decía con parábolas: —¿Cómo puede Satanás expulsar a Satanás?"
+        },
+        {
+          "numero": "24",
+          "verso": "Si un reino está dividido en su interior, ese reino no puede sostenerse;"
+        },
+        {
+          "numero": "25",
+          "verso": "y si una casa está dividida en su interior, esa casa no podrá sostenerse."
+        },
+        {
+          "numero": "26",
+          "verso": "Y si Satanás se levanta contra sí mismo, entonces se encuentra dividido y no puede sostenerse, sino que ha llegado su fin."
+        },
+        {
+          "numero": "27",
+          "verso": "Pues nadie puede entrar en la casa de uno que es fuerte y arrebatarle sus bienes, si antes no ata al que es fuerte. Sólo entonces podrá arrebatarle su casa."
+        },
+        {
+          "numero": "28",
+          "verso": "»En verdad os digo que todo se les perdonará a los hijos de los hombres: los pecados y cuantas blasfemias profieran;"
+        },
+        {
+          "numero": "29",
+          "verso": "pero el que blasfeme contra el Espíritu Santo jamás tendrá perdón, sino que será reo de delito eterno."
+        },
+        {
+          "numero": "30",
+          "verso": "Porque ellos decían: —Tiene un espíritu impuro."
+        },
+        {
+          "numero": "31",
+          "verso": "Vinieron su madre y sus hermanos y, quedándose fuera, enviaron a llamarlo."
+        },
+        {
+          "numero": "32",
+          "verso": "Y estaba sentada a su alrededor una muchedumbre, y le dicen: —Mira, tu madre, tus hermanos y tus hermanas te buscan fuera."
+        },
+        {
+          "numero": "33",
+          "verso": "Y, en respuesta, les dice: —¿Quién es mi madre y quiénes mis hermanos?"
+        },
+        {
+          "numero": "34",
+          "verso": "Y mirando a los que estaban sentados a su alrededor, dice: —Éstos son mi madre y mis hermanos:"
+        },
+        {
+          "numero": "35",
+          "verso": "quien hace la voluntad de Dios, ése es mi hermano y mi hermana y mi madre."
+        }
+      ]
+    }
+  ]
+}

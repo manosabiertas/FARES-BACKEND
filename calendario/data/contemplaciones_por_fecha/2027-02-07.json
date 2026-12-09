@@ -1,0 +1,150 @@
+{
+  "fecha": "2027-02-07",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Job 7:1-4, 6-7",
+      "lecturaNombreNormalizado": "Job7,1-4,6-7",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "¿No es acaso milicia la vida del hombre sobre la tierra, y sus días como los del jornalero?"
+        },
+        {
+          "numero": "2",
+          "verso": "Como esclavo que busca la sombra, como jornalero que espera el salario,"
+        },
+        {
+          "numero": "3",
+          "verso": "así he tenido yo que afrontar meses inútiles, me ha tocado pasar noches de dolor."
+        },
+        {
+          "numero": "4",
+          "verso": "Al acostarme me pregunto: «¿Cuándo me levantaré?». Al hacerse de noche me lleno de pesares hasta el amanecer."
+        },
+        {
+          "numero": "6",
+          "verso": "Mis días corrían como lanzadera pero se han parado por falta de hilo."
+        },
+        {
+          "numero": "7",
+          "verso": "Recuerda que mi vida es como un soplo, que mis ojos no volverán a ver la dicha."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 147:1-6",
+      "lecturaNombreNormalizado": "Sal147,1-6",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "¡Aleluya! Alabad al Señor: es bueno entonar salmos a nuestro Dios, es bella y dulce la alabanza."
+        },
+        {
+          "numero": "2",
+          "verso": "El Señor edifica Jerusalén, Él reúne a los dispersos de Israel."
+        },
+        {
+          "numero": "3",
+          "verso": "Sana a los contritos de corazón, venda sus heridas."
+        },
+        {
+          "numero": "4",
+          "verso": "Él lleva la cuenta de las estrellas y llama a cada una por su nombre."
+        },
+        {
+          "numero": "5",
+          "verso": "Grande es nuestro Señor, de inmenso poder, su inteligencia no tiene límite."
+        },
+        {
+          "numero": "6",
+          "verso": "El Señor sustenta a los humildes, y humilla hasta el suelo a los impíos."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "1 Corintios 9:16-19, 22-23",
+      "lecturaNombreNormalizado": "1Corintios9,16-19,22-23",
+      "versos": [
+        {
+          "numero": "16",
+          "verso": "Porque si evangelizo, no es para mí motivo de gloria, pues es un deber que me incumbe. ¡Ay de mí si no evangelizara!"
+        },
+        {
+          "numero": "17",
+          "verso": "Si lo hiciera por propia iniciativa, tendría recompensa; pero si lo hago por mandato, cumplo una misión encomendada."
+        },
+        {
+          "numero": "18",
+          "verso": "¿Cuál es entonces mi recompensa? Predicar el Evangelio entregándolo gratuitamente, sin hacer valer mis derechos por el Evangelio."
+        },
+        {
+          "numero": "19",
+          "verso": "Porque siendo libre de todos, me hice siervo de todos para ganar a cuantos más pueda."
+        },
+        {
+          "numero": "22",
+          "verso": "Me hice débil con los débiles, para ganar a los débiles. Me he hecho todo para todos, para salvar de cualquier manera a algunos."
+        },
+        {
+          "numero": "23",
+          "verso": "Y todo lo hago por el Evangelio, para tener yo también parte en él."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Marcos 1:29-39",
+      "lecturaNombreNormalizado": "Mc1,29-39",
+      "versos": [
+        {
+          "numero": "29",
+          "verso": "En cuanto salieron de la sinagoga, fueron a la casa de Simón y de Andrés, con Santiago y Juan."
+        },
+        {
+          "numero": "30",
+          "verso": "La suegra de Simón estaba acostada con fiebre, y enseguida le hablaron de ella."
+        },
+        {
+          "numero": "31",
+          "verso": "Se acercó, la tomó de la mano y la levantó; le desapareció la fiebre y ella se puso a servirles."
+        },
+        {
+          "numero": "32",
+          "verso": "Al atardecer, cuando se había puesto el sol, comenzaron a llevarle a todos los enfermos y a los endemoniados."
+        },
+        {
+          "numero": "33",
+          "verso": "Y toda la ciudad se agolpaba en la puerta."
+        },
+        {
+          "numero": "34",
+          "verso": "Y curó a muchos que padecían diversas enfermedades y expulsó a muchos demonios, y no les permitía hablar porque sabían quién era."
+        },
+        {
+          "numero": "35",
+          "verso": "De madrugada, todavía muy oscuro, se levantó, salió y se fue a un lugar solitario, y allí hacía oración."
+        },
+        {
+          "numero": "36",
+          "verso": "Salió a buscarle Simón y los que estaban con él,"
+        },
+        {
+          "numero": "37",
+          "verso": "y cuando lo encontraron le dijeron: —Todos te buscan."
+        },
+        {
+          "numero": "38",
+          "verso": "Y les dijo: —Vámonos a otra parte, a las aldeas vecinas, para que predique también allí, porque para esto he venido."
+        },
+        {
+          "numero": "39",
+          "verso": "Y pasó por toda Galilea predicando en sus sinagogas y expulsando a los demonios."
+        }
+      ]
+    }
+  ]
+}

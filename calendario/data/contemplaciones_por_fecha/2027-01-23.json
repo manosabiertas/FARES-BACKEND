@@ -1,0 +1,83 @@
+{
+  "fecha": "2027-01-23",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Hebreos 9:2-3, 11-14",
+      "lecturaNombreNormalizado": "Heb9,2-3,11-14",
+      "versos": [
+        {
+          "numero": "2",
+          "verso": "porque se había construido un Tabernáculo con una primera estancia llamada «El Santo», donde se encontraban el candelabro, la mesa y los panes de la proposición."
+        },
+        {
+          "numero": "3",
+          "verso": "Detrás del segundo velo estaba la segunda estancia, llamada «El Santo de los Santos»,"
+        },
+        {
+          "numero": "11",
+          "verso": "Pero Cristo, al presentarse como Sumo Sacerdote de los bienes futuros a través de un Tabernáculo más excelente y perfecto —no hecho por mano de hombre, es decir, no de este mundo creado—"
+        },
+        {
+          "numero": "12",
+          "verso": "y a través de su propia sangre —no de la sangre de machos cabríos y becerros—, entró de una vez para siempre en el Santuario y consiguió así una redención eterna."
+        },
+        {
+          "numero": "13",
+          "verso": "Porque si la sangre de machos cabríos y toros y la aspersión de la ceniza de una vaca pueden santificar a los impuros para la purificación de la carne,"
+        },
+        {
+          "numero": "14",
+          "verso": "¡cuánto más la sangre de Cristo, que por el Espíritu eterno se ofreció a sí mismo como víctima inmaculada a Dios, limpiará de las obras muertas nuestra conciencia para dar culto al Dios vivo!"
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 47:2-3, 6-9",
+      "lecturaNombreNormalizado": "Sal47,2-3,6-9",
+      "versos": [
+        {
+          "numero": "2",
+          "verso": "Pueblos todos, batid palmas, aclamad a Dios con voces de júbilo."
+        },
+        {
+          "numero": "3",
+          "verso": "Porque el Señor es el Altísimo, temible, el gran Rey en toda la tierra."
+        },
+        {
+          "numero": "6",
+          "verso": "Dios sube entre aclamaciones, el Señor, al sonar de trompetas."
+        },
+        {
+          "numero": "7",
+          "verso": "Cantad himnos a Dios, cantad, cantad himnos a nuestro rey, cantad."
+        },
+        {
+          "numero": "8",
+          "verso": "Que Dios es el rey de toda la tierra, cantadle el himno más bello."
+        },
+        {
+          "numero": "9",
+          "verso": "Dios reina sobre las naciones; Dios está sentado en su santo trono."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Marcos 3:20-21",
+      "lecturaNombreNormalizado": "Mc3,20-21",
+      "versos": [
+        {
+          "numero": "20",
+          "verso": "Entonces llegó a casa; y se volvió a juntar la muchedumbre, de manera que no podían ni siquiera comer."
+        },
+        {
+          "numero": "21",
+          "verso": "Se enteraron sus parientes y fueron a llevárselo porque decían que había perdido el juicio."
+        }
+      ]
+    }
+  ]
+}

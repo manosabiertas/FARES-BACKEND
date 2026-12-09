@@ -1,0 +1,95 @@
+{
+  "fecha": "2026-11-28",
+  "color": "blanco",
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Apocalipsis 22:1-7",
+      "lecturaNombreNormalizado": "Ap22,1-7",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "Me mostró el río de agua de la vida, claro como un cristal, procedente del trono de Dios y del Cordero."
+        },
+        {
+          "numero": "2",
+          "verso": "En medio de su plaza, y en una y otra orilla del río, está el árbol de la vida, que produce frutos doce veces: cada mes da fruto; y las hojas del árbol sirven para sanar a las naciones."
+        },
+        {
+          "numero": "3",
+          "verso": "Ya no habrá nada maldito. En ella estará el trono de Dios y del Cordero, y sus siervos le darán culto,"
+        },
+        {
+          "numero": "4",
+          "verso": "verán su rostro y llevarán su nombre grabado en la frente."
+        },
+        {
+          "numero": "5",
+          "verso": "Ya no habrá noche: no tienen necesidad de luz de lámparas ni de la luz del sol, porque el Señor Dios alumbrará sobre ellos y reinarán por los siglos de los siglos."
+        },
+        {
+          "numero": "6",
+          "verso": "Y me dijo: —Estas palabras son fidedignas y veraces. El Señor, Dios de los espíritus de los profetas, ha enviado su ángel para manifestar a sus siervos las cosas que van a suceder pronto."
+        },
+        {
+          "numero": "7",
+          "verso": "Mira, vendré enseguida. Bienaventurado el que guarde las palabras de la profecía de este libro."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo Responsorial",
+      "lecturaNombre": "Salmo 95:1-7",
+      "lecturaNombreNormalizado": "Sal95,1-7",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "¡Venid!, cantemos jubilosos al Señor, aclamemos a la Roca de nuestra salvación."
+        },
+        {
+          "numero": "2",
+          "verso": "Vayamos a su presencia con acción de gracias, aclamémosle con salmos."
+        },
+        {
+          "numero": "3",
+          "verso": "Porque el Señor es Dios Grande, el Gran Rey sobre todos los dioses."
+        },
+        {
+          "numero": "4",
+          "verso": "En su mano están las simas de la tierra, suyas son las cumbres de los montes."
+        },
+        {
+          "numero": "5",
+          "verso": "Suyo es el mar, pues Él lo hizo, y la tierra firme que modelaron sus manos."
+        },
+        {
+          "numero": "6",
+          "verso": "Venid, adoremos y postrémonos, pongámonos de hinojos\nante el Señor, nuestro Hacedor."
+        },
+        {
+          "numero": "7",
+          "verso": "Pues Él es nuestro Dios, y nosotros el pueblo que Él apacienta,\nlas ovejas que Él cuida.\n¡Ojalá escuchéis hoy su voz!"
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Lucas 21:34-36",
+      "lecturaNombreNormalizado": "Lc21,34-36",
+      "versos": [
+        {
+          "numero": "34",
+          "verso": "»Vigilaos a vosotros mismos, para que vuestros corazones no estén ofuscados por la crápula, la embriaguez y los afanes de esta vida, y aquel día no sobrevenga de improviso sobre vosotros,"
+        },
+        {
+          "numero": "35",
+          "verso": "porque caerá como un lazo sobre todos aquellos que habitan en la faz de toda la tierra."
+        },
+        {
+          "numero": "36",
+          "verso": "Vigilad orando en todo tiempo, a fin de que podáis evitar todos estos males que van a suceder, y estar en pie delante del Hijo del Hombre."
+        }
+      ]
+    }
+  ]
+}

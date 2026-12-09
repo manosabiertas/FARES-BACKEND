@@ -1,0 +1,107 @@
+{
+  "fecha": "2026-12-28",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "1 Juan 1:5--2:2",
+      "lecturaNombreNormalizado": "1Juan1,5--2,2",
+      "versos": [
+        {
+          "numero": "5",
+          "verso": "Éste es el mensaje que le hemos oído y que os anunciamos: Dios es luz y no hay en Él tinieblas de ninguna clase."
+        },
+        {
+          "numero": "6",
+          "verso": "Si decimos que estamos en comunión con Él y sin embargo caminamos en tinieblas, mentimos y no practicamos la verdad."
+        },
+        {
+          "numero": "7",
+          "verso": "En cambio, si caminamos en la luz, del mismo modo que Él está en la luz, entonces estamos en comunión unos con otros, y la sangre de su Hijo Jesús nos purifica de todo pecado."
+        },
+        {
+          "numero": "8",
+          "verso": "Si decimos que no tenemos pecado, nos engañamos a nosotros mismos, y la verdad no está en nosotros."
+        },
+        {
+          "numero": "9",
+          "verso": "Si confesamos nuestros pecados, fiel y justo es Él para perdonarnos los pecados y purificarnos de toda iniquidad."
+        },
+        {
+          "numero": "10",
+          "verso": "Si decimos que no hemos pecado, le hacemos mentiroso, y su palabra no está en nosotros."
+        },
+        {
+          "numero": "1",
+          "verso": "Hijos míos, os escribo estas cosas para que no pequéis. Pero si alguno peca, tenemos un abogado ante el Padre: Jesucristo, el Justo."
+        },
+        {
+          "numero": "2",
+          "verso": "Él es la víctima propiciatoria por nuestros pecados; y no sólo por los nuestros, sino por los de todo el mundo."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 124:2-5, 7-8",
+      "lecturaNombreNormalizado": "Sal124,2-5,7-8",
+      "versos": [
+        {
+          "numero": "2",
+          "verso": "si el Señor no hubiera estado a favor nuestro cuando los hombres se alzaron contra nosotros,"
+        },
+        {
+          "numero": "3",
+          "verso": "nos habrían tragado vivos en el ardor de su ira;"
+        },
+        {
+          "numero": "4",
+          "verso": "nos habrían arrastrado las aguas, el torrente nos habría sumergido;"
+        },
+        {
+          "numero": "5",
+          "verso": "nos habrían sumergido las aguas impetuosas."
+        },
+        {
+          "numero": "7",
+          "verso": "Nuestra alma, como un pájaro, se escapó del lazo de los cazadores: el lazo se rompió y nosotros escapamos."
+        },
+        {
+          "numero": "8",
+          "verso": "Nuestro auxilio es el Nombre del Señor, el que hizo cielo y tierra."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Mateo 2:13-18",
+      "lecturaNombreNormalizado": "Mt2,13-18",
+      "versos": [
+        {
+          "numero": "13",
+          "verso": "Cuando se marcharon, un ángel del Señor se le apareció en sueños a José y le dijo: —Levántate, toma al niño y a su madre, huye a Egipto y quédate allí hasta que yo te diga, porque Herodes va a buscar al niño para matarlo."
+        },
+        {
+          "numero": "14",
+          "verso": "Él se levantó, tomó de noche al niño y a su madre y huyó a Egipto."
+        },
+        {
+          "numero": "15",
+          "verso": "Allí permaneció hasta la muerte de Herodes, para que se cumpliera lo que dijo el Señor por medio del Profeta: De Egipto llamé a mi hijo."
+        },
+        {
+          "numero": "16",
+          "verso": "Entonces, Herodes, al ver que los Magos le habían engañado, se irritó mucho y mandó matar a todos los niños que había en Belén y toda su comarca, de dos años para abajo, con arreglo al tiempo que cuidadosamente había averiguado de los Magos."
+        },
+        {
+          "numero": "17",
+          "verso": "Se cumplió entonces lo dicho por medio del profeta Jeremías:"
+        },
+        {
+          "numero": "18",
+          "verso": "Una voz se oyó en Ramá, llanto y lamento grande: es Raquel que llora por sus hijos, y no admite consuelo, porque ya no existen."
+        }
+      ]
+    }
+  ]
+}

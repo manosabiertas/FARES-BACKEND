@@ -1,0 +1,122 @@
+{
+  "fecha": "2027-01-24",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Jonás 3:1-5, 10",
+      "lecturaNombreNormalizado": "Jon3,1-5,10",
+      "versos": [
+        {
+          "numero": "1",
+          "verso": "La palabra del Señor fue dirigida a Jonás por segunda vez, diciéndole:"
+        },
+        {
+          "numero": "2",
+          "verso": "—Levántate, vete a Nínive, la gran ciudad, y pregona en ella el mensaje que voy a decirte."
+        },
+        {
+          "numero": "3",
+          "verso": "Jonás se levantó y se encaminó a Nínive, con arreglo a la orden del Señor. Nínive era una gran ciudad ante Dios. Tres días hacían falta para recorrerla."
+        },
+        {
+          "numero": "4",
+          "verso": "Estuvo Jonás deambulando un día entero por la ciudad, predicando y diciendo: —Dentro de cuarenta días Nínive será destruida."
+        },
+        {
+          "numero": "5",
+          "verso": "Las gentes de Nínive creyeron en Dios. Convocaron a un ayuno y se vistieron de saco del mayor al más pequeño."
+        },
+        {
+          "numero": "10",
+          "verso": "Dios miró sus obras, cómo se convertían de su mala conducta, y se arrepintió Dios del mal que había dicho que les iba a hacer, y no lo hizo."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Salmo 25:4-9",
+      "lecturaNombreNormalizado": "Sal25,4-9",
+      "versos": [
+        {
+          "numero": "4",
+          "verso": "(Dálet) Muéstrame, Señor, tus caminos, enséñame tus sendas."
+        },
+        {
+          "numero": "5",
+          "verso": "(He) Hazme caminar en tu fidelidad, instrúyeme, pues Tú eres mi Dios salvador, (Vav) y en Ti espero todo el día."
+        },
+        {
+          "numero": "6",
+          "verso": "(Záin) Acuérdate, Señor, de tu misericordia y de tu amor, que son eternos."
+        },
+        {
+          "numero": "7",
+          "verso": "(Het) No recuerdes los pecados y delitos de mi juventud. Acuérdate de mí según tu misericordia, por tu bondad, ¡Señor!"
+        },
+        {
+          "numero": "8",
+          "verso": "(Tet) El Señor es bueno y recto; por eso muestra el camino a los pecadores,"
+        },
+        {
+          "numero": "9",
+          "verso": "(Yod) guía a los mansos en la justicia, enseña su camino a los humildes."
+        }
+      ]
+    },
+    {
+      "titulo": "Segunda Lectura",
+      "lecturaNombre": "1 Corintios 7:29-31",
+      "lecturaNombreNormalizado": "1Corintios7,29-31",
+      "versos": [
+        {
+          "numero": "29",
+          "verso": "Hermanos, os digo esto: el tiempo es corto. Por tanto, en lo que queda, los que tienen mujer, vivan como si no la tuviesen;"
+        },
+        {
+          "numero": "30",
+          "verso": "y los que lloran, como si no llorasen; y los que se alegran, como si no se alegrasen; y los que compran, como si no poseyesen;"
+        },
+        {
+          "numero": "31",
+          "verso": "y los que disfrutan de este mundo, como si no disfrutasen. Porque la apariencia de este mundo pasa."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Marcos 1:14-20",
+      "lecturaNombreNormalizado": "Mc1,14-20",
+      "versos": [
+        {
+          "numero": "14",
+          "verso": "Después de haber sido apresado Juan, vino Jesús a Galilea predicando el Evangelio de Dios,"
+        },
+        {
+          "numero": "15",
+          "verso": "y diciendo: —El tiempo se ha cumplido y el Reino de Dios está al llegar; convertíos y creed en el Evangelio."
+        },
+        {
+          "numero": "16",
+          "verso": "Y, mientras pasaba junto al mar de Galilea, vio a Simón y a Andrés, el hermano de Simón, que echaban las redes en el mar, pues eran pescadores."
+        },
+        {
+          "numero": "17",
+          "verso": "Y les dijo Jesús: —Seguidme y haré que seáis pescadores de hombres."
+        },
+        {
+          "numero": "18",
+          "verso": "Y, al momento, dejaron las redes y le siguieron."
+        },
+        {
+          "numero": "19",
+          "verso": "Y pasando un poco más adelante, vio a Santiago el de Zebedeo y a Juan, su hermano, que estaban en la barca remendando las redes;"
+        },
+        {
+          "numero": "20",
+          "verso": "y enseguida los llamó. Y dejaron a su padre Zebedeo en la barca con los jornaleros y se fueron tras él."
+        }
+      ]
+    }
+  ]
+}
