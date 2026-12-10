@@ -14,4 +14,5 @@ EXPOSE 8000
 
 # Por defecto levanta la API. Las herramientas se ejecutan con:
 #   docker compose run --rm calendario <comando>
-CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000"]
+# Railway (y otros PaaS) inyectan $PORT; en local cae en 8000.
+CMD ["sh", "-c", "exec uvicorn main:app --host 0.0.0.0 --port ${PORT:-8000}"]
