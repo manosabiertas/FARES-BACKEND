@@ -86,6 +86,7 @@ python crud-openai/borrar_archivos.py
 
 - `POST /ask` - Chat with OpenAI Assistant (returns citations)
 - `POST /search-drive` - Search Google Drive files by folder
+- `GET /calendario/semana?fecha=AAAA-MM-DD` - Contemplations for the Sunday–Saturday week containing the date (from `calendario/dist/ids.json` + `calendario/data/contemplaciones.json`, re-read when the files change); used by the frontend's liturgical calendar
 - `GET /health` - Service health check
 
 ## Key Implementation Details

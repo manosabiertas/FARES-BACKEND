@@ -52,6 +52,10 @@ Formato de `dist/ids.json`:
 
 Solo aparecen los días que tienen al menos una contemplación.
 
+La API lo expone en `GET /calendario/semana?fecha=AAAA-MM-DD` (ver `semana.py`), que
+es lo que consume el calendario del frontend: después de actualizar `ids.json`
+alcanza con desplegar el backend, sin recompilar el frontend.
+
 ## Comandos
 
 Todos se ejecutan desde la raíz del proyecto, **con Docker** (recomendado) o con

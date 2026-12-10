@@ -4,15 +4,18 @@ API principal que integra servicios de OpenAI y Google Drive
 
 import logging
 import os
+from datetime import date, datetime
 from typing import List, Optional, Dict, Any
+from zoneinfo import ZoneInfo
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
 # Importar servicios
 from openai_service import openai_service
 from drive_service import drive_service
+from calendario.semana import contemplaciones_semana, rango_disponible
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
@@ -148,6 +151,27 @@ async def search_drive(req: SearchRequest):
     except Exception as e:
         logger.error(f"Error buscando en Drive: {str(e)}")
         raise HTTPException(status_code=500, detail=f"Error interno: {str(e)}")
+
+
+# Calendario litúrgico
+@app.get("/calendario/semana")
+async def calendario_semana(
+    fecha: Optional[date] = Query(
+        None,
+        description="Cualquier día de la semana buscada (AAAA-MM-DD). Por defecto, hoy en Argentina.",
+    ),
+):
+    """Contemplaciones de la semana (domingo a sábado) que contiene la fecha."""
+    if fecha is None:
+        fecha = datetime.now(ZoneInfo("America/Argentina/Buenos_Aires")).date()
+    try:
+        semana = contemplaciones_semana(fecha)
+    except FileNotFoundError as e:
+        logger.error(f"Faltan datos del calendario: {e}")
+        raise HTTPException(status_code=503, detail="Datos del calendario no disponibles")
+    desde, hasta = rango_disponible()
+    semana["datos_disponibles"] = {"desde": desde, "hasta": hasta}
+    return semana
 
 
 # Endpoint de salud
