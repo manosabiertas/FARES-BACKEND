@@ -28,17 +28,73 @@ Sin Docker: `pip install -r requirements.txt` y `python main.py`.
 
 ## 📅 Calendario litúrgico
 
-El módulo [`calendario/`](calendario/README.md) mantiene el calendario de
-contemplaciones: descarga por scraping las lecturas de cada día desde la fuente
-de verdad (aciprensa.com, hoy redirigida a EWTN News) y genera
-`calendario/dist/ids.json` con las contemplaciones de cada fecha.
+El calendario de la home de [diegofares.com.ar](https://diegofares.com.ar)
+(“Contemplaciones según el Calendario Litúrgico”) se sirve desde este backend.
+Los cambios que lo dejaron así están en el [CHANGELOG](CHANGELOG.md).
+
+### Cómo funciona
+
+```
+EWTN News (lecturas del día)
+   │  scraping: python -m calendario actualizar
+   ▼
+calendario/data/contemplaciones_por_fecha/AAAA-MM-DD.json   ← lecturas de cada día
+   │  + gospel_index.json / fiestas_fijas.json
+   ▼
+calendario/dist/ids.json                                    ← fecha → IDs de contemplaciones
+   │  + calendario/data/contemplaciones.json                   (título, resumen, link…)
+   ▼
+GET /calendario/semana?fecha=AAAA-MM-DD                      ← este backend (Railway)
+   ▼
+Frontend (components/liturgical-calendar.tsx)               ← muestra la semana del próximo domingo
+```
+
+- **El frontend no guarda datos del calendario**: en cada cambio de semana pide
+  `/calendario/semana` a esta API. Para sumar fechas alcanza con desplegar el
+  backend; no hace falta recompilar el frontend.
+- **La API relee `ids.json` y `contemplaciones.json` si cambian**, sin reiniciar.
+
+### Actualización automática (mensual)
+
+El workflow de GitHub Actions
+[`.github/workflows/calendario-actualizar.yml`](.github/workflows/calendario-actualizar.yml)
+corre el **día 1 de cada mes a las 06:00 (hora Argentina)**:
+
+1. Ejecuta `python -m calendario actualizar`: descarga desde el día siguiente al
+   último cargado hasta el último publicado y regenera `ids.json`.
+2. Si hay días nuevos, commitea las lecturas y `ids.json` a `main` como
+   `github-actions[bot]` (“Calendario: actualizar lecturas (N días) e ids.json”).
+3. Railway detecta el push y redespliega el backend: las fechas nuevas quedan
+   disponibles en el sitio.
+
+Si no hay fechas nuevas, no commitea nada. Para lanzarlo a mano: GitHub →
+Actions → **“Actualizar calendario litúrgico”** → **Run workflow**.
+
+La fuente publica las lecturas solo hasta el **fin del año litúrgico en curso**,
+así que la mayoría de los meses no hay novedades; los datos nuevos aparecen
+cerca del 1er domingo de Adviento (fines de noviembre).
+
+### Qué revisar a mano
+
+- **Domingos sin contemplaciones**: si el evangelio de un día no está en
+  `calendario/data/gospel_index.json`, ese día queda vacío (por ejemplo, el
+  domingo 13/12/2026). Se revisa con `make calendario-revisar FECHA=AAAA-MM-DD`,
+  se completa el índice y se corre `make calendario-indice`.
+- **Si falla el workflow**: GitHub avisa por mail. Los errores de descarga quedan
+  en el log del paso “Descargar lecturas nuevas…”; si cambió la página de la
+  fuente, ver [calendario/README.md](calendario/README.md).
+- **Si el repo es público**, GitHub pausa los workflows programados tras 60 días
+  sin actividad (avisa por mail; se reactiva con un clic).
+
+### Comandos locales
 
 ```bash
 make calendario-estado       # hasta qué fecha hay datos
 make calendario-actualizar   # descarga los días nuevos y regenera ids.json
+make calendario-revisar FECHA=2026-12-13
 ```
 
-Los comandos, el procedimiento de actualización y qué hacer si la fuente cambia
+Todos los comandos, el formato de los archivos y qué hacer si la fuente cambia
 están en [calendario/README.md](calendario/README.md).
 
 ## 📝 Endpoints disponibles
@@ -160,7 +216,51 @@ const audios = await searchInFolder("discernimiento", "audios");
 
 ---
 
-### 3. **GET `/health`** - Estado del servidor
+### 3. **GET `/calendario/semana`** - Contemplaciones de una semana
+
+Devuelve la semana (domingo a sábado) que contiene `fecha`, con el tiempo
+litúrgico, el ciclo y las contemplaciones de cada día. Sin `fecha`, usa el día de
+hoy en Argentina. Fecha inválida → `422`.
+
+**Request:** `GET /calendario/semana?fecha=2026-12-20`
+
+**Response:**
+```json
+{
+    "desde": "2026-12-20",
+    "hasta": "2026-12-26",
+    "tiempo_liturgico": "Adviento",
+    "ciclo": "B",
+    "dias": [
+        {"fecha": "2026-12-20", "lectura": "Lucas 1:26-38", "fiesta": null, "contemplaciones": [12505, 27382, 66726]}
+    ],
+    "contemplaciones": [
+        {
+            "id": 12505,
+            "titulo": "Gente comprometida (Inmaculada C 2021-2)",
+            "resumen": "Tomamos las primeras palabras que se refieren a María…",
+            "lecturas": ["Lc 1,26-38"],
+            "link": "https://drive.google.com/file/d/…/view?usp=drive_link",
+            "ciclo": "C",
+            "tiempo_liturgico": "Adviento",
+            "dominical": false,
+            "fecha": "2026-12-20",
+            "fecha_original": "2021-12-08"
+        }
+    ],
+    "datos_disponibles": {"desde": "2024-01-01", "hasta": "2027-11-25"}
+}
+```
+
+- `fecha` de cada contemplación es el día del calendario al que corresponde;
+  `fecha_original`, cuándo fue escrita.
+- `tiempo_liturgico`: `Adviento`, `Navidad`, `Cuaresma`, `Triduo Pascual`,
+  `Pascua` o `Tiempo Ordinario`.
+- `datos_disponibles`: primer y último día con contemplaciones en `ids.json`.
+
+---
+
+### 4. **GET `/health`** - Estado del servidor
 
 Verifica que todos los servicios estén funcionando.
 
