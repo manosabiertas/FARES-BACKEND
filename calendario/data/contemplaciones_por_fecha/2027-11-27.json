@@ -1,0 +1,115 @@
+{
+  "fecha": "2027-11-27",
+  "color": null,
+  "lecturas": [
+    {
+      "titulo": "Primera Lectura",
+      "lecturaNombre": "Daniel 7:15-27",
+      "lecturaNombreNormalizado": "Dn7,15-27",
+      "versos": [
+        {
+          "numero": "15",
+          "verso": "A mí, Daniel, se me turbó mi espíritu a causa de esto, y las visiones de mi cabeza me asustaron."
+        },
+        {
+          "numero": "16",
+          "verso": "Me acerqué a uno de los que estaban en pie y le pedí la verdad sobre todo aquello. Él me habló y me hizo conocer la interpretación de aquellas cosas:"
+        },
+        {
+          "numero": "17",
+          "verso": "—Esas bestias gigantescas, que son cuatro, son cuatro reyes que surgirán de la tierra."
+        },
+        {
+          "numero": "18",
+          "verso": "Pero recibirán el reino los santos del Altísimo y poseerán el reino por siempre, por los siglos de los siglos."
+        },
+        {
+          "numero": "19",
+          "verso": "Entonces quise saber la verdad sobre la cuarta bestia —que era distinta de todas las demás, extraordinariamente terrible, con dientes de hierro y garras de bronce, que devoraba y trituraba, y pisoteaba las sobras con sus pies—,"
+        },
+        {
+          "numero": "20",
+          "verso": "y sobre los diez cuernos que había en su cabeza y el otro que surgía y ante el que caían tres —el cuerno aquel con ojos y una boca que profería insolencias y cuyo aspecto era mayor que el de sus compañeros—."
+        },
+        {
+          "numero": "21",
+          "verso": "Yo seguía mirando, y aquel cuerno hizo la guerra a los santos y los venció."
+        },
+        {
+          "numero": "22",
+          "verso": "Hasta que llegó el anciano en días e hizo justicia a los santos del Altísimo, se cumplió el tiempo y los santos tomaron posesión del reino."
+        },
+        {
+          "numero": "23",
+          "verso": "Respondió así: —La cuarta bestia es un cuarto reino que habrá en la tierra, y que será distinto de todos los reinos: devorará toda la tierra, la aplastará y la triturará."
+        },
+        {
+          "numero": "24",
+          "verso": "Los diez cuernos son diez reyes que surgirán de su reino, y otro surgirá después de ellos. Ése será distinto de los anteriores y destronará a tres reyes:"
+        },
+        {
+          "numero": "25",
+          "verso": "pronunciará palabras contra el Altísimo, someterá a prueba a los santos del Altísimo y pretenderá cambiar los tiempos y la Ley. Serán entregados en su mano durante un tiempo, dos tiempos y medio tiempo."
+        },
+        {
+          "numero": "26",
+          "verso": "Pero se sentará el tribunal y le quitará su dominio, destruyéndolo y aniquilándolo definitivamente."
+        },
+        {
+          "numero": "27",
+          "verso": "El reinado, el dominio y la grandeza de los reinos que hay bajo todo el cielo serán entregados al pueblo de los santos del Altísimo. Su reino será un reino eterno, al que todos los soberanos temerán y se someterán."
+        }
+      ]
+    },
+    {
+      "titulo": "Salmo",
+      "lecturaNombre": "Daniel 3:82-87",
+      "lecturaNombreNormalizado": "Dn3,82-87",
+      "versos": [
+        {
+          "numero": "82",
+          "verso": "Bendecid, hijos de los hombres, al Señor, alabadlo y ensalzadlo por los siglos."
+        },
+        {
+          "numero": "83",
+          "verso": "Bendiga Israel al Señor, alabadlo y ensalzadlo por los siglos."
+        },
+        {
+          "numero": "84",
+          "verso": "Bendecid, sacerdotes del Señor, al Señor, alabadlo y ensalzadlo por los siglos."
+        },
+        {
+          "numero": "85",
+          "verso": "Bendecid, siervos del Señor, al Señor, alabadlo y ensalzadlo por los siglos."
+        },
+        {
+          "numero": "86",
+          "verso": "Bendecid, almas y espíritus justos, al Señor, alabadlo y ensalzadlo por los siglos."
+        },
+        {
+          "numero": "87",
+          "verso": "Bendecid, santos y humildes de corazón, al Señor, alabadlo y ensalzadlo por los siglos."
+        }
+      ]
+    },
+    {
+      "titulo": "Evangelio",
+      "lecturaNombre": "Lucas 21:34-36",
+      "lecturaNombreNormalizado": "Lc21,34-36",
+      "versos": [
+        {
+          "numero": "34",
+          "verso": "»Vigilaos a vosotros mismos, para que vuestros corazones no estén ofuscados por la crápula, la embriaguez y los afanes de esta vida, y aquel día no sobrevenga de improviso sobre vosotros,"
+        },
+        {
+          "numero": "35",
+          "verso": "porque caerá como un lazo sobre todos aquellos que habitan en la faz de toda la tierra."
+        },
+        {
+          "numero": "36",
+          "verso": "Vigilad orando en todo tiempo, a fin de que podáis evitar todos estos males que van a suceder, y estar en pie delante del Hijo del Hombre."
+        }
+      ]
+    }
+  ]
+}

@@ -3285,6 +3285,115 @@
           88959
         ]
       }
+    },
+    "11": {
+      "01": {
+        "lectura": "Mateo 5:1-12",
+        "lecturaNormalizada": "Mt5,1-12",
+        "contemplaciones": [
+          58851,
+          97915,
+          24127,
+          89745
+        ],
+        "fiesta": "Todos los Santos"
+      },
+      "03": {
+        "lectura": "Lucas 14:25-33",
+        "lecturaNormalizada": "Lc14,25-33",
+        "contemplaciones": [
+          48856,
+          77394,
+          69190,
+          19231
+        ]
+      },
+      "07": {
+        "lectura": "Marcos 12:38-44",
+        "lecturaNormalizada": "Mc12,38-44",
+        "contemplaciones": [
+          44915,
+          36315,
+          27326,
+          98570,
+          75288
+        ]
+      },
+      "09": {
+        "lectura": "Juan 2:13-22",
+        "lecturaNormalizada": "Jn2,13-22",
+        "contemplaciones": [
+          68580
+        ],
+        "fiesta": "Dedicación Basílica de Letrán"
+      },
+      "10": {
+        "lectura": "Lucas 17:11-19",
+        "lecturaNormalizada": "Lc17,11-19",
+        "contemplaciones": [
+          46563,
+          7835,
+          44553,
+          84586
+        ]
+      },
+      "13": {
+        "lectura": "Lucas 18:1-8",
+        "lecturaNormalizada": "Lc18,1-8",
+        "contemplaciones": [
+          29426,
+          47464,
+          95834,
+          37131
+        ]
+      },
+      "14": {
+        "lectura": "Marcos 13:24-32",
+        "lecturaNormalizada": "Mc13,24-32",
+        "contemplaciones": [
+          38594,
+          8903,
+          56388,
+          62255,
+          25724
+        ]
+      },
+      "16": {
+        "lectura": "Lucas 19:1-10",
+        "lecturaNormalizada": "Lc19,1-10",
+        "contemplaciones": [
+          46690,
+          68246,
+          60999,
+          33895
+        ]
+      },
+      "18": {
+        "lectura": "Mateo 14:22-33",
+        "lecturaNormalizada": "Mt14,22-33",
+        "contemplaciones": [
+          13374,
+          4937,
+          99162
+        ]
+      },
+      "21": {
+        "lectura": "Juan 18:33-37",
+        "lecturaNormalizada": "Jn18,33-37",
+        "contemplaciones": [
+          96438
+        ]
+      },
+      "25": {
+        "lectura": "Lucas 17:11-19",
+        "lecturaNormalizada": "Lc17,11-19",
+        "contemplaciones": [
+          46563,
+          7835,
+          44553,
+          84586
+        ]
+      }
     }
   }
 }
