@@ -46,6 +46,7 @@ python -m calendario indice        # rebuild dist/ids.json
 python -m calendario agrupar       # rebuild contemplaciones by ciclo / tiempo litúrgico
 python -m calendario revisar [FECHA]
 ```
+- A GitHub Actions workflow (`.github/workflows/calendario-actualizar.yml`) runs `actualizar` monthly (day 1) and commits new readings + `ids.json` to `main`, which triggers the Railway redeploy.
 - Source publishes only up to the end of the current liturgical year; later dates return 200 with no readings (treated as "not published"). Update yearly around the 1st Sunday of Advent.
 - Parser depends on EWTN HTML: `<h2>` title + `span.scripture-ref` citation + `<p>` with `<sup>` verse number. No liturgical color is published (`"color": null`).
 - `.env` must stay parseable by Docker Compose (it reads it for interpolation): properly quoted values, no stray quotes (e.g. `GOOGLE_SERVICE_ACCOUNT_JSON='{...}'`).

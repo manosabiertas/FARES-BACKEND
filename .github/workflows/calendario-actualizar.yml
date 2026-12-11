@@ -1,0 +1,54 @@
+# Actualiza el calendario litúrgico una vez por mes.
+#
+# Corre `python -m calendario actualizar` (scrapea los días nuevos publicados y
+# regenera calendario/dist/ids.json). Si hay cambios, los commitea a main y
+# Railway redespliega el backend, con lo que /calendario/semana los sirve.
+#
+# También se puede lanzar a mano: Actions → "Actualizar calendario litúrgico" → Run workflow.
+
+name: Actualizar calendario litúrgico
+
+on:
+  schedule:
+    - cron: "0 9 1 * *" # día 1 de cada mes, 06:00 hora Argentina
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: calendario-actualizar
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias del calendario
+        run: pip install requests beautifulsoup4
+
+      - name: Descargar lecturas nuevas y regenerar ids.json
+        run: python -m calendario actualizar
+
+      - name: Estado del calendario
+        run: python -m calendario estado
+
+      - name: Commitear cambios
+        run: |
+          git add calendario/data/contemplaciones_por_fecha calendario/dist/ids.json
+          if git diff --cached --quiet; then
+            echo "Sin fechas nuevas: no hay nada para commitear."
+            exit 0
+          fi
+          resumen=$(git diff --cached --name-only -- calendario/data/contemplaciones_por_fecha | wc -l)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Calendario: actualizar lecturas ($resumen días) e ids.json"
+          git push

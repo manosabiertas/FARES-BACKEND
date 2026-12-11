@@ -108,6 +108,15 @@ python -m calendario estado
 python -m calendario actualizar
 ```
 
+## Actualización automática
+
+El workflow `.github/workflows/calendario-actualizar.yml` corre `actualizar` el
+día 1 de cada mes (06:00, hora Argentina). Si hay días nuevos, commitea las
+lecturas y `dist/ids.json` a `main` y Railway redespliega el backend. Se puede
+lanzar a mano desde GitHub: Actions → "Actualizar calendario litúrgico" → Run
+workflow. El procedimiento manual de abajo sigue sirviendo para revisar
+evangelios sin contemplaciones (`revisar`) o completar `gospel_index.json`.
+
 ## Procedimiento de actualización
 
 1. `make calendario-estado`: ver hasta qué fecha hay datos.
